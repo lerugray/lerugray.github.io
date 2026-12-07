@@ -7,7 +7,7 @@ const currentPath = Astro.url.pathname;
   {
     // The contact block below the directory already lists every contact link.
     navGroups.filter((group) => group.label !== 'Contact').map((group) => (
-      <div class="directory-group">
+      <div class:list={['directory-group', { 'directory-group--writing': group.label === 'Writing' }]}>
         <p class="section-label">{group.label}</p>
         <ul>
           {group.items.map(({ href, label }) => (

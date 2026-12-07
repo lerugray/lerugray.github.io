@@ -1,6 +1,23 @@
-<footer class="site-footer">
-  <div class="container site-footer__inner">
-    <span>Ray Weiss · Brooklyn, NY</span>
-    <a href="mailto:rweiss@consimsltd.com">rweiss@consimsltd.com</a>
+---
+import { founderProfile, seedMeta } from '@/data/site-data';
+---
+
+<footer class="spi-footer">
+  <div class="spi-wrap spi-footer__inner">
+    <div>
+      <strong>RAY WEISS</strong>
+      <span class="spi-footer__muted">
+        {' '}
+        | {founderProfile.location} | {founderProfile.coordinates}
+      </span>
+    </div>
+    <div class="spi-footer__links">
+      <a href="/">Front Page</a>
+      <a href="/updates/">Game Updates [{seedMeta.updateCount}]</a>
+      <a href="/conflict-simulations-llc/">Conflict Simulations [{seedMeta.gameCount}]</a>
+      <a href="/wargame-modules">Wargame Modules</a>
+      <a href="/writing">Writing</a>
+      <a href={`mailto:${founderProfile.email}`}>{founderProfile.email}</a>
+    </div>
   </div>
 </footer>

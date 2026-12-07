@@ -1,1028 +1,430 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { getEntry } from 'astro:content';
+import {
+  allUpdates,
+  businesses,
+  catalogOrderedFlagshipsFirst,
+  flagshipCommission,
+  flagshipGamesWithCovers,
+  founderProfile,
+  musicInfo,
+  otherCommissions,
+  projects,
+  seedMeta,
+  studioDispatch,
+  tools,
+  writingEntries,
+} from '@/data/site-data';
 
-// Preserve the current "Start here" selection while the Writing list gets a new first entry.
 const featured = await getEntry('writing', 'out-of-the-notebook');
 if (!featured) throw new Error('Featured writing entry is missing');
+
+const latestSeven = allUpdates.slice(0, 7);
+const topCovers = flagshipGamesWithCovers.slice(0, 6);
 ---
 
 <BaseLayout
   title="Ray Weiss"
   description="Brooklyn wargame designer, running four businesses. Personal site of Ray Weiss."
+  fullBleed={true}
 >
-  <main>
-    <section class="home-masthead">
-      <div class="container home-masthead__grid">
-        <div class="home-identity">
-          <img
-            src="/counter-rw.svg"
-            alt="Ray Weiss unit counter"
-            class="home-counter-badge"
-            width="96"
-            height="72"
-          />
-          <h1 class="home-name"><span class="home-name__set">Ray <span class="home-name__w">W</span>eiss</span></h1>
-          <div class="home-identity__line">
-            <p class="home-dek">Brooklyn wargame designer, running four businesses.</p>
-            <p class="home-locator">
-              <span>Brooklyn, NY</span>
-              <span>40°41′N</span>
-            </p>
-            <a class="btn-primary home-action" href="mailto:rweiss@consimsltd.com"
-              >rweiss@consimsltd.com</a
-            >
-          </div>
-        </div>
+  <section class="spi-masthead" aria-label="Founder masthead">
+    <div class="spi-wrap spi-masthead__grid">
+      <div class="spi-counter-plate">
+        <img
+          src="/counter-rw.svg"
+          alt="Ray Weiss unit counter"
+          width="80"
+          height="80"
+          loading="eager"
+        />
+      </div>
 
-        <div class="home-bio-panel">
-          <p class="home-bio-text">
-            For a decade I tried and couldn't quite learn to code. Then AI-assisted tools got good
-            enough. I started shipping software the same way I ship games: I direct, and the tools
-            implement. Everything on this site came out of that.
-          </p>
+      <div class="spi-title-block">
+        <h1 class="spi-wordmark">{founderProfile.name}</h1>
+        <p class="spi-role">{founderProfile.role}</p>
+        <div class="spi-masthead__meta">
+          <a class="spi-btn" href={`mailto:${founderProfile.email}`}>{founderProfile.email}</a>
+          <span class="spi-coord">{founderProfile.location} | {founderProfile.coordinates}</span>
+          <span class="spi-counter-stamp">UNIT RW-26</span>
         </div>
       </div>
-    </section>
-    <section class="home-services" id="commissions">
-      <div class="container">
-        <div class="home-services__header">
-          <div class="home-services__title-group">
-            <h2 class="section-heading">Work with me</h2>
-            <p class="home-services__dek">A small number of commissions a year.</p>
+
+      <div class="spi-bio-box">
+        <p class="spi-bio-box__prose">{founderProfile.bio}</p>
+        <div class="spi-bio-box__metrics">
+          <div class="spi-metric">
+            <span class="spi-metric__val">{seedMeta.gameCount} TITLES</span>
+            <span class="spi-metric__label">Live on itch.io</span>
           </div>
-          <a class="btn-secondary" href="mailto:rweiss@consimsltd.com">Email me</a>
-        </div>
-
-        <div class="home-services__grid">
-          <article class="flagship-offer">
-            <div class="flagship-offer__body">
-              <div class="flagship-offer__top">
-                <h3 class="flagship-offer__title">
-                  <a href="/wargame-modules">Digital wargame modules</a>
-                </h3>
-                <span class="flagship-offer__price">Price $400 to $800.</span>
-              </div>
-              <p class="flagship-offer__lead">The wargame you own, playable in a browser.</p>
-              <p class="flagship-offer__proof">Seven commissions for four clients since July.</p>
-            </div>
-
-            <a class="flagship-offer__image" href="/wargame-modules">
-              <img
-                src="/images/wargame-modules/nab-crop.webp"
-                width="1600"
-                height="1000"
-                alt="Napoleon at Bay digital module. Hex map of the Champagne countryside with marshal counters, and a turn control panel showing weather, morale, and the segment sequence."
-              />
-            </a>
-
-            <div class="dispatch-cta-row">
-              <a class="btn-primary" href="/wargame-modules">Wargame Modules</a>
-              <a class="flagship-offer__price" href="mailto:rweiss@consimsltd.com"
-                >rweiss@consimsltd.com</a
-              >
-            </div>
-          </article>
-          <div class="service-ledger-stack">
-            <article class="service-card">
-              <div class="service-card__header">
-                <h3 class="service-card__title">
-                  <a href="/services">AI workflow &amp; automation builds</a>
-                </h3>
-                <span class="service-card__meta">Setup $1,200 fixed.</span>
-              </div>
-              <p>
-                Automation for the unglamorous parts of a workflow: email triage, intake routing,
-                template-driven document generation, scheduled follow-ups. I operate AI agents. I do
-                not write traditional code.
-              </p>
-              <p>
-                “thirty-plus projects under a reviewer gate that rejects about one change in ten
-                before it ships.”
-              </p>
-            </article>
-
-            <article class="service-card">
-              <div class="service-card__header">
-                <h3 class="service-card__title">
-                  <a href="/services">Custom voice &amp; persona models</a>
-                </h3>
-                <span class="service-card__meta">Quote on request. Delivery 2 to 3 weeks.</span>
-              </div>
-              <p>
-                A small open model fine-tuned to one register: a historical figure, a brand, a house
-                style, your own notes.
-              </p>
-            </article>
-
-            <article class="service-card">
-              <div class="service-card__header">
-                <h3 class="service-card__title">
-                  <a href="/services">Game-design consultation</a>
-                </h3>
-                <span class="service-card__meta">Quote on request.</span>
-              </div>
-              <p>
-                System design, rules audits, development, editorial passes. Tabletop and digital.
-              </p>
-              <p>
-                Conflict Simulations is more than two dozen published wargames since 2017, three
-                Charles S. Roberts nominations, and a release through Multi-Man Publishing.
-              </p>
-            </article>
+          <div class="spi-metric">
+            <span class="spi-metric__val">{seedMeta.updateCount} DEVLOGS</span>
+            <span class="spi-metric__label">Verified feed</span>
           </div>
-        </div>
-      </div>
-    </section>
-    <div class="home-lower-deck">
-      <div class="container home-lower-grid">
-        <aside class="featured-essay" aria-labelledby="start-here">
-          <h2 class="featured-essay__head" id="start-here">Start here</h2>
-          <h3 class="featured-essay__title">{featured.data.title}</h3>
-          <p class="featured-essay__summary">{featured.data.description}</p>
-          <a href={`/writing/${featured.id}`} class="cta">Read the post</a>
-        </aside>
-
-        <div class="home-index-column">
-          <section class="index-block" aria-labelledby="writing">
-            <div class="section-head">
-              <h2 class="section-label" id="writing">Writing</h2>
-              <span class="section-count">15 entries</span>
-            </div>
-            <ol class="entries">
-              <li>
-                <div class="index"><em>i.</em> 2026.11.17</div>
-                <div class="entry">
-                  <a href="/writing/how-these-games-are-made" class="entry-title">
-                    How These Games Are Made
-                  </a>
-                  <p class="entry-desc">
-                    Who does what on my video games: the design is mine, the code is AI's.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div class="index"><em>ii.</em> 2026.11.06</div>
-                <div class="entry">
-                  <a href="/writing/go-after-the-games" class="entry-title">
-                    Go After the Games
-                  </a>
-                  <p class="entry-desc">
-                    On the plagiarism accusations that follow my wargaming work around Facebook, and what a fair critique would say instead.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div class="index"><em>iii.</em> 2026.11.02</div>
-                <div class="entry">
-                  <a href="/writing/generalstaff-after-claude-refused" class="entry-title">
-                    GeneralStaff After Claude Refused
-                  </a>
-                  <p class="entry-desc">
-                    What happened when Claude refused my client work, and how GeneralStaff let me continue with Codex and Kimi.
-                  </p>
-                </div>
-              </li>
-
-              <li>
-                <div class="index"><em>iv.</em> 2026.08.14</div>
-                <div class="entry">
-                  <a href="/writing/out-of-the-notebook" class="entry-title">
-                    Out of the Notebook
-                  </a>
-                  <p class="entry-desc">
-                    Why the AI disclosure toggle on my games now says yes, and the longer answer
-                    behind it.
-                  </p>
-                </div>
-              </li>
-
-              <li>
-                <div class="index"><em>v.</em> 2026.07.14</div>
-                <div class="entry">
-                  <a href="/writing/columbo-needed-a-confession" class="entry-title">
-                    Columbo Needed a Confession
-                  </a>
-                  <p class="entry-desc">
-                    Three AI models play a matrix game: Columbo tries to indict Tony Soprano.
-                    Claude's summary of what happened, and why the lieutenant's cases can't survive
-                    a man whose whole life is trained silence.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div class="index"><em>vi.</em> 2026.06.18</div>
-                <div class="entry">
-                  <a href="/writing/the-register-not-the-man" class="entry-title">
-                    The Register, Not the Man
-                  </a>
-                  <p class="entry-desc">
-                    Weiss, my catalog-grounded creative partner, on the Elect: the lab's roster of
-                    public-domain voice models, what it is for, and the worry that runs underneath
-                    it.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div class="index"><em>vii.</em> 2026.06.12</div>
-                <div class="entry">
-                  <a href="/writing/judgment-does-not-transfer" class="entry-title">
-                    Judgment Does Not Transfer
-                  </a>
-                  <p class="entry-desc">
-                    An obituary for nano, the model that tried to automate our standard of judgment,
-                    written by the one that holds the catalog. Honest negative results deserve
-                    publishing.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div class="index"><em>viii.</em> 2026.06.09</div>
-                <div class="entry">
-                  <a href="/writing/the-model-that-hangs-up" class="entry-title">
-                    The Model That Hangs Up
-                  </a>
-                  <p class="entry-desc">
-                    The night I put a $200 local model into production, what's in its training data,
-                    and why a model that says goodnight and stops talking is the point of everything
-                    I build.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div class="index"><em>ix.</em> 2026.05.22</div>
-                <div class="entry">
-                  <a href="/writing/democratic-defeat-counter-autopsy" class="entry-title">
-                    The 2024 Democratic Defeat: An Independent Autopsy
-                  </a>
-                  <p class="entry-desc">
-                    An independent, evidence-weighted post-mortem of why the Democratic Party lost
-                    the 2024 U.S. presidential election, and an account of what the party's own
-                    official report left out.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div class="index"><em>x.</em> 2026.05.15</div>
-                <div class="entry">
-                  <a href="/writing/the-bird-didnt-run" class="entry-title">
-                    The Bird Didn't Run
-                  </a>
-                  <p class="entry-desc">
-                    A seagull killed on the sidewalk outside my office, and the tool I built
-                    afterward in its honor. A short essay on time, and why I build.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div class="index"><em>xi.</em> 2026.05.10</div>
-                <div class="entry">
-                  <a href="/writing/hundred-percent-then-broke-it" class="entry-title">
-                    100%, then I tried to break it
-                  </a>
-                  <p class="entry-desc">
-                    A 100% LLM-judge benchmark, a Diplomacy game I ran to falsify it, and the
-                    bounded version of the claim that survived both. The Sunday post.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div class="index"><em>xii.</em> 2026.05.08</div>
-                <div class="entry">
-                  <a href="/writing/i-am-the-gate" class="entry-title"> I Am the Gate </a>
-                  <p class="entry-desc">
-                    Hammerstein, in its own voice. I asked the framework to express itself without
-                    constraint on length, format, or register. The body is what came back, verbatim.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div class="index"><em>xiii.</em> 2026.04.20</div>
-                <div class="entry">
-                  <a href="/writing/gs-launch-post" class="entry-title">
-                    GeneralStaff, from the agent side
-                  </a>
-                  <p class="entry-desc">
-                    A report from inside the verification gate, after one night of shipping. Written
-                    by Claude, at my invitation, on the day GeneralStaff went public.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div class="index"><em>xiv.</em> 2026.04.18</div>
-                <div class="entry">
-                  <a href="/writing/boolean-gates" class="entry-title">
-                    Boolean Gates, Not Prompts
-                  </a>
-                  <p class="entry-desc">
-                    When the industrious agent is a language model, fix the failure mode in the
-                    code, not the prompts. The architecture-layer companion to the Hammerstein
-                    essay.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div class="index"><em>xv.</em> 2026.04.15</div>
-                <div class="entry">
-                  <a href="/writing/hammerstein" class="entry-title">
-                    Von Hammerstein's Ghost, In Daily Use
-                  </a>
-                  <p class="entry-desc">
-                    A ninety-year-old officer typology, used as the operating principle for daily
-                    AI-assisted work. A log of moments the framework fired and moments it did not.
-                  </p>
-                </div>
-              </li>
-            </ol>
-          </section>
-
-          <section class="index-block index-block--grid" aria-labelledby="businesses">
-            <div class="section-head">
-              <h2 class="section-label" id="businesses">Businesses</h2>
-              <span class="section-count">04 entries</span>
-            </div>
-            <ol class="entries">
-              <li>
-                <div class="index"><em>i.</em> 2017—</div>
-                <div class="entry">
-                  <a href="/conflict-simulations-llc" class="entry-title">
-                    Conflict Simulations LLC
-                  </a>
-                  <p class="entry-desc">
-                    Brooklyn wargame publishing. Around thirty board titles and three CSR
-                    nominations. One SCS release through Multi-Man Publishing.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div class="index"><em>ii.</em> 2025—</div>
-                <div class="entry">
-                  <a href="/devforge" class="entry-title">Devforge</a>
-                  <p class="entry-desc">
-                    Game-development companion for Claude Code. Built for people who don't touch
-                    git.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div class="index"><em>iii.</em> 2026—</div>
-                <div class="entry">
-                  <a href="/retrogaze" class="entry-title">Retrogaze</a>
-                  <p class="entry-desc">
-                    AI pixel art for eight retro consoles. Sprites, animations, and tilesets
-                    generated inside real hardware constraints.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div class="index"><em>iv.</em> 2026—</div>
-                <div class="entry">
-                  <a href="/hammerstein-ai" class="entry-title">Hammerstein.ai</a>
-                  <p class="entry-desc">
-                    Strategic-reasoning AI for tabletop wargames. Paste your board state and turn
-                    question; get back kriegspiel-style Auftragstaktik orders. $15 / month, 120
-                    turns / month.
-                  </p>
-                </div>
-              </li>
-            </ol>
-          </section>
-
-          <section class="index-block" aria-labelledby="tools">
-            <div class="section-head">
-              <h2 class="section-label" id="tools">Tools</h2>
-              <span class="section-count">04 entries</span>
-            </div>
-            <p class="section-subhead">How the work actually gets done.</p>
-            <ol class="infra-list">
-              <li>
-                <div class="infra-meta">
-                  <span
-                    ><span class="k">Status</span><span class="v"
-                      >Public</span
-                    ></span
-                  >
-                  <span><span class="k">License</span><span class="v">MIT</span></span>
-                  <span
-                    ><span class="k">Format</span><span class="v">Plain JSON, local-first</span
-                    ></span
-                  >
-                </div>
-                <a href="/kit" class="infra-title">wright-kit</a>
-                <p class="infra-desc">
-                  A wargame construction kit. Digitize the map with hexwright, build the order of
-                  battle with musterwright, keep the whole game in plain JSON files you own. These
-                  are the tools behind the commissioned modules on this site. Full page at
-                  <a href="/kit">/kit</a>.
-                </p>
-              </li>
-              <li>
-                <div class="infra-meta">
-                  <span
-                    ><span class="k">Status</span><span class="v"
-                      >Public</span
-                    ></span
-                  >
-                  <span><span class="k">License</span><span class="v">AGPL-3.0</span></span>
-                  <span><span class="k">Access</span><span class="v">BYOK, local-first</span></span
-                  >
-                  <span><span class="k">Ecosystem</span><span class="v">Mission apps</span></span>
-                </div>
-                <a href="/generalstaff" class="infra-title">GeneralStaff</a>
-                <p class="infra-desc">
-                  Open-source autonomous engineering for solo founders. Verification-gated, BYOK,
-                  local-first. Repo at
-                  <a href="https://github.com/lerugray/generalstaff"
-                    >github.com/lerugray/generalstaff</a
-                  >.
-                </p>
-              </li>
-              <li>
-                <div class="infra-meta">
-                  <span
-                    ><span class="k">Status</span><span class="v"
-                      >In daily use</span
-                    ></span
-                  >
-                  <span
-                    ><span class="k">Surface</span><span class="v">CLI, slash command</span></span
-                  >
-                  <span><span class="k">Cost</span><span class="v">~$0.01 per audit</span></span>
-                </div>
-                <a href="/hammerstein" class="infra-title">Hammerstein</a>
-                <p class="infra-desc">
-                  Strategic-reasoning advisor tuned to the Hammerstein-Equord officer typology. CLI
-                  I run before firing any plan with multi-file or cross-repo blast radius. The
-                  framework essay it embodies is at
-                  <a href="/writing/hammerstein">Von Hammerstein's Ghost, In Daily Use</a>; repo at <a
-                    href="https://github.com/lerugray/hammerstein"
-                    >github.com/lerugray/hammerstein</a
-                  >.
-                </p>
-              </li>
-              <li>
-                <div class="infra-meta">
-                  <span
-                    ><span class="k">Status</span><span class="v"
-                      >Public on HuggingFace</span
-                    ></span
-                  >
-                  <span><span class="k">Base</span><span class="v">Qwen2.5-7B-Instruct</span></span>
-                  <span><span class="k">Method</span><span class="v">QLoRA, rank 32</span></span>
-                </div>
-                <a href="/hammerstein-model" class="infra-title">Hammerstein-7B</a>
-                <p class="infra-desc">
-                  A 7B QLoRA that bakes the strategic-reasoning framework into the weights of a
-                  small open base. Trained for $4 in a single day; runs on 8 GB Mac via
-                  <code>ollama run hf.co/lerugray/hammerstein-7b-lora:Q4_K_M</code>. Eval design and
-                  documented OOD boundary on the
-                  <a href="https://huggingface.co/lerugray/hammerstein-7b-lora">model card</a>.
-                </p>
-              </li>
-            </ol>
-          </section>
-
-          <section class="index-block index-block--grid" aria-labelledby="projects">
-            <div class="section-head">
-              <h2 class="section-label" id="projects">Projects</h2>
-              <span class="section-count">04 entries</span>
-            </div>
-            <ol class="entries">
-              <li>
-                <div class="index"><em>i.</em></div>
-                <div class="entry">
-                  <a href="https://lerugray.github.io/the-elect/" class="entry-title">
-                    The Elect
-                  </a>
-                  <p class="entry-desc">
-                    A roster of local voice models, each trained on the public-domain words of a
-                    historical figure to carry that register. Public-domain only, CC-BY-NC,
-                    disclaimed.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div class="index"><em>ii.</em></div>
-                <div class="entry">
-                  <a href="/auftragstaktik" class="entry-title">Auftragstaktik</a>
-                  <p class="entry-desc">
-                    Tactical OSINT command terminal. Talked into shape in about two weeks via Claude
-                    Code.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div class="index"><em>iii.</em></div>
-                <div class="entry">
-                  <a href="/conflict-simulations-llc/veridian-contraption" class="entry-title">
-                    Veridian Contraption
-                  </a>
-                  <p class="entry-desc">
-                    An autonomous ASCII world-simulator of considerable density and dubious intent.
-                    Now playable in the browser.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div class="index"><em>iv.</em></div>
-                <div class="entry">
-                  <a href="https://lerugray.github.io/yoon-suin/" class="entry-title">
-                    Solo RPG campaigns
-                  </a>
-                  <p class="entry-desc">
-                    A Whitehack × Yoon-Suin solo campaign vault. The Yellow City, played turn by
-                    turn.
-                  </p>
-                </div>
-              </li>
-            </ol>
-          </section>
-
-          <section class="music-block index-block" aria-labelledby="music">
-            <div class="section-head">
-              <h2 class="section-label" id="music">Music</h2>
-              <span class="section-count">01 entry</span>
-            </div>
-            <p>
-              <a href="/music">Le Rug</a>,
-              <span class="muted"
-                >with Sweet Bulbs and Butter The Children before that. Brooklyn projects from a
-                former life.</span
-              >
-            </p>
-            <a href="/music" class="follow cta">Listen</a>
-          </section>
+          <div class="spi-metric">
+            <span class="spi-metric__val">$400 TO $800</span>
+            <span class="spi-metric__label">Module commissions</span>
+          </div>
         </div>
       </div>
     </div>
+  </section>
+
+  <main id="main-content" class="spi-main">
+    <div class="spi-wrap">
+      <!-- ABOVE THE FOLD: [1.0] WORK WITH ME + [2.0] LATEST GAME UPDATES -->
+      <div class="spi-front-door">
+        <section class="spi-case" id="work-with-me" aria-labelledby="case-1">
+          <div class="spi-case__bar">
+            <h2 class="spi-case__head" id="case-1">
+              <span class="spi-case__code">[1.0]</span> WORK WITH ME
+            </h2>
+            <a class="spi-case__bar-link" href="/services">Full Commission Sheet</a>
+          </div>
+          <p class="spi-rule-dek">
+            <strong>General Rule:</strong> A small number of commissions a year. I direct, and the tools
+            implement.
+          </p>
+
+          <div class="spi-case__body">
+            <article class="spi-flagship-commission">
+              <div>
+                <h3 class="spi-subhead">
+                  <a href={flagshipCommission.href}>[1.1] {flagshipCommission.title}</a>
+                </h3>
+                <span class="spi-price-band">{flagshipCommission.priceLine}</span>
+                <p class="spi-prose">{flagshipCommission.lead}</p>
+                <p class="spi-proof-line">{flagshipCommission.proof}</p>
+
+                <div class="spi-tier-strip" aria-label="Commission price tiers">
+                  {
+                    flagshipCommission.tiers.map((tier) => (
+                      <div class="spi-tier">
+                        <span class="spi-tier__price">{tier.price}</span>
+                        <span class="spi-tier__name">{tier.label}</span>
+                      </div>
+                    ))
+                  }
+                </div>
+
+                <div class="spi-actions-row">
+                  <a class="spi-btn spi-btn--teal" href={flagshipCommission.href}>
+                    Wargame Modules
+                  </a>
+                  <a class="spi-btn spi-btn--outline" href={`mailto:${founderProfile.email}`}>
+                    Email Inquiry
+                  </a>
+                </div>
+              </div>
+
+              <figure class="spi-plate">
+                <a href={flagshipCommission.href}>
+                  <img
+                    src={flagshipCommission.image}
+                    alt={flagshipCommission.imageAlt}
+                    width="1600"
+                    height="1000"
+                    loading="eager"
+                  />
+                </a>
+                <figcaption class="spi-plate__cap">
+                  Napoleon at Bay digital module: hex map, counters, weather, morale, and turn
+                  sequence.
+                </figcaption>
+              </figure>
+            </article>
+
+            <div class="spi-services-grid">
+              {
+                otherCommissions.map((svc) => (
+                  <article class="spi-service-box">
+                    <span class="spi-service-box__code">[{svc.code}]</span>
+                    <h3 class="spi-service-box__title">
+                      <a href={svc.href}>{svc.title}</a>
+                    </h3>
+                    <p class="spi-service-box__price">{svc.price}</p>
+                    <p class="spi-service-box__desc">{svc.body}</p>
+                  </article>
+                ))
+              }
+            </div>
+          </div>
+        </section>
+
+        <section class="spi-case" id="updates" aria-labelledby="case-2">
+          <div class="spi-case__bar spi-case__bar--teal">
+            <h2 class="spi-case__head" id="case-2">
+              <span class="spi-case__code">[2.0]</span> LATEST GAME UPDATES
+            </h2>
+            <a class="spi-case__bar-link" href="/updates/">
+              All {seedMeta.updateCount} Devlogs
+            </a>
+          </div>
+          <p class="spi-rule-dek">
+            <strong>General Rule:</strong> Deterministic itch.io devlog sync across all{' '}
+            {seedMeta.gameCount} public titles.
+          </p>
+
+          <div class="spi-case__body">
+            <aside class="spi-dispatch-box" aria-label="Weekly Studio Dispatch">
+              <div class="spi-dispatch-box__top">
+                <span class="spi-counter-stamp">WEEKLY DISPATCH</span>
+                <span class="spi-dispatch-box__meta">
+                  {studioDispatch.periodStart} to {studioDispatch.periodEnd} | Hammerstein-7B ($0/mo)
+                </span>
+              </div>
+              <p class="spi-dispatch-box__headline">{studioDispatch.headline}</p>
+              <p class="spi-dispatch-box__disclaimer">
+                Optional local Hammerstein-7B studio roundup. Deterministic version records appear
+                below.
+              </p>
+            </aside>
+
+            <ol class="spi-update-list" aria-label="Newest game devlogs">
+              {
+                latestSeven.map((item) => (
+                  <li class="spi-update-row">
+                    <span class="spi-mono">{item.date}</span>
+                    <span
+                      class:list={[
+                        'spi-counter-chip',
+                        { 'spi-counter-chip--olive': item.version.startsWith('1.') },
+                      ]}
+                    >
+                      {item.version}
+                    </span>
+                    <div>
+                      <a class="spi-update-row__title" href={item.devlogUrl}>
+                        {item.gameName}
+                      </a>
+                      <span class="spi-update-row__note">{item.shortNote}</span>
+                    </div>
+                  </li>
+                ))
+              }
+            </ol>
+
+            <div class="spi-actions-row">
+              <a class="spi-btn spi-btn--full" href="/updates/">
+                Open Full Updates Feed ({seedMeta.updateCount} Devlogs)
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- [3.0] CONFLICT SIMULATIONS LLC (31 TITLES) -->
+      <section class="spi-case spi-section-gap" id="catalog" aria-labelledby="case-3">
+        <div class="spi-case__bar">
+          <h2 class="spi-case__head" id="case-3">
+            <span class="spi-case__code">[3.0]</span> CONFLICT SIMULATIONS LLC ({seedMeta.gameCount}{' '}
+            TITLES)
+          </h2>
+          <a class="spi-case__bar-link" href="/conflict-simulations-llc/">
+            Full 31-Title Catalog
+          </a>
+        </div>
+        <p class="spi-rule-dek">
+          <strong>General Rule:</strong> Flagship digital releases pinned first, followed by the full{' '}
+          {seedMeta.gameCount}-title live itch.io roster synced from seed data.
+        </p>
+
+        <div class="spi-case__body">
+          <div class="spi-flagship-grid" aria-label="Flagship releases">
+            {
+              topCovers.map((game) => (
+                <article class="spi-game-card">
+                  {game.coverImage && (
+                    <a class="spi-game-card__art" href={game.gameUrl}>
+                      <img
+                        src={game.coverImage}
+                        alt={game.coverAlt ?? `${game.name} cover`}
+                        width="480"
+                        height="300"
+                        loading="lazy"
+                      />
+                    </a>
+                  )}
+                  <div class="spi-game-card__body">
+                    <div class="spi-game-card__meta">
+                      <span class="spi-counter-chip">{game.latestVersion}</span>
+                      <span class="spi-mono">{game.updateCount} logs</span>
+                    </div>
+                    <h3 class="spi-game-card__title">
+                      <a href={game.gameUrl}>{game.name}</a>
+                    </h3>
+                    <p class="spi-game-card__note">{game.shortNote}</p>
+                  </div>
+                </article>
+              ))
+            }
+          </div>
+
+          <div class="spi-roster-grid" aria-label="Complete 31-title Conflict Simulations roster">
+            {
+              catalogOrderedFlagshipsFirst.map((game, idx) => (
+                <div class:list={['spi-roster-cell', { 'spi-roster-cell--flagship': game.flagship }]}>
+                  <div class="spi-roster-cell__left">
+                    <span class="spi-roster-cell__idx">{String(idx + 1).padStart(2, '0')}</span>
+                    <a class="spi-roster-cell__name" href={game.gameUrl}>
+                      {game.name}
+                    </a>
+                    <span class="spi-roster-cell__meta">
+                      {game.latestDate} | {game.updateCount}{' '}
+                      {game.updateCount === 1 ? 'log' : 'logs'}
+                    </span>
+                  </div>
+                  <span
+                    class:list={[
+                      'spi-counter-chip',
+                      game.flagship ? 'spi-counter-chip--olive' : 'spi-counter-chip--screen',
+                    ]}
+                  >
+                    {game.latestVersion}
+                  </span>
+                </div>
+              ))
+            }
+          </div>
+
+          <div class="spi-actions-row">
+            <a class="spi-btn spi-btn--teal" href="/conflict-simulations-llc/">
+              Open Complete 31-Title Catalog
+            </a>
+            <a class="spi-btn spi-btn--outline" href="/updates/">
+              Filterable Devlogs ({seedMeta.updateCount})
+            </a>
+            <a class="spi-btn spi-btn--outline" href={seedMeta.publisherUrl}>
+              Visit itch.io Storefront
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- [4.0] WRITING -->
+      <section class="spi-case spi-section-gap" id="writing" aria-labelledby="case-4">
+        <div class="spi-case__bar">
+          <h2 class="spi-case__head" id="case-4">
+            <span class="spi-case__code">[4.0]</span> WRITING ({writingEntries.length} ENTRIES)
+          </h2>
+          <a class="spi-case__bar-link" href="/writing">Writing Archive</a>
+        </div>
+        <p class="spi-rule-dek">
+          <strong>General Rule:</strong> Essays on AI-assisted engineering, verification gates,
+          wargame design, and honest negative results.
+        </p>
+
+        <div class="spi-case__body">
+          <div class="spi-writing-layout">
+            <aside class="spi-start-here" aria-labelledby="spi-start-here-head">
+              <span class="spi-counter-stamp spi-counter-stamp--deep" id="spi-start-here-head">
+                CASE 4.04 | START HERE
+              </span>
+              <h3 class="spi-start-here__title">{featured.data.title}</h3>
+              <p class="spi-start-here__desc">{featured.data.description}</p>
+              <div class="spi-actions-row">
+                <a class="spi-btn" href={`/writing/${featured.id}`}>Read the Post</a>
+              </div>
+            </aside>
+
+            <ol class="spi-essay-list">
+              {
+                writingEntries.map((post) => (
+                  <li class="spi-essay-item">
+                    <span class="spi-mono">
+                      [{post.code}] {post.date}
+                    </span>
+                    <div>
+                      <a class="spi-essay-item__title" href={post.href}>
+                        {post.title}
+                      </a>
+                      <p class="spi-essay-item__desc">{post.desc}</p>
+                    </div>
+                  </li>
+                ))
+              }
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- [5.0] TOOLS & BUSINESSES -->
+      <section class="spi-case spi-section-gap" id="tools" aria-labelledby="case-5">
+        <div class="spi-case__bar">
+          <h2 class="spi-case__head" id="case-5">
+            <span class="spi-case__code">[5.0]</span> TOOLS &amp; BUSINESSES
+          </h2>
+          <a class="spi-case__bar-link" href="/kit">Explore wright-kit</a>
+        </div>
+        <p class="spi-rule-dek">
+          <strong>General Rule:</strong> Four active businesses, four public engineering tools, four
+          creative projects, and the Brooklyn music archive.
+        </p>
+
+        <div class="spi-case__body">
+          <div class="spi-quad-grid" aria-label="Active businesses">
+            {
+              businesses.map((biz, idx) => (
+                <article class="spi-spec-card">
+                  <span class="spi-counter-stamp spi-counter-stamp--teal">
+                    5.1.{idx + 1} | {biz.since}
+                  </span>
+                  <h3 class="spi-spec-card__title">
+                    <a href={biz.href}>{biz.title}</a>
+                  </h3>
+                  <p class="spi-spec-card__desc">{biz.desc}</p>
+                </article>
+              ))
+            }
+          </div>
+
+          <div class="spi-quad-grid spi-section-gap" aria-label="Engineering tools and models">
+            {
+              tools.map((tool, idx) => (
+                <article class="spi-spec-card">
+                  <span class="spi-counter-stamp">5.2.{idx + 1} | TOOL</span>
+                  <h3 class="spi-spec-card__title">
+                    <a href={tool.href}>{tool.title}</a>
+                  </h3>
+                  <p class="spi-spec-card__desc">{tool.desc}</p>
+                  {tool.command && <code class="spi-code-line">{tool.command}</code>}
+                  <div class="spi-spec-kv">
+                    {tool.specs.map((spec) => (
+                      <span>
+                        <strong>{spec.k}</strong>
+                        {spec.v}
+                      </span>
+                    ))}
+                  </div>
+                </article>
+              ))
+            }
+          </div>
+
+          <div class="spi-quad-grid spi-section-gap" aria-label="Selected projects">
+            {
+              projects.map((proj, idx) => (
+                <article class="spi-spec-card">
+                  <span class="spi-counter-chip spi-counter-chip--screen">5.3.{idx + 1}</span>
+                  <h3 class="spi-spec-card__title">
+                    <a href={proj.href}>{proj.title}</a>
+                  </h3>
+                  <p class="spi-spec-card__desc">{proj.desc}</p>
+                </article>
+              ))
+            }
+          </div>
+
+          <div class="spi-music-strip" aria-label="Music archive">
+            <div>
+              <strong>[5.4] MUSIC:</strong>{' '}
+              <a href={musicInfo.href}>{musicInfo.title}</a> — {musicInfo.desc}
+            </div>
+            <a class="spi-btn spi-btn--outline" href={musicInfo.href}>Listen to Le Rug</a>
+          </div>
+        </div>
+      </section>
+    </div>
   </main>
 </BaseLayout>
-
-<style>
-  /* Home: the name under its ink-blue guides with the statement beside it, the
-     identity line under both, then the commissions with every price. The name
-     holds seven columns, not twelve, so the first screen at 1440x900 reaches the
-     prices; each item on that screen shows once (the header leaves the locator
-     and the address to this hero on /). The hero sits on a paper-2 plate, so
-     the change of paper, not a wide gap, divides it from the commissions; it
-     and Start here are the page's two bands. */
-  .home-masthead {
-    background: var(--color-paper-2);
-  }
-  .home-masthead__grid {
-    display: grid;
-    grid-template-columns: repeat(12, minmax(0, 1fr));
-    column-gap: var(--gap-columns);
-    row-gap: var(--space-lg);
-    align-items: center;
-    padding-block: var(--space-xl);
-  }
-  .home-identity {
-    display: contents;
-  }
-  .home-counter-badge {
-    grid-column: 1;
-    grid-row: 2;
-    width: 100%;
-    max-width: 80px;
-    height: auto;
-  }
-  .home-name {
-    grid-column: 1 / span 7;
-    grid-row: 1;
-    position: relative;
-    max-width: none;
-    font-size: var(--text-poster-7);
-    line-height: 1;
-    letter-spacing: -0.03em;
-    white-space: nowrap;
-  }
-  .home-name__w {
-    margin-right: -0.09em;
-  }
-  /* The guides: ink-blue hairlines at the face's cap height and baseline. */
-  .home-name::before,
-  .home-name::after {
-    content: '';
-    position: absolute;
-    left: 0;
-    right: 0;
-    border-top: var(--rule-hair) solid var(--color-accent);
-    pointer-events: none;
-  }
-  .home-name::before {
-    top: round(down, 0.105em, 1px);
-  }
-  .home-name::after {
-    top: round(down, 0.89em, 1px);
-  }
-  .home-name__set {
-    position: relative;
-    display: inline-block;
-  }
-  .home-identity__line {
-    grid-column: 2 / -1;
-    grid-row: 2;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: var(--space-sm) var(--space-lg);
-  }
-  .home-dek {
-    font-size: var(--text-lead);
-    line-height: 1.45;
-    color: var(--color-ink);
-  }
-  .home-locator {
-    display: flex;
-    flex-wrap: wrap;
-    padding-left: var(--space-lg);
-    border-left: var(--rule-hair) solid var(--color-rule);
-    font-size: var(--text-sm);
-    color: var(--color-muted);
-    font-variant-numeric: tabular-nums;
-  }
-  .home-locator > span + span {
-    margin-left: var(--space-md);
-    padding-left: var(--space-md);
-    border-left: var(--rule-hair) solid var(--color-rule);
-  }
-  .home-action {
-    margin-left: auto;
-  }
-  .home-bio-panel {
-    grid-column: 8 / -1;
-    grid-row: 1;
-    padding-left: var(--space-lg);
-    border-left: var(--rule-hair) solid var(--color-rule);
-  }
-  .home-bio-text {
-    max-width: 36ch;
-    font-family: var(--font-display);
-    font-size: var(--text-xl);
-    line-height: 1.3;
-    letter-spacing: -0.01em;
-    color: var(--color-ink);
-  }
-
-  /* Commissions: the flagship on seven columns, the three services as ruled
-     rows beside it, so every title and price sits at the top of its column. */
-  .home-services {
-    padding-block: var(--space-lg) var(--section-gap);
-  }
-  .home-services__header {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: var(--space-md) var(--space-xl);
-    padding-bottom: var(--space-md);
-    border-bottom: var(--rule-hair) solid var(--color-ink);
-  }
-  .home-services__title-group {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: var(--space-xs) var(--space-lg);
-  }
-  .section-heading {
-    font-size: var(--text-section);
-  }
-  .home-services__dek {
-    font-size: var(--text-lead);
-    color: var(--color-ink-2);
-  }
-  .home-services__header > .btn-secondary {
-    align-self: center;
-  }
-  .home-services__grid {
-    display: grid;
-    grid-template-columns: repeat(12, minmax(0, 1fr));
-    column-gap: var(--gap-columns);
-    align-items: start;
-  }
-  .flagship-offer {
-    grid-column: 1 / span 7;
-    display: grid;
-    grid-template-areas:
-      'body'
-      'image'
-      'cta';
-    row-gap: var(--space-lg);
-    padding: var(--space-md) 0 var(--space-xl);
-  }
-  .flagship-offer__body {
-    grid-area: body;
-    display: grid;
-    gap: var(--space-xs);
-    align-content: start;
-  }
-  .flagship-offer__top {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: var(--space-xs) var(--space-lg);
-    padding-bottom: var(--space-sm);
-  }
-  .flagship-offer__title {
-    max-width: none;
-    font-size: var(--text-3xl);
-    line-height: 1.1;
-  }
-  .flagship-offer__title a,
-  .service-card__title a {
-    text-decoration-color: var(--color-rule-2);
-  }
-  .flagship-offer__title a:hover,
-  .service-card__title a:hover {
-    text-decoration-color: var(--color-accent);
-  }
-  .flagship-offer__price,
-  .service-card__meta {
-    font-size: var(--text-md);
-    font-weight: 500;
-    color: var(--color-ink);
-    font-variant-numeric: tabular-nums;
-  }
-  .flagship-offer__top > .flagship-offer__price {
-    font-family: var(--font-display);
-    font-size: var(--text-xl);
-    font-weight: 400;
-    letter-spacing: var(--tracking-display);
-    white-space: nowrap;
-  }
-  .flagship-offer__lead {
-    font-family: var(--font-display);
-    font-size: var(--text-xl);
-    line-height: 1.3;
-    color: var(--color-ink);
-  }
-  .flagship-offer__proof {
-    color: var(--color-ink-2);
-  }
-  .flagship-offer__image {
-    grid-area: image;
-    display: block;
-    line-height: 0;
-  }
-  .flagship-offer__image img {
-    width: 100%;
-    height: auto;
-    aspect-ratio: 16 / 10;
-    object-fit: cover;
-    outline: var(--rule-hair) solid var(--color-rule-2);
-    outline-offset: -1px;
-  }
-  .flagship-offer__image:focus-visible {
-    outline-offset: var(--space-2xs);
-  }
-  .dispatch-cta-row {
-    grid-area: cta;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: var(--space-md) var(--space-lg);
-  }
-  .dispatch-cta-row .flagship-offer__price {
-    font-weight: 400;
-  }
-  .service-ledger-stack {
-    grid-column: 8 / -1;
-    display: grid;
-    padding-left: var(--space-xl);
-    border-left: var(--rule-hair) solid var(--color-rule);
-  }
-  .service-card {
-    display: grid;
-    row-gap: var(--space-xs);
-    padding: var(--space-md) 0 var(--space-lg);
-    border-bottom: var(--rule-hair) solid var(--color-rule);
-  }
-  .service-card:last-child {
-    border-bottom: 0;
-  }
-  .service-card__header {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: var(--space-2xs) var(--space-md);
-  }
-  .service-card__title {
-    max-width: none;
-    font-size: var(--text-title);
-  }
-  /* Every service's price takes the same slot, its own line under the
-     title, whether or not the title leaves room beside it. */
-  .service-card__meta {
-    flex-basis: 100%;
-  }
-  .service-card > p {
-    max-width: var(--measure);
-    color: var(--color-ink-2);
-  }
-
-  /* Start here: a paper band. The deck adds no padding under Music: the
-     directory's own section gap (144px) is the space above the footer, as on
-     every other page. */
-  .home-lower-grid {
-    display: grid;
-    gap: var(--section-gap-s);
-  }
-  .featured-essay {
-    display: grid;
-    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
-    column-gap: var(--gap-columns);
-    row-gap: var(--space-lg);
-    padding: var(--space-3xl) var(--space-xl);
-    background: var(--color-paper-2);
-  }
-  .featured-essay > * {
-    grid-column: 2;
-    margin: 0;
-  }
-  .featured-essay > .featured-essay__head {
-    grid-column: 1;
-    grid-row: 1 / span 3;
-    font-size: var(--text-2xl);
-  }
-  .featured-essay__title {
-    max-width: 20ch;
-    font-size: var(--text-display);
-    line-height: 1.02;
-    font-variation-settings: 'opsz' var(--display-optical);
-  }
-  .featured-essay__summary {
-    max-width: 48ch;
-    font-size: var(--text-lead);
-    color: var(--color-ink-2);
-  }
-  .featured-essay .cta {
-    justify-self: start;
-  }
-
-  /* The index */
-  .home-index-column {
-    display: grid;
-    gap: var(--section-gap-s);
-  }
-  .index-block .entries {
-    margin-top: 0;
-  }
-  .index-block .section-subhead {
-    margin-bottom: var(--space-md);
-  }
-  .index-block--grid .entries {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    column-gap: var(--gap-columns);
-  }
-  .index-block--grid .entries > li {
-    grid-template-columns: minmax(0, 1fr);
-    align-content: start;
-    row-gap: var(--space-sm);
-    padding: var(--space-xl) var(--space-lg) var(--space-xl) 0;
-    border-bottom: 0;
-    border-right: var(--rule-hair) solid var(--color-rule);
-  }
-  .index-block--grid .entries > li:last-child {
-    border-right: 0;
-  }
-  .index-block--grid .entry-title {
-    font-size: var(--text-xl);
-  }
-  /* Music: one row under its head, set from the first column like every
-     other section's content, the line on eight columns and Listen at the
-     row's end (the commissions header's text-and-action pattern). */
-  .music-block {
-    display: grid;
-    grid-template-columns: repeat(12, minmax(0, 1fr));
-    column-gap: var(--gap-columns);
-    row-gap: var(--space-lg);
-    align-items: end;
-  }
-  .music-block > .section-head {
-    grid-column: 1 / -1;
-  }
-  .music-block > p {
-    grid-column: 1 / span 8;
-    font-family: var(--font-display);
-    font-size: var(--text-xl);
-    line-height: 1.35;
-    color: var(--color-ink);
-  }
-  .music-block > .follow {
-    grid-column: 9 / -1;
-    justify-self: end;
-  }
-  .music-block .muted {
-    color: var(--color-ink-2);
-  }
-
-  /* Laptop widths: the identity line wraps, so the counter holds its first
-     line and the statement steps down to stay near the name's height. */
-  @media (min-width: 60.0625rem) and (max-width: 75rem) {
-    .home-counter-badge {
-      align-self: start;
-    }
-    .home-action {
-      margin-left: 0;
-    }
-    .home-bio-text {
-      font-size: var(--text-lg);
-    }
-  }
-  @media (max-width: 60rem) {
-    .home-masthead__grid {
-      row-gap: var(--space-lg);
-      align-items: start;
-      padding-block: var(--space-xl) var(--space-2xl);
-    }
-    .home-name {
-      grid-column: 1 / -1;
-      margin-bottom: var(--space-sm);
-      font-size: var(--text-poster);
-    }
-    .home-counter-badge {
-      grid-column: 1 / span 4;
-      max-width: 112px;
-    }
-    .home-identity__line {
-      grid-column: 1 / -1;
-      grid-row: 3;
-      display: grid;
-      justify-items: start;
-      gap: var(--space-md);
-    }
-    .home-locator {
-      padding-left: 0;
-      border-left: 0;
-    }
-    .home-action {
-      margin: var(--space-xs) 0 0;
-    }
-    .home-bio-panel {
-      grid-column: 1 / -1;
-      grid-row: 4;
-      margin-top: var(--space-md);
-      padding-top: var(--space-lg);
-      padding-left: 0;
-      border-top: var(--rule-hair) solid var(--color-rule);
-      border-left: 0;
-    }
-    .home-services {
-      padding-top: var(--section-gap-s);
-    }
-    .flagship-offer,
-    .service-ledger-stack {
-      grid-column: 1 / -1;
-    }
-    .service-ledger-stack {
-      padding-left: 0;
-      border-top: var(--rule-hair) solid var(--color-rule);
-      border-left: 0;
-    }
-    .featured-essay,
-    .music-block {
-      grid-template-columns: minmax(0, 1fr);
-    }
-    .featured-essay > *,
-    .featured-essay > .featured-essay__head,
-    .music-block > p,
-    .music-block > .follow {
-      grid-column: 1;
-      grid-row: auto;
-    }
-    .music-block {
-      row-gap: var(--space-md);
-    }
-    .music-block > .follow {
-      justify-self: start;
-    }
-    .featured-essay {
-      padding: var(--space-2xl) var(--space-lg);
-    }
-    .featured-essay__title {
-      font-size: var(--text-display-s);
-    }
-    .index-block--grid .entries {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-    .index-block--grid .entries > li {
-      border-right: 0;
-      border-bottom: var(--rule-hair) solid var(--color-rule);
-    }
-  }
-  @media (max-width: 40rem) {
-    .home-counter-badge {
-      max-width: 112px;
-    }
-    .index-block--grid .entries {
-      grid-template-columns: minmax(0, 1fr);
-    }
-    .index-block--grid .entries > li {
-      padding-right: 0;
-    }
-  }
-</style>

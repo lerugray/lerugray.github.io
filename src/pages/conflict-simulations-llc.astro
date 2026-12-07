@@ -1,239 +1,365 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import {
+  catalogOrderedFlagshipsFirst,
+  cslSiteDossiers,
+  flagshipGamesWithCovers,
+  gameCategories,
+  seedMeta,
+} from '@/data/site-data';
 ---
 
 <BaseLayout
   title="Conflict Simulations LLC | Ray Weiss"
-  description="Conflict Simulations LLC. Ray Weiss's imprint for historical board wargames and digital games."
+  description="Conflict Simulations LLC. Ray Weiss's imprint for historical board wargames and 31 live digital games on itch.io."
+  fullBleed={true}
 >
-  <main class="doc">
-    <div class="doc__frame">
-      <header class="page-heading">
-        <h1>Conflict Simulations LLC</h1>
-        <p class="dek">Ray Weiss's imprint for board wargames and digital games.</p>
-      </header>
-
-      <div class="meta-strip-row">
-        <p class="meta-row">
-          <span>~30 published wargames</span>
-<span>CSR Award nominee</span>
-<span>Published by Multi-Man Publishing (Rostov 41, SCS series)</span>
-        </p>
-      </div>
-
-      <figure>
+  <section class="spi-masthead spi-masthead--sub" aria-label="Conflict Simulations LLC masthead">
+    <div class="spi-wrap spi-masthead__grid">
+      <a class="spi-counter-plate spi-counter-plate--sm" href="/" aria-label="Back to front page">
         <img
-          src="/images/csl/gnw-cover.webp"
-          alt="The Great Northern War box cover. Peter the Great in armor with faction emblems for Saxony, the Ottoman Empire, and Poland. CSL logo and A Game by Ray Weiss credit."
-          width="800"
+          src="/counter-rw.svg"
+          alt="Ray Weiss unit counter"
+          width="68"
+          height="68"
           loading="eager"
         />
-        <figcaption>
-          The Great Northern War (2023)
-        </figcaption>
-      </figure>
-
-      <section>
-        <h2>
-          Board wargames
-        </h2>
-        <div class="prose-body">
-          <p>
-            Operational and strategic-scale historical wargames. Print-on-demand fulfillment out of
-            Brooklyn. The full catalog is at <a href="https://consimsltd.com/shop"
-              >consimsltd.com/shop</a
-            >.
-          </p>
-          <p>
-            Selected titles: 1950 Korea, 1973 Arab-Israeli War, Alma, Koniggratz, Imperial Bayonets,
-            DAMOS.
-          </p>
+      </a>
+      <div class="spi-title-block">
+        <h1 class="spi-wordmark spi-wordmark--sub">CONFLICT SIMULATIONS LLC</h1>
+        <p class="spi-role">
+          Ray Weiss's imprint for historical board wargames and {seedMeta.gameCount} live digital
+          titles on itch.io.
+        </p>
+        <div class="spi-cred-row">
+          <span class="spi-counter-stamp">~30 PUBLISHED WARGAMES</span>
+          <span class="spi-counter-stamp spi-counter-stamp--teal">3 CSR AWARD NOMINATIONS</span>
+          <span class="spi-coord">Multi-Man Publishing (Rostov 41, SCS)</span>
         </div>
-        <figure>
-          <img
-            src="/images/csl/gnw-gameplay.webp"
-            alt="The Great Northern War in play. Board with wooden army pieces, diplomacy track, and playing cards on a table."
-            width="800"
-            loading="lazy"
-          />
-          <figcaption>
-            The Great Northern War, mid-game
-          </figcaption>
-        </figure>
+      </div>
+      <div class="spi-actions-row">
+        <a class="spi-btn spi-btn--teal" href="/updates/">
+          Updates Feed [{seedMeta.updateCount}]
+        </a>
+        <a class="spi-btn spi-btn--outline" href={seedMeta.publisherUrl}>itch.io Storefront</a>
+        <a class="spi-btn spi-btn--outline" href="https://consimsltd.com/shop">Print Shop</a>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="spi-main">
+    <div class="spi-wrap">
+      <!-- [3.1] FLAGSHIP RELEASES -->
+      <section class="spi-case" aria-labelledby="csl-flagships-head">
+        <div class="spi-case__bar spi-case__bar--teal">
+          <h2 class="spi-case__head" id="csl-flagships-head">
+            <span class="spi-case__code">[3.1]</span> FLAGSHIP RELEASES
+          </h2>
+          <a class="spi-case__bar-link" href={seedMeta.publisherUrl}>
+            conflict-simulations-llc.itch.io
+          </a>
+        </div>
+        <p class="spi-rule-dek">
+          <strong>General Rule:</strong> Pinned flagship digital games with live screenshots, latest
+          build codes, and direct devlog records.
+        </p>
+
+        <div class="spi-case__body">
+          <div class="spi-flagship-grid">
+            {
+              flagshipGamesWithCovers.slice(0, 6).map((game) => (
+                <article class="spi-game-card">
+                  {game.coverImage && (
+                    <a class="spi-game-card__art" href={game.gameUrl}>
+                      <img
+                        src={game.coverImage}
+                        alt={game.coverAlt ?? `${game.name} cover`}
+                        width="480"
+                        height="300"
+                        loading="eager"
+                      />
+                    </a>
+                  )}
+                  <div class="spi-game-card__body">
+                    <div class="spi-game-card__meta">
+                      <span class="spi-counter-chip spi-counter-chip--olive">
+                        {game.latestVersion}
+                      </span>
+                      <span class="spi-mono">{game.latestDate}</span>
+                    </div>
+                    <h3 class="spi-game-card__title">
+                      <a href={game.gameUrl}>{game.name}</a>
+                    </h3>
+                    <p class="spi-game-card__note">{game.shortNote}</p>
+                    <div class="spi-spec-kv">
+                      <span>
+                        <strong>Logs</strong>
+                        {game.updateCount}
+                      </span>
+                      {game.localPage && <a href={game.localPage}>Site Page</a>}
+                    </div>
+                  </div>
+                </article>
+              ))
+            }
+          </div>
+        </div>
       </section>
 
-      <section>
-        <h2>
-          Digital games
-        </h2>
-        <div class="prose-body">
-          <p>
-            Digital titles under the CSL brand on itch, plus Sandkasten free in the browser. The
-            itch catalog is at <a href="https://conflict-simulations-llc.itch.io"
-              >conflict-simulations-llc.itch.io</a
-            >.
+      <!-- [3.2] COMPLETE 31-TITLE ORDER OF BATTLE -->
+      <section class="spi-case spi-section-gap" aria-labelledby="csl-oob-head" data-filter-root>
+        <div class="spi-case__bar">
+          <h2 class="spi-case__head" id="csl-oob-head">
+            <span class="spi-case__code">[3.2]</span> COMPLETE {seedMeta.gameCount}-TITLE ORDER OF
+            BATTLE
+          </h2>
+          <span class="spi-counter-stamp">{seedMeta.updateCount} VERIFIED DEVLOGS</span>
+        </div>
+
+        <div class="spi-filter-bar" role="region" aria-label="Filter catalog games">
+          <div class="spi-filter-pills" role="group" aria-label="Category filter">
+            <button
+              type="button"
+              class="spi-filter-btn is-active"
+              data-filter-category="all"
+              aria-pressed="true"
+            >
+              All ({seedMeta.gameCount})
+            </button>
+            {
+              gameCategories.map((cat) => (
+                <button
+                  type="button"
+                  class="spi-filter-btn"
+                  data-filter-category={cat}
+                  aria-pressed="false"
+                >
+                  {cat}
+                </button>
+              ))
+            }
+          </div>
+
+          <label class="sr-only" for="csl-catalog-search">Search catalog</label>
+          <input
+            id="csl-catalog-search"
+            type="search"
+            class="spi-filter-input"
+            placeholder="Filter by game title or note"
+            data-filter-search
+          />
+
+          <button type="button" class="spi-filter-btn" data-filter-reset>Reset</button>
+
+          <span class="spi-filter-count" data-filter-count data-unit="titles">
+            {catalogOrderedFlagshipsFirst.length} titles
+          </span>
+        </div>
+
+        <div class="spi-table-wrap">
+          <table class="spi-table">
+            <thead>
+              <tr>
+                <th scope="col">No.</th>
+                <th scope="col">Title</th>
+                <th scope="col">Class</th>
+                <th scope="col">Build</th>
+                <th scope="col">Updated</th>
+                <th scope="col">Logs</th>
+                <th scope="col">Latest Devlog</th>
+              </tr>
+            </thead>
+            <tbody>
+              {
+                catalogOrderedFlagshipsFirst.map((game, idx) => (
+                  <tr
+                    data-filter-row
+                    data-game={game.slug}
+                    data-category={game.category}
+                    data-search={`${game.name} ${game.category} ${game.latestVersion} ${game.latestTitle}`}
+                  >
+                    <td class="spi-mono">{String(idx + 1).padStart(2, '0')}</td>
+                    <td>
+                      <a class="spi-game-link" href={game.gameUrl}>
+                        {game.name}
+                      </a>
+                      {game.flagship && (
+                        <>
+                          {' '}
+                          <span class="spi-counter-stamp">FLAGSHIP</span>
+                        </>
+                      )}
+                      {game.localPage && (
+                        <>
+                          {' '}
+                          <a class="spi-mono" href={game.localPage}>
+                            [Dossier]
+                          </a>
+                        </>
+                      )}
+                    </td>
+                    <td class="spi-mono">{game.category}</td>
+                    <td>
+                      <span
+                        class:list={[
+                          'spi-counter-chip',
+                          game.flagship ? 'spi-counter-chip--olive' : 'spi-counter-chip--teal',
+                        ]}
+                      >
+                        {game.latestVersion}
+                      </span>
+                    </td>
+                    <td class="spi-mono">{game.latestDate}</td>
+                    <td class="spi-mono">{game.updateCount}</td>
+                    <td>
+                      <a href={game.latestDevlogUrl}>{game.shortNote}</a>
+                    </td>
+                  </tr>
+                ))
+              }
+            </tbody>
+          </table>
+          <p class="spi-empty" data-filter-empty hidden>
+            No titles match your search. Click Reset to restore all {seedMeta.gameCount} Conflict
+            Simulations releases.
           </p>
         </div>
-        <div>
-          <div class="table-scroll" role="region" aria-label="Scrollable table" tabindex="0">
-            <table>
+      </section>
+
+      <!-- [3.3] BOARD WARGAMES & PHOTOGRAPHS (PRESERVED ARCHIVE) -->
+      <section class="spi-case spi-section-gap" aria-labelledby="csl-board-head">
+        <div class="spi-case__bar">
+          <h2 class="spi-case__head" id="csl-board-head">
+            <span class="spi-case__code">[3.3]</span> BOARD WARGAMES &amp; TABLETOP ARCHIVE
+          </h2>
+          <a class="spi-case__bar-link" href="https://consimsltd.com/shop">consimsltd.com/shop</a>
+        </div>
+        <p class="spi-rule-dek">
+          <strong>General Rule:</strong> Operational and strategic-scale historical wargames.
+          Print-on-demand fulfillment out of Brooklyn since 2017.
+        </p>
+
+        <div class="spi-case__body">
+          <div class="spi-dual-grid">
+            <div>
+              <p class="spi-prose">
+                Operational and strategic-scale historical wargames. Print-on-demand fulfillment out
+                of Brooklyn. Around thirty board titles, three Charles S. Roberts Award nominations,
+                and <strong>Rostov 41</strong> published by Multi-Man Publishing under the SCS
+                series. The full board catalog is at{' '}
+                <a href="https://consimsltd.com/shop">consimsltd.com/shop</a>.
+              </p>
+              <p class="spi-prose">
+                Selected titles: 1950 Korea, 1973 Arab-Israeli War, Alma, Koniggratz, Imperial
+                Bayonets, DAMOS.
+              </p>
+            </div>
+            <figure class="spi-plate">
+              <img
+                src="/images/csl/gnw-cover.webp"
+                alt="The Great Northern War box cover. Peter the Great in armor with faction emblems for Saxony, the Ottoman Empire, and Poland. CSL logo and A Game by Ray Weiss credit."
+                width="800"
+                loading="lazy"
+              />
+              <figcaption class="spi-plate__cap">The Great Northern War (2023)</figcaption>
+            </figure>
+          </div>
+
+          <div class="spi-dual-grid spi-section-gap">
+            <figure class="spi-plate">
+              <img
+                src="/images/csl/gnw-gameplay.webp"
+                alt="The Great Northern War in play. Board with wooden army pieces, diplomacy track, and playing cards on a table."
+                width="800"
+                loading="lazy"
+              />
+              <figcaption class="spi-plate__cap">The Great Northern War, mid-game</figcaption>
+            </figure>
+            <figure class="spi-plate">
+              <img
+                src="/images/csl/prigozhin-map.webp"
+                alt="Prigozhin's March of Justice game map. Route from Rostov-on-Don to Moscow with cities, momentum track, and combat results table. Designer Ray Weiss, art by Ilya Kudriashov."
+                width="800"
+                loading="lazy"
+              />
+              <figcaption class="spi-plate__cap">
+                Prigozhin's March of Justice map (art: Ilya Kudriashov)
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- [3.4] DIGITAL SITE DOSSIERS & WARGAME DESIGN BOOK -->
+      <section class="spi-case spi-section-gap" aria-labelledby="csl-dossiers-head">
+        <div class="spi-case__bar">
+          <h2 class="spi-case__head" id="csl-dossiers-head">
+            <span class="spi-case__code">[3.4]</span> SITE DOSSIERS &amp; WARGAME DESIGN BOOK
+          </h2>
+          <a class="spi-case__bar-link" href="https://github.com/lerugray/wargame-design-book">
+            wargame-design-book
+          </a>
+        </div>
+
+        <div class="spi-case__body">
+          <div class="spi-table-wrap">
+            <table class="spi-table">
               <thead>
                 <tr>
-                  <th
-                    >Title</th
-                  >
-                  <th
-                    >Price</th
-                  >
-                  <th
-                    >Format</th
-                  >
-                  <th
-                    >Description</th
-                  >
+                  <th scope="col">Title</th>
+                  <th scope="col">Price</th>
+                  <th scope="col">Format</th>
+                  <th scope="col">Description</th>
                 </tr>
               </thead>
               <tbody>
-                <tr>
-                  <td>
-                    <a href="/devforge"
-                      >Devforge</a
-                    >
-                  </td>
-                  <td class="num">$9</td>
-                  <td>Windows desktop</td>
-                  <td>
-                    A game dev terminal that knows your project cold.
-                  </td>
-                </tr>
-                <tr>
-                  <td>
-                    <a
-                      href="/conflict-simulations-llc/veridian-contraption"
-                      >Veridian Contraption</a
-                    >
-                  </td>
-                  <td class="num">$3</td>
-                  <td>Rust terminal</td>
-                  <td>
-                    A world-simulator of considerable density and dubious intent.
-                  </td>
-                </tr>
-                <tr>
-                  <td>
-                    <a
-                      href="/conflict-simulations-llc/death-of-an-empire"
-                      >Death Of An Empire</a
-                    >
-                  </td>
-                  <td class="num">$3.99</td>
-                  <td>Rust terminal</td>
-                  <td>Franco-Prussian War, 1870.</td>
-                </tr>
-                <tr>
-                  <td>
-                    <a
-                      href="https://conflict-simulations-llc.itch.io/prigozhins-march-of-justice"
-                      >Prigozhin's March of Justice</a
-                    >
-                  </td>
-                  <td class="num">$2.99</td>
-                  <td>Digital</td>
-                  <td>
-                    Digital version of Ray's solitaire board wargame.
-                  </td>
-                </tr>
-                <tr>
-                  <td>
-                    <a href="/conflict-simulations-llc/zero-page">ZERO PAGE</a>
-                  </td>
-                  <td class="num">$6.99</td>
-                  <td>Windows, macOS, Linux, browser demo</td>
-                  <td>6502 assembly puzzles with bureaucratic dread.</td>
-                </tr>
-                <tr>
-                  <td>
-                    <a href="/conflict-simulations-llc/lesser-heavens">Lesser Heavens</a>
-                  </td>
-                  <td class="num">$6.99</td>
-                  <td>Windows, macOS, browser</td>
-                  <td>Fantasy 4X of faith and dominion. Early access.</td>
-                </tr>
-                <tr>
-                  <td>
-                    <a href="/conflict-simulations-llc/men-and-magic">Men and Magic</a>
-                  </td>
-                  <td class="num">$6.99</td>
-                  <td>Windows, macOS, Linux</td>
-                  <td>First-person dungeon crawl for six. Early access.</td>
-                </tr>
-                <tr>
-                  <td>
-                    <a href="/conflict-simulations-llc/darkness-on-the-edge-of-town"
-                      >Darkness on the Edge of Town</a
-                    >
-                  </td>
-                  <td class="num">$6.99</td>
-                  <td>Windows, macOS, Linux</td>
-                  <td>Turn-based roguelike in an unnamed tri-state. Early access.</td>
-                </tr>
-                <tr>
-                  <td>
-                    <a href="/conflict-simulations-llc/kreuzfeuer">Kreuzfeuer</a>
-                  </td>
-                  <td class="num">$9.99</td>
-                  <td>Windows, macOS</td>
-                  <td>Reformation-era roguelike CRPG. Early access.</td>
-                </tr>
-                <tr>
-                  <td>
-                    <a href="/conflict-simulations-llc/appendix-n">Appendix N</a>
-                  </td>
-                  <td class="num">$9.99</td>
-                  <td>Windows, macOS</td>
-                  <td>Procedural 0E campaigns as a PC roguelike. Early access.</td>
-                </tr>
-                <tr>
-                  <td>
-                    <a href="/conflict-simulations-llc/sandkasten">Sandkasten</a>
-                  </td>
-                  <td class="num">Free</td>
-                  <td>Browser</td>
-                  <td>Open-source naval and air wargame at csl-sandkasten.com.</td>
-                </tr>
+                {
+                  cslSiteDossiers.map((item) => (
+                    <tr>
+                      <td>
+                        <a class="spi-game-link" href={item.href}>
+                          {item.title}
+                        </a>
+                      </td>
+                      <td class="spi-mono">{item.price}</td>
+                      <td>{item.format}</td>
+                      <td>{item.desc}</td>
+                    </tr>
+                  ))
+                }
               </tbody>
             </table>
           </div>
-        </div>
-        <figure>
-          <img
-            src="/images/csl/prigozhin-map.webp"
-            alt="Prigozhin's March of Justice game map. Route from Rostov-on-Don to Moscow with cities, momentum track, and combat results table. Designer Ray Weiss, art by Ilya Kudriashov."
-            width="800"
-            loading="lazy"
-          />
-          <figcaption>
-            Prigozhin's March of Justice map (art: Ilya Kudriashov)
-          </figcaption>
-        </figure>
-      </section>
 
-      <section>
-        <h2>
-          A Contemporary Guide to Wargame Design
-        </h2>
-        <div class="prose-body">
-          <p>
-            A practitioner's book on designing historical wargames. Roughly twenty-three chapters,
-            drawing on thirty shipped titles. Drafting now; free online reader planned.
-          </p>
-          <p>
-            Public repo: <a href="https://github.com/lerugray/wargame-design-book"
-              >github.com/lerugray/wargame-design-book</a
-            >.
-          </p>
+          <div class="spi-dual-grid spi-section-gap">
+            <article class="spi-spec-card">
+              <span class="spi-counter-stamp spi-counter-stamp--teal">
+                PRINT ON DEMAND | BROOKLYN
+              </span>
+              <h3 class="spi-spec-card__title">~30 Published Tabletop Wargames</h3>
+              <p class="spi-spec-card__desc">
+                Operational and strategic-scale historical wargames since 2017, three Charles S.
+                Roberts nominations, and Rostov 41 published through Multi-Man Publishing.
+              </p>
+              <a href="https://consimsltd.com/shop">Browse consimsltd.com/shop</a>
+            </article>
+            <article class="spi-spec-card">
+              <span class="spi-counter-stamp">DRAFTING | PUBLIC REPO</span>
+              <h3 class="spi-spec-card__title">A Contemporary Guide to Wargame Design</h3>
+              <p class="spi-spec-card__desc">
+                A practitioner's book on designing historical wargames. Roughly twenty-three
+                chapters, drawing on thirty shipped titles. Drafting now; free online reader
+                planned.
+              </p>
+              <a href="https://github.com/lerugray/wargame-design-book">
+                github.com/lerugray/wargame-design-book
+              </a>
+            </article>
+          </div>
         </div>
       </section>
     </div>
   </main>
+
+  <script src="@/scripts/spi-filter.ts"></script>
 </BaseLayout>

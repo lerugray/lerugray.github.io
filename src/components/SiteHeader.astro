@@ -1,4 +1,11 @@
 ---
+import { founderProfile, seedMeta } from '@/data/site-data';
+
+interface Props {
+  flush?: boolean;
+}
+
+const { flush = false } = Astro.props;
 const currentPath = Astro.url.pathname;
 const path = currentPath.replace(/\/$/, '') || '/';
 const sectionPaths: Record<string, string[]> = {
@@ -16,73 +23,149 @@ const sectionPaths: Record<string, string[]> = {
 };
 const inSection = (section: string) =>
   (sectionPaths[section] || []).some((route) => path === route || path.startsWith(route + '/'));
-// On / the hero carries the locator and the address, so the header shows each once.
 const isHome = path === '/';
 ---
 
-<header class="site-header">
-  <div class="container site-header__inner">
-    <div class="brand-cluster">
-      <a href="/" aria-label="Ray Weiss">
-        <img class="brand-counter"
-          src="/counter-rw.svg"
-          width="96"
-          height="72"
-          alt="Ray Weiss unit counter"
-        />
-      </a>
-      <a class="brand-link" href="/" aria-current={isHome ? 'page' : undefined}>Ray Weiss</a>
-      {!isHome && <span class="brand-locator">Brooklyn, NY</span>}
+<header class:list={['site-header', { 'site-header--flush': flush }]}>
+  <div class="spi-dateline">
+    <div class="spi-wrap spi-dateline__inner">
+      <p class="spi-dateline__stamp">
+        THE TIME IS: DEC 2026 | {seedMeta.gameCount} LIVE TITLES ON ITCH | BROOKLYN, NY
+      </p>
+      <div class="spi-dateline__controls">
+        {
+          !isHome && (
+            <a class="spi-dateline__email" href={`mailto:${founderProfile.email}`}>
+              {founderProfile.email}
+            </a>
+          )
+        }
+        <button
+          type="button"
+          class="spi-theme-toggle"
+          id="spi-theme-toggle"
+          aria-pressed="false"
+          aria-label="Switch to dark mode"
+        >
+          <svg
+            class="spi-theme-toggle__icon"
+            viewBox="0 0 16 16"
+            width="13"
+            height="13"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+          >
+            <circle cx="8" cy="8" r="5.5"></circle>
+            <path d="M8 2.5A5.5 5.5 0 0 0 8 13.5Z" fill="currentColor"></path>
+          </svg>
+          <span data-theme-label>DARK MODE</span>
+        </button>
+      </div>
     </div>
-    <nav class="site-nav" aria-label="Site navigation">
-      <a
-        href="/services"
-        aria-current={currentPath === '/services' || currentPath.startsWith('/services/')
-          ? 'page'
-          : undefined}>Commissions</a
-      >
-      <a
-        href="/wargame-modules"
-        aria-current={currentPath === '/wargame-modules' ||
-        currentPath.startsWith('/wargame-modules/')
-          ? 'page'
-          : undefined}>Wargame Modules</a
-      >
-      <a
-        href="/writing"
-        aria-current={currentPath === '/writing' || currentPath.startsWith('/writing/')
-          ? 'page'
-          : undefined}>Writing</a
-      >
-      <a
-        href="/conflict-simulations-llc"
-        aria-current={inSection('/conflict-simulations-llc') ||
-        currentPath === '/conflict-simulations-llc' ||
-        currentPath.startsWith('/conflict-simulations-llc/')
-          ? 'page'
-          : undefined}>Businesses</a
-      >
-      <a
-        href="/kit"
-        aria-current={inSection('/kit') || currentPath === '/kit' || currentPath.startsWith('/kit/')
-          ? 'page'
-          : undefined}>Tools</a
-      >
-      <a
-        href="/about"
-        aria-current={inSection('/about') ||
-        currentPath === '/about' ||
-        currentPath.startsWith('/about/')
-          ? 'page'
-          : undefined}>About</a
-      >
-    </nav>
-    {
-      !isHome && (
-        <a class="header-contact" href="mailto:rweiss@consimsltd.com">
-          rweiss@consimsltd.com
+  </div>
+
+  <div class="spi-navbar">
+    <div class="spi-wrap spi-navbar__inner">
+      <div class="brand-cluster">
+        <a class="brand-counter-link" href="/" aria-label="Ray Weiss home">
+          <img
+            class="brand-counter"
+            src="/counter-rw.svg"
+            width="40"
+            height="40"
+            alt="Ray Weiss unit counter"
+            loading="eager"
+          />
         </a>
-      )
-    }
+        <a class="brand-link" href="/" aria-current={isHome ? 'page' : undefined}>Ray Weiss</a>
+      </div>
+
+      <nav class="spi-nav" aria-label="Site navigation">
+        <a
+          href="/services"
+          aria-current={path === '/services' || path.startsWith('/services/') ? 'page' : undefined}
+        >
+          Commissions
+        </a>
+        <a
+          href="/wargame-modules"
+          aria-current={path === '/wargame-modules' || path.startsWith('/wargame-modules/')
+            ? 'page'
+            : undefined}
+        >
+          Wargame Modules
+        </a>
+        <a
+          href="/updates/"
+          aria-current={path === '/updates' || path.startsWith('/updates/') ? 'page' : undefined}
+        >
+          Updates <span class="spi-nav__count">[{seedMeta.updateCount}]</span>
+        </a>
+        <a
+          href="/writing"
+          aria-current={path === '/writing' || path.startsWith('/writing/') ? 'page' : undefined}
+        >
+          Writing
+        </a>
+        <a
+          href="/conflict-simulations-llc"
+          aria-current={inSection('/conflict-simulations-llc') ||
+          path === '/conflict-simulations-llc' ||
+          path.startsWith('/conflict-simulations-llc/')
+            ? 'page'
+            : undefined}
+        >
+          Businesses
+        </a>
+        <a
+          href="/kit"
+          aria-current={inSection('/kit') || path === '/kit' || path.startsWith('/kit/')
+            ? 'page'
+            : undefined}
+        >
+          Tools
+        </a>
+        <a
+          href="/about"
+          aria-current={inSection('/about') || path === '/about' || path.startsWith('/about/')
+            ? 'page'
+            : undefined}
+        >
+          About
+        </a>
+      </nav>
+    </div>
   </div>
 </header>
+
+<script>
+  const toggleBtn = document.getElementById('spi-theme-toggle');
+  if (toggleBtn instanceof HTMLButtonElement) {
+    const labelEl = toggleBtn.querySelector('[data-theme-label]');
+
+    const syncToggle = (theme: string) => {
+      const isDark = theme === 'dark';
+      toggleBtn.setAttribute('aria-pressed', String(isDark));
+      toggleBtn.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
+      if (labelEl) {
+        labelEl.textContent = isDark ? 'LIGHT MODE' : 'DARK MODE';
+      }
+    };
+
+    const currentTheme = document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+    syncToggle(currentTheme);
+
+    toggleBtn.addEventListener('click', () => {
+      const nextTheme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = nextTheme;
+      try {
+        localStorage.setItem('spi-theme', nextTheme);
+      } catch {
+        // Storage disabled; theme remains active for current document.
+      }
+      syncToggle(nextTheme);
+    });
+  }
+</script>

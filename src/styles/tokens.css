@@ -1,22 +1,192 @@
+/* ==========================================================================
+   Redmond A. Simonsen / SPI Print-System Tokens (Light & Dark)
+   Strictly opaque matte archival surfaces: zero warm oat/cream, zero glass,
+   zero backdrop-filter, zero gradients, zero neon glow. WCAG AA >= 4.5:1.
+   ========================================================================== */
+
 :root {
   color-scheme: light;
-  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
-  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
-  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
-  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
-  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
-  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
-  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
-  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
-  --color-paper: oklch(96.5% 0.016 82); --color-paper-2: oklch(93.5% 0.02 80); --color-paper-3: oklch(89% 0.024 78);
-  --color-ink: oklch(17% 0.012 60); --color-ink-2: oklch(28% 0.014 60); --color-muted: oklch(49% 0.014 65);
-  --color-rule: oklch(80% 0.018 75); --color-rule-2: oklch(66% 0.02 72);
-  --color-accent: oklch(45% 0.18 262); --color-accent-ink: oklch(97% 0.012 82); --color-focus: oklch(50% 0.18 262);
-  --color-guide: oklch(55% 0.16 262 / 0.5);
-  --font-display: 'Newsreader', Georgia, serif; --font-body: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-outlier: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
-  --radius-card: 0; --radius-pill: 0; --rule-hair: 1px;
+
+  /* Spacing scale */
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 144px;
+
+  /* Type scale */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5625rem;
+  --text-2xl: 1.953rem;
+  --text-3xl: 2.441rem;
+  --text-display-s: clamp(2rem, 3.2vw + 0.5rem, 3.15rem);
+  --text-display: clamp(2.25rem, 4vw + 0.75rem, 4rem);
+  --text-section: clamp(1.65rem, 2vw + 0.8rem, 2.5rem);
+  --text-title: clamp(1.2rem, 0.75vw + 0.875rem, 1.5rem);
+  --text-lead: clamp(1.0625rem, 0.35vw + 0.95rem, 1.25rem);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+
+  /* Layout geometry */
+  --container: 1380px;
+  --gutter: 24px;
+  --gap-columns: 28px;
+  --section-gap-s: 56px;
+  --section-gap: 72px;
+  --section-gap-l: 96px;
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+
+  /* SPI Light Palette (default) */
+  --spi-stock: #f4f4f0;
+  --spi-panel: #fefefe;
+  --spi-ink: #262326;
+  --spi-ink-2: #353336;
+  --spi-muted: #535353;
+  --spi-hairline: #777777;
+  --spi-hairline-soft: #c8c8c4;
+  --spi-border: #262326;
+  --spi-rule-strong: #262326;
+  --spi-teal: #066a7a;
+  --spi-teal-hover: #1c4747;
+  --spi-deep-green: #1c4747;
+  --spi-accent-strong: #1c4747;
+  --spi-screen: #e2e2e2;
+  --spi-table-zebra: #f8f8f5;
+
+  /* Bands & Interactive Plates (Light) */
+  --spi-band: #262326;
+  --spi-band-teal: #1c4747;
+  --spi-band-ink: #fefefe;
+  --spi-band-muted: #d6d8d8;
+  --spi-band-rule: #5c5a5c;
+  --spi-btn-bg: #262326;
+  --spi-btn-ink: #fefefe;
+  --spi-btn-hover-bg: #066a7a;
+  --spi-btn-hover-ink: #fefefe;
+  --spi-btn-teal-bg: #066a7a;
+  --spi-btn-teal-ink: #fefefe;
+  --spi-btn-teal-hover-bg: #1c4747;
+  --spi-btn-teal-hover-ink: #fefefe;
+
+  /* Counter Chips & Stamps (Light) */
+  --spi-counter-teal: #9eb9b9;
+  --spi-counter-olive: #c9d277;
+  --spi-counter-ink: #262326;
+  --spi-counter-screen-bg: #e2e2e2;
+  --spi-counter-screen-ink: #262326;
+
+  /* Focus & Semantic States (Light) */
+  --spi-focus: #066a7a;
+  --spi-focus-on-band: #c9d277;
+  --color-error: #9e2626;
+  --color-success: #1c4747;
+
+  /* Typography */
+  --spi-font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --spi-font-serif: 'Newsreader', Georgia, serif;
+  --spi-font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  --font-display: var(--spi-font-sans);
+  --font-body: var(--spi-font-sans);
+  --font-serif: var(--spi-font-serif);
+  --font-outlier: var(--spi-font-mono);
+
+  /* Print geometry */
+  --radius-card: 0;
+  --radius-pill: 0;
+  --rule-hair: 1px;
+  --rule-bar: 3px;
   --shadow-card: none;
-  --tracking-display: -0.02em; --display-weight: 400; --display-optical: 96;
+  --tracking-display: -0.02em;
+  --display-weight: 700;
+
+  /* Shared legacy aliases mapped cleanly to SPI tokens */
+  --color-paper: var(--spi-stock);
+  --color-paper-2: var(--spi-screen);
+  --color-paper-3: #d4d6d2;
+  --color-panel: var(--spi-panel);
+  --color-ink: var(--spi-ink);
+  --color-ink-2: var(--spi-ink-2);
+  --color-muted: var(--spi-muted);
+  --color-rule: var(--spi-hairline-soft);
+  --color-rule-2: var(--spi-hairline);
+  --color-accent: var(--spi-teal);
+  --color-accent-ink: var(--spi-btn-ink);
+  --color-focus: var(--spi-focus);
+  --color-band: var(--spi-band);
+  --color-band-ink: var(--spi-band-ink);
+  --color-band-muted: var(--spi-band-muted);
+  --color-band-rule: var(--spi-band-rule);
+  --color-focus-on-band: var(--spi-focus-on-band);
+  --color-hover-well: var(--spi-screen);
+}
+
+html[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* SPI Dark Palette — opaque matte dark stock */
+  --spi-stock: #1c1e22;
+  --spi-panel: #252930;
+  --spi-ink: #f2f2ee;
+  --spi-ink-2: #d8dde5;
+  --spi-muted: #b8c0cc;
+  --spi-hairline: #626c7a;
+  --spi-hairline-soft: #434b57;
+  --spi-border: #626c7a;
+  --spi-rule-strong: #f2f2ee;
+  --spi-teal: #6ac2d1;
+  --spi-teal-hover: #8bd4e0;
+  --spi-deep-green: #17383a;
+  --spi-accent-strong: #8bd4e0;
+  --spi-screen: #2f353f;
+  --spi-table-zebra: #21252b;
+
+  /* Bands & Interactive Plates (Dark) */
+  --spi-band: #141619;
+  --spi-band-teal: #17383a;
+  --spi-band-ink: #f2f2ee;
+  --spi-band-muted: #b8c0cc;
+  --spi-band-rule: #464e5a;
+  --spi-btn-bg: #f2f2ee;
+  --spi-btn-ink: #141619;
+  --spi-btn-hover-bg: #6ac2d1;
+  --spi-btn-hover-ink: #141619;
+  --spi-btn-teal-bg: #6ac2d1;
+  --spi-btn-teal-ink: #141619;
+  --spi-btn-teal-hover-bg: #d4dd7a;
+  --spi-btn-teal-hover-ink: #141619;
+
+  /* Counter Chips & Stamps (Dark) */
+  --spi-counter-teal: #86b5bd;
+  --spi-counter-olive: #d4dd7a;
+  --spi-counter-ink: #181a1d;
+  --spi-counter-screen-bg: #363d48;
+  --spi-counter-screen-ink: #f2f2ee;
+
+  /* Focus & Semantic States (Dark) */
+  --spi-focus: #6ac2d1;
+  --spi-focus-on-band: #d4dd7a;
+  --color-error: #f08a8a;
+  --color-success: #8bd4e0;
+  --color-paper-3: #373e4a;
 }

@@ -1,0 +1,241 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import {
+  allUpdates,
+  catalogGames,
+  gameCategories,
+  seedMeta,
+  studioDispatch,
+} from '@/data/site-data';
+---
+
+<BaseLayout
+  title="Game Updates | Ray Weiss"
+  description="Automated Conflict Simulations LLC itch.io changelog across 31 public titles and 206 verified devlogs, paired with the Hammerstein-7B Weekly Studio Dispatch."
+  fullBleed={true}
+>
+  <section class="spi-masthead spi-masthead--sub" aria-label="Game updates masthead">
+    <div class="spi-wrap spi-masthead__grid">
+      <a class="spi-counter-plate spi-counter-plate--sm" href="/" aria-label="Back to front page">
+        <img
+          src="/counter-rw.svg"
+          alt="Ray Weiss unit counter"
+          width="68"
+          height="68"
+          loading="eager"
+        />
+      </a>
+      <div class="spi-title-block">
+        <h1 class="spi-wordmark spi-wordmark--sub">[2.0] AUTOMATED GAME UPDATES FEED</h1>
+        <p class="spi-role">
+          Deterministic itch.io changelog for all {seedMeta.gameCount} Conflict Simulations titles,
+          synced {seedMeta.generatedAt}.
+        </p>
+      </div>
+      <div class="spi-actions-row">
+        <a class="spi-btn spi-btn--outline" href="/">Front Page</a>
+        <a class="spi-btn spi-btn--teal" href="/conflict-simulations-llc/">31-Title Catalog</a>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="spi-main">
+    <div class="spi-wrap">
+      <!-- [2.1] WEEKLY STUDIO DISPATCH (Hammerstein-7B Ready) -->
+      <section class="spi-case" aria-labelledby="spi-dispatch-head">
+        <div class="spi-case__bar spi-case__bar--teal">
+          <h2 class="spi-case__head" id="spi-dispatch-head">
+            <span class="spi-case__code">[2.1]</span> WEEKLY STUDIO DISPATCH ({
+              studioDispatch.periodStart
+            } TO {studioDispatch.periodEnd})
+          </h2>
+          <span class="spi-counter-stamp">HAMMERSTEIN-7B | $0 API COST</span>
+        </div>
+        <p class="spi-rule-dek">
+          <strong>General Rule:</strong> {studioDispatch.disclaimer}
+        </p>
+
+        <div class="spi-case__body">
+          <div class="spi-dispatch-box">
+            <div class="spi-dispatch-box__top">
+              <span class="spi-counter-stamp spi-counter-stamp--deep">VERIFIED AGAINST SEED</span>
+              <span class="spi-dispatch-box__meta">
+                Model: {studioDispatch.model} | {studioDispatch.windowStats.gamesUpdatedInWindow} of{' '}
+                {studioDispatch.windowStats.totalCatalogGames} titles updated
+              </span>
+            </div>
+            <h3 class="spi-subhead">{studioDispatch.headline}</h3>
+            <p class="spi-dispatch-box__summary">{studioDispatch.summary}</p>
+          </div>
+
+          <div class="spi-highlights-grid" aria-label="Verified weekly highlights">
+            {
+              studioDispatch.highlights.map((hl) => (
+                <article class="spi-highlight-card">
+                  <div class="spi-game-card__meta">
+                    <span class="spi-counter-chip spi-counter-chip--olive">{hl.version}</span>
+                    <span class="spi-mono">{hl.date}</span>
+                  </div>
+                  <h4 class="spi-service-box__title">
+                    <a href={hl.devlogUrl}>{hl.gameTitle}</a>
+                  </h4>
+                  <p class="spi-service-box__desc">{hl.note}</p>
+                </article>
+              ))
+            }
+          </div>
+        </div>
+      </section>
+
+      <!-- [2.2] FILTERABLE 31-GAME CHANGELOG TABLE -->
+      <section class="spi-case spi-section-gap" aria-labelledby="spi-changelog-head" data-filter-root>
+        <div class="spi-case__bar">
+          <h2 class="spi-case__head" id="spi-changelog-head">
+            <span class="spi-case__code">[2.2]</span> VERIFIED PER-GAME CHANGELOG ({
+              seedMeta.gameCount
+            } TITLES / {seedMeta.updateCount} TOTAL DEVLOGS)
+          </h2>
+          <a class="spi-case__bar-link" href={seedMeta.publisherUrl}> itch.io Publisher Feed </a>
+        </div>
+
+        <div class="spi-filter-bar" role="region" aria-label="Filter game updates">
+          <div class="spi-filter-pills" role="group" aria-label="Category filter">
+            <button
+              type="button"
+              class="spi-filter-btn is-active"
+              data-filter-category="all"
+              aria-pressed="true"
+            >
+              All Categories
+            </button>
+            {
+              gameCategories.map((cat) => (
+                <button
+                  type="button"
+                  class="spi-filter-btn"
+                  data-filter-category={cat}
+                  aria-pressed="false"
+                >
+                  {cat}
+                </button>
+              ))
+            }
+          </div>
+
+          <label class="sr-only" for="spi-game-select">Filter by game</label>
+          <select id="spi-game-select" class="spi-filter-select" data-filter-game>
+            <option value="all">All {seedMeta.gameCount} Titles</option>
+            {catalogGames.map((g) => <option value={g.slug}>{g.name}</option>)}
+          </select>
+
+          <label class="sr-only" for="spi-search-input">Search devlogs</label>
+          <input
+            id="spi-search-input"
+            type="search"
+            class="spi-filter-input"
+            placeholder="Search title, version, or note"
+            data-filter-search
+          />
+
+          <button type="button" class="spi-filter-btn" data-filter-reset>Reset</button>
+
+          <span class="spi-filter-count" data-filter-count data-unit="recent devlogs">
+            {allUpdates.length} recent devlogs
+          </span>
+        </div>
+
+        <div class="spi-table-wrap">
+          <table class="spi-table">
+            <thead>
+              <tr>
+                <th scope="col">Date</th>
+                <th scope="col">Version</th>
+                <th scope="col">Game Title</th>
+                <th scope="col">Class</th>
+                <th scope="col">Devlog Entry</th>
+                <th scope="col">Store</th>
+              </tr>
+            </thead>
+            <tbody>
+              {
+                allUpdates.map((entry) => (
+                  <tr
+                    data-filter-row
+                    data-game={entry.slug}
+                    data-category={entry.category}
+                    data-search={`${entry.gameName} ${entry.version} ${entry.title} ${entry.category}`}
+                  >
+                    <td class="spi-mono">{entry.date}</td>
+                    <td>
+                      <span
+                        class:list={[
+                          'spi-counter-chip',
+                          entry.version.startsWith('1.')
+                            ? 'spi-counter-chip--olive'
+                            : 'spi-counter-chip--teal',
+                        ]}
+                      >
+                        {entry.version}
+                      </span>
+                    </td>
+                    <td>
+                      <a class="spi-game-link" href={entry.gameUrl}>
+                        {entry.gameName}
+                      </a>
+                    </td>
+                    <td class="spi-mono">{entry.category}</td>
+                    <td>
+                      <a href={entry.devlogUrl}>{entry.title}</a>
+                    </td>
+                    <td class="spi-mono">
+                      <a href={entry.gameUrl}>itch.io</a>
+                    </td>
+                  </tr>
+                ))
+              }
+            </tbody>
+          </table>
+          <p class="spi-empty" data-filter-empty hidden>
+            No devlog entries match the active filters. Click Reset to view all titles.
+          </p>
+        </div>
+      </section>
+
+      <!-- [2.3] $0/MONTH ARCHITECTURE SPEC -->
+      <section class="spi-case spi-section-gap" aria-labelledby="spi-pipeline-head">
+        <div class="spi-case__bar">
+          <h2 class="spi-case__head" id="spi-pipeline-head">
+            <span class="spi-case__code">[2.3]</span> ZERO-COST HYBRID SYNC ARCHITECTURE
+          </h2>
+          <span class="spi-counter-stamp spi-counter-stamp--teal">$0 / MONTH</span>
+        </div>
+        <div class="spi-case__body">
+          <div class="spi-dual-grid">
+            <article class="spi-spec-card">
+              <span class="spi-counter-stamp spi-counter-stamp--deep">LAYER 1 | DETERMINISTIC</span>
+              <h3 class="spi-spec-card__title">Public itch.io RSS Feed Sync</h3>
+              <p class="spi-spec-card__desc">
+                Node 22 zero-dependency sync merges new devlog RSS items into the public seed
+                without losing historical counts. Runs cleanly on a schedule without paid APIs.
+              </p>
+              <code class="spi-code-line">node scripts/sync-itch-updates.mjs --dry-run</code>
+            </article>
+            <article class="spi-spec-card">
+              <span class="spi-counter-stamp">LAYER 2 | OPTIONAL LOCAL LLM</span>
+              <h3 class="spi-spec-card__title">Hammerstein-7B Weekly Dispatch</h3>
+              <p class="spi-spec-card__desc">
+                Optional local workstation script drafts the Weekly Studio Dispatch via Ollama and
+                runs a deterministic version and URL verifier against the seed before writing.
+              </p>
+              <code class="spi-code-line">
+                node scripts/generate-studio-dispatch.mjs --verify-only
+              </code>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="@/scripts/spi-filter.ts"></script>
+</BaseLayout>

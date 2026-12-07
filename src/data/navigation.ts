@@ -14,6 +14,7 @@ export const navGroups: NavGroup[] = [
     items: [
       { href: '/services', label: 'Commissions' },
       { href: '/wargame-modules', label: 'Wargame Modules' },
+      { href: '/updates/', label: 'Game Updates Feed' },
     ],
   },
   {
@@ -21,7 +22,10 @@ export const navGroups: NavGroup[] = [
     items: [
       { href: '/writing/how-these-games-are-made', label: 'How These Games Are Made' },
       { href: '/writing/go-after-the-games', label: 'Go After the Games' },
-      { href: '/writing/generalstaff-after-claude-refused', label: 'GeneralStaff After Claude Refused' },
+      {
+        href: '/writing/generalstaff-after-claude-refused',
+        label: 'GeneralStaff After Claude Refused',
+      },
       { href: '/writing/out-of-the-notebook', label: 'Out of the Notebook' },
       { href: '/writing/columbo-needed-a-confession', label: 'Columbo Needed a Confession' },
       { href: '/writing/the-register-not-the-man', label: 'The Register, Not the Man' },
@@ -66,12 +70,12 @@ export const navGroups: NavGroup[] = [
     ],
   },
   {
-    label: 'Music',
-    items: [{ href: '/music', label: 'Le Rug' }],
-  },
-  {
-    label: 'Works',
-    items: [{ href: '/works', label: 'Complete Catalog' }],
+    label: 'Music & Catalog',
+    items: [
+      { href: '/music', label: 'Le Rug' },
+      { href: '/works', label: 'Complete Catalog' },
+      { href: '/about', label: 'About' },
+    ],
   },
   {
     label: 'Contact',
@@ -87,5 +91,7 @@ export function isActive(href: string, currentPath: string): boolean {
   if (href.startsWith('mailto:')) {
     return false;
   }
-  return currentPath === href || currentPath.startsWith(href + '/');
+  const normHref = href.replace(/\/$/, '');
+  const normPath = currentPath.replace(/\/$/, '');
+  return normPath === normHref || normPath.startsWith(normHref + '/');
 }

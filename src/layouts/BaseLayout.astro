@@ -7,8 +7,10 @@ interface Props {
   description?: string;
   image?: string;
   ogType?: 'website' | 'article';
+  fullBleed?: boolean;
 }
 
+const { fullBleed = false, ...specProps } = Astro.props;
 const path = Astro.url.pathname.replace(/\/$/, '');
 const ContentContainer =
   ['/works', '/services', '/kit'].includes(path) || path.startsWith('/writing/')
@@ -16,36 +18,39 @@ const ContentContainer =
     : 'div';
 ---
 
-<SpecLayout {...Astro.props}>
+<SpecLayout {...specProps} flushHeader={fullBleed}>
   <div class="site-page">
-    <ContentContainer
-      class:list={['page-content', { 'page-content--home': Astro.url.pathname === '/' }]}
-    >
+    <ContentContainer class:list={['page-content', { 'page-content--spi': fullBleed }]}>
       <slot />
     </ContentContainer>
-    <div class="container site-directory">
-      <SiteNav />
-      <div class="contact-directory" id="contact">
-        <p class="label">Contact</p>
-        <ul>
-          <li>
-            <a href="mailto:lerugray@gmail.com">lerugray@gmail.com</a>
-          </li>
-          <li>
-            <a href="https://github.com/lerugray">github.com/lerugray</a>
-          </li>
-          <li>
-            <a href="https://lerug.bandcamp.com">lerug.bandcamp.com</a>
-          </li>
-          <li>
-            <a href="https://conflict-simulations-llc.itch.io">conflict-simulations-llc.itch.io</a>
-          </li>
-        </ul>
-        <div class="imprint">
-          <span>Imprint</span>
-          <span>Brooklyn, NY</span>
-          <span>Set in Newsreader &amp; IBM Plex</span>
-          <span>Edition 2026.04</span>
+    <div class="site-directory">
+      <div class="spi-wrap site-directory__inner">
+        <SiteNav />
+        <div class="contact-directory" id="contact">
+          <p class="label">Contact</p>
+          <ul>
+            <li>
+              <a href="mailto:rweiss@consimsltd.com">rweiss@consimsltd.com</a>
+            </li>
+            <li>
+              <a href="mailto:lerugray@gmail.com">lerugray@gmail.com</a>
+            </li>
+            <li>
+              <a href="https://github.com/lerugray">github.com/lerugray</a>
+            </li>
+            <li>
+              <a href="https://lerug.bandcamp.com">lerug.bandcamp.com</a>
+            </li>
+            <li>
+              <a href="https://conflict-simulations-llc.itch.io">conflict-simulations-llc.itch.io</a>
+            </li>
+          </ul>
+          <div class="imprint">
+            <span>Imprint</span>
+            <span>Brooklyn, NY</span>
+            <span>Set in IBM Plex &amp; Newsreader</span>
+            <span>SPI Print System · Dec 2026</span>
+          </div>
         </div>
       </div>
     </div>
