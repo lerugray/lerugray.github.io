@@ -1,0 +1,929 @@
+{
+  "generatedAt": "2026-12-07",
+  "publisherUrl": "https://conflict-simulations-llc.itch.io",
+  "gameCount": 31,
+  "updateCount": 206,
+  "games": [
+    {
+      "slug": "antigonos-lord-of-asia",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia",
+      "latestVersion": "0.1.3",
+      "latestDate": "2026-12-07",
+      "latestTitle": "Antigonos: Lord of Asia 0.1.3: stack selection and app icon",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia/devlog/1839139/antigonos-lord-of-asia-013-stack-selection-and-app-icon",
+      "updateCount": 4
+    },
+    {
+      "slug": "appendix-n",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/appendix-n",
+      "latestVersion": "0.1.26",
+      "latestDate": "2026-12-05",
+      "latestTitle": "https://conflict-simulations-llc.itch.io/appendix-n/devlog/1835714/appendix-n-0126-text-that-no-longer-ends-on-one-stray-word ; GS BOT RESULT #ask-gsbot-night-s479-71 DONE 22:00 EST; seat logged-out curl 2026-12-05 21:5x EST: devlog 200 title exact, page 200 39,848 B, heading \"What's in 0.1.26\", line 0.1.26 character creation/charter/Journal, \"0.1.26 is playable and unfinished\", three Version 0.1.26 rows, $15 price unchanged, all page-facts terms present; uploads rt-DRQ9YT-20261206T0248Z (linux #2610741, mac signed 07ac11a1, windows #2610751); draft docs/handoffs/an-0.1.26-devlog/DEVLOG-0.1.26.md",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/appendix-n/devlog",
+      "updateCount": 14
+    },
+    {
+      "slug": "csl-50",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/csl-50",
+      "latestVersion": "0195dc3b",
+      "latestDate": "2026-11-22",
+      "latestTitle": "CSL-50 Early Access Is Open: 48 Playable Games",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/csl-50/devlog/1799837/csl-50-early-access-is-open-48-playable-games",
+      "updateCount": 1
+    },
+    {
+      "slug": "darkness-on-the-edge-of-town",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/darkness-on-the-edge-of-town",
+      "latestVersion": "1.1.8",
+      "latestDate": "2026-12-07",
+      "latestTitle": "Darkness on the Edge of Town 1.1.8: social ritual and plate tells",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/darkness-on-the-edge-of-town/devlog/1839140/darkness-on-the-edge-of-town-118-social-ritual-and-plate-tells",
+      "updateCount": 18
+    },
+    {
+      "slug": "earth-as-their-memorial",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial",
+      "latestVersion": "0.1.15",
+      "latestDate": "2026-12-06",
+      "latestTitle": "Earth as Their Memorial 0.1.15: Scenario-bound readouts",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog/1838398/earth-as-their-memorial-0115-scenario-bound-readouts",
+      "updateCount": 10
+    },
+    {
+      "slug": "field-division",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/field-division",
+      "latestVersion": "0.2.4",
+      "latestDate": "2026-11-30",
+      "latestTitle": "Field Division 0.2.4: The Division Mark at Taskbar Size",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/field-division/devlog",
+      "updateCount": 6
+    },
+    {
+      "slug": "funeral-games",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/funeral-games",
+      "latestVersion": "0.1.0",
+      "latestDate": "2026-12-07",
+      "latestTitle": "Funeral Games 0.1.0: Early Access",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/funeral-games/devlog/1839141/funeral-games-010-early-access",
+      "updateCount": 1
+    },
+    {
+      "slug": "garibaldis-way",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way",
+      "latestVersion": "0.1.3",
+      "latestDate": "2026-12-04",
+      "latestTitle": "Garibaldi's Way 0.1.3: the score arrives",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way/devlog/1831787",
+      "updateCount": 4
+    },
+    {
+      "slug": "get-in-the-cup",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/get-in-the-cup",
+      "latestVersion": "0.1.0",
+      "latestDate": "2026-12-07",
+      "latestTitle": "Get In The Cup 0.1.0: Early Access",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/get-in-the-cup/devlog/1839820/get-in-the-cup-010-early-access",
+      "updateCount": 1
+    },
+    {
+      "slug": "great-battles-of-ww2",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2",
+      "latestVersion": "1.0.1",
+      "latestDate": "2026-12-06",
+      "latestTitle": "Great Battles of WW2 1.0.1: a clearer board",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1838496/great-battles-of-ww2-101-a-clearer-board",
+      "updateCount": 9
+    },
+    {
+      "slug": "greater-than-alexander",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander",
+      "latestVersion": "0.1.5",
+      "latestDate": "2026-12-06",
+      "latestTitle": "Greater than Alexander 0.1.5: stacks march as one",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander/devlog/1838467/greater-than-alexander-015-stacks-march-as-one",
+      "updateCount": 6
+    },
+    {
+      "slug": "guns-of-the-americas",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/guns-of-the-americas",
+      "latestVersion": "0.1.0",
+      "latestDate": "2026-12-01",
+      "latestTitle": "Guns of the Americas 0.1.0: Early Access",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/guns-of-the-americas/devlog/1822067/guns-of-the-americas-010-early-access",
+      "updateCount": 1
+    },
+    {
+      "slug": "heavens-mandate",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate",
+      "latestVersion": "0.1.2",
+      "latestDate": "2026-12-07",
+      "latestTitle": "Heaven's Mandate 0.1.2: move stacks at once",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate/devlog/1840409/heavens-mandate-012-move-stacks-at-once",
+      "updateCount": 3
+    },
+    {
+      "slug": "infantry-attacks",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks",
+      "latestVersion": "0.1.3",
+      "latestDate": "2026-12-05",
+      "latestTitle": "Infantry Attacks 0.1.3",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks/devlog/1835416/infantry-attacks-013-guided-first-play",
+      "updateCount": 4
+    },
+    {
+      "slug": "innsmouth-2000",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/innsmouth-2000",
+      "latestVersion": "0.1.6",
+      "latestDate": "2026-12-02",
+      "latestTitle": "Innsmouth 2000 0.1.6: a half-speed clock, and the current speed always shown",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/innsmouth-2000/devlog/1825887/innsmouth-2000-016-a-half-speed-clock-and-the-current-speed-always-shown",
+      "updateCount": 7
+    },
+    {
+      "slug": "john-browns-body",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/john-browns-body",
+      "latestVersion": "0.4.0",
+      "latestDate": "2026-12-03",
+      "latestTitle": "John Brown's Body 0.4.0: weapon evolutions and the Slave Revolution",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/john-browns-body/devlog",
+      "updateCount": 6
+    },
+    {
+      "slug": "kreuzfeuer",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer",
+      "latestVersion": "0.29.0",
+      "latestDate": "2026-11-30",
+      "latestTitle": "Kreuzfeuer v0.29.0: five Lutheran quests",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1821348/kreuzfeuer-v0290-five-lutheran-quests",
+      "updateCount": 9
+    },
+    {
+      "slug": "lesser-heavens",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/lesser-heavens",
+      "latestVersion": "0.28.0",
+      "latestDate": "2026-12-06",
+      "latestTitle": "Lesser Heavens 0.28.0: Spell counters and clearer battle reports",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/lesser-heavens/devlog/1837747/lesser-heavens-0280-spell-counters-and-clearer-battle-reports",
+      "updateCount": 20
+    },
+    {
+      "slug": "men-and-magic",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/men-and-magic",
+      "latestVersion": "0.1.30",
+      "latestDate": "2026-12-07",
+      "latestTitle": "Men and Magic 0.1.30: shut gates and stair cues",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/men-and-magic/devlog/1839219/men-and-magic-0130-shut-gates-and-stair-cues",
+      "updateCount": 29
+    },
+    {
+      "slug": "office-of-the-road",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/office-of-the-road",
+      "latestVersion": "0.1.1",
+      "latestDate": "2026-11-30",
+      "latestTitle": "The Office of the Road 0.1.1: The March Keeps Time",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/office-of-the-road/devlog",
+      "updateCount": 2
+    },
+    {
+      "slug": "red-blue-dawn-83",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83",
+      "latestVersion": "0.1.3",
+      "latestDate": "2026-12-03",
+      "latestTitle": "Red-Blue Dawn '83 0.1.3: The 1983 Orders of Battle",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83/devlog/1828467",
+      "updateCount": 4
+    },
+    {
+      "slug": "space-is-the-place",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/space-is-the-place",
+      "latestVersion": "0.1.10",
+      "latestDate": "2026-12-06",
+      "latestTitle": "Space is the Place 0.1.10: The Forum Keeps a Ledger https://conflict-simulations-llc.itch.io/space-is-the-place/devlog/1836289/space-is-the-place-0110-the-forum-keeps-a-ledger ; GS BOT RESULT #a[REDACTED:secret] DONE 03:50 EST (posted once, first save truncated then same post completed, full text verified logged out); seat logged-out curl 03:5x EST: devlog 200 33,801 B title exact, game page 200 37,030 B 10 x 0.1.10, only 0.1.9 string = old devlog title, devlog listed, embed html-classic.itch.zone/html/21141040, four 0.1.10 download rows, price $6.99 untouched; five 0.1.10 rows added and five 0.1.9 rows deleted by exact filename after sha256 match",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/space-is-the-place/devlog",
+      "updateCount": 11
+    },
+    {
+      "slug": "takedas-shadow-the-warring-states",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/takedas-shadow-the-warring-states",
+      "latestVersion": "0.1.2",
+      "latestDate": "2026-12-07",
+      "latestTitle": "Takeda's Shadow 0.1.2: stack selection",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/takedas-shadow-the-warring-states/devlog/1839158/takedas-shadow-012-stack-selection",
+      "updateCount": 3
+    },
+    {
+      "slug": "the-markdown-man",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man",
+      "latestVersion": "0.2.11",
+      "latestDate": "2026-12-06",
+      "latestTitle": "The Markdown Man 0.2.11: Loose Ends",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man/devlog/1837629/the-markdown-man-0211-loose-ends",
+      "updateCount": 11
+    },
+    {
+      "slug": "the-mirror-on-the-road-a-soldier-of-the-empire",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-mirror-on-the-road-a-soldier-of-the-empire",
+      "latestVersion": "0.1.1",
+      "latestDate": "2026-12-06",
+      "latestTitle": "The Mirror on the Road 0.1.1: real cards",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-mirror-on-the-road-a-soldier-of-the-empire/devlog/1838543/the-mirror-on-the-road-011-real-cards",
+      "updateCount": 2
+    },
+    {
+      "slug": "the-war-against-russia",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-war-against-russia",
+      "latestVersion": "0.1.1",
+      "latestDate": "2026-12-04",
+      "latestTitle": "The War Against Russia 0.1.1: The Railway Runs, and the Map Is the Screen",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-war-against-russia/devlog",
+      "updateCount": 2
+    },
+    {
+      "slug": "the-world-undone",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-world-undone",
+      "latestVersion": "0.1.13",
+      "latestDate": "2026-12-06",
+      "latestTitle": "The World Undone: East Front 0.1.13 - designer credit and a softer score mix",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-world-undone/devlog/1837488/the-world-undone-east-front-0113-designer-credit-and-a-softer-score-mix",
+      "updateCount": 2
+    },
+    {
+      "slug": "triremes",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/triremes",
+      "latestVersion": "0.1.1",
+      "latestDate": "2026-12-01",
+      "latestTitle": "Trierarchs 0.1.1",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog",
+      "updateCount": 2
+    },
+    {
+      "slug": "twu-1912-thrace",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace",
+      "latestVersion": "0.1.11",
+      "latestDate": "2026-12-07",
+      "latestTitle": "The World Undone: Balkan Wars 0.1.11: stack moves, supply overlay, and built-in manuals",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1840420/the-world-undone-balkan-wars-0111-stack-moves-supply-overlay-and-built-in-manuals",
+      "updateCount": 12
+    },
+    {
+      "slug": "twu-poland-1920",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920",
+      "latestVersion": "0.1.0",
+      "latestDate": "2026-12-07",
+      "latestTitle": "The World Undone: Poland 1920 0.1.0: Early Access",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920/devlog/1839790/the-world-undone-poland-1920-010-early-access",
+      "updateCount": 1
+    },
+    {
+      "slug": "twu-russo-japanese",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-russo-japanese",
+      "latestVersion": "0.1.0",
+      "latestDate": "2026-12-07",
+      "latestTitle": "The World Undone: Russo-Japanese War 0.1.0: Early Access",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-russo-japanese/devlog/1839723/the-world-undone-russo-japanese-war-010-early-access",
+      "updateCount": 1
+    }
+  ],
+  "recentUpdates": [
+    {
+      "slug": "twu-russo-japanese",
+      "version": "0.1.0",
+      "date": "2026-12-07",
+      "title": "The World Undone: Russo-Japanese War 0.1.0: Early Access",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-russo-japanese/devlog/1839723/the-world-undone-russo-japanese-war-010-early-access",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-russo-japanese"
+    },
+    {
+      "slug": "twu-poland-1920",
+      "version": "0.1.0",
+      "date": "2026-12-07",
+      "title": "The World Undone: Poland 1920 0.1.0: Early Access",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920/devlog/1839790/the-world-undone-poland-1920-010-early-access",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920"
+    },
+    {
+      "slug": "twu-1912-thrace",
+      "version": "0.1.11",
+      "date": "2026-12-07",
+      "title": "The World Undone: Balkan Wars 0.1.11: stack moves, supply overlay, and built-in manuals",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1840420/the-world-undone-balkan-wars-0111-stack-moves-supply-overlay-and-built-in-manuals",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
+    },
+    {
+      "slug": "takedas-shadow-the-warring-states",
+      "version": "0.1.2",
+      "date": "2026-12-07",
+      "title": "Takeda's Shadow 0.1.2: stack selection",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/takedas-shadow-the-warring-states/devlog/1839158/takedas-shadow-012-stack-selection",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/takedas-shadow-the-warring-states"
+    },
+    {
+      "slug": "men-and-magic",
+      "version": "0.1.30",
+      "date": "2026-12-07",
+      "title": "Men and Magic 0.1.30: shut gates and stair cues",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/men-and-magic/devlog/1839219/men-and-magic-0130-shut-gates-and-stair-cues",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/men-and-magic"
+    },
+    {
+      "slug": "heavens-mandate",
+      "version": "0.1.2",
+      "date": "2026-12-07",
+      "title": "Heaven's Mandate 0.1.2: move stacks at once",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate/devlog/1840409/heavens-mandate-012-move-stacks-at-once",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate"
+    },
+    {
+      "slug": "get-in-the-cup",
+      "version": "0.1.0",
+      "date": "2026-12-07",
+      "title": "Get In The Cup 0.1.0: Early Access",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/get-in-the-cup/devlog/1839820/get-in-the-cup-010-early-access",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/get-in-the-cup"
+    },
+    {
+      "slug": "funeral-games",
+      "version": "0.1.0",
+      "date": "2026-12-07",
+      "title": "Funeral Games 0.1.0: Early Access",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/funeral-games/devlog/1839141/funeral-games-010-early-access",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/funeral-games"
+    },
+    {
+      "slug": "darkness-on-the-edge-of-town",
+      "version": "1.1.8",
+      "date": "2026-12-07",
+      "title": "Darkness on the Edge of Town 1.1.8: social ritual and plate tells",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/darkness-on-the-edge-of-town/devlog/1839140/darkness-on-the-edge-of-town-118-social-ritual-and-plate-tells",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/darkness-on-the-edge-of-town"
+    },
+    {
+      "slug": "antigonos-lord-of-asia",
+      "version": "0.1.3",
+      "date": "2026-12-07",
+      "title": "Antigonos: Lord of Asia 0.1.3: stack selection and app icon",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia/devlog/1839139/antigonos-lord-of-asia-013-stack-selection-and-app-icon",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia"
+    },
+    {
+      "slug": "the-world-undone",
+      "version": "0.1.13",
+      "date": "2026-12-06",
+      "title": "The World Undone: East Front 0.1.13 - designer credit and a softer score mix",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-world-undone/devlog/1837488/the-world-undone-east-front-0113-designer-credit-and-a-softer-score-mix",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-world-undone"
+    },
+    {
+      "slug": "the-mirror-on-the-road-a-soldier-of-the-empire",
+      "version": "0.1.1",
+      "date": "2026-12-06",
+      "title": "The Mirror on the Road 0.1.1: real cards",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-mirror-on-the-road-a-soldier-of-the-empire/devlog/1838543/the-mirror-on-the-road-011-real-cards",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-mirror-on-the-road-a-soldier-of-the-empire"
+    },
+    {
+      "slug": "the-markdown-man",
+      "version": "0.2.11",
+      "date": "2026-12-06",
+      "title": "The Markdown Man 0.2.11: Loose Ends",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man/devlog/1837629/the-markdown-man-0211-loose-ends",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man"
+    },
+    {
+      "slug": "space-is-the-place",
+      "version": "0.1.10",
+      "date": "2026-12-06",
+      "title": "Space is the Place 0.1.10: The Forum Keeps a Ledger https://conflict-simulations-llc.itch.io/space-is-the-place/devlog/1836289/space-is-the-place-0110-the-forum-keeps-a-ledger ; GS BOT RESULT #a[REDACTED:secret] DONE 03:50 EST (posted once, first save truncated then same post completed, full text verified logged out); seat logged-out curl 03:5x EST: devlog 200 33,801 B title exact, game page 200 37,030 B 10 x 0.1.10, only 0.1.9 string = old devlog title, devlog listed, embed html-classic.itch.zone/html/21141040, four 0.1.10 download rows, price $6.99 untouched; five 0.1.10 rows added and five 0.1.9 rows deleted by exact filename after sha256 match",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/space-is-the-place/devlog",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/space-is-the-place"
+    },
+    {
+      "slug": "men-and-magic",
+      "version": "0.1.29",
+      "date": "2026-12-06",
+      "title": "The Warden can be beaten",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/men-and-magic/devlog/1836810/the-warden-can-be-beaten",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/men-and-magic"
+    },
+    {
+      "slug": "lesser-heavens",
+      "version": "0.28.0",
+      "date": "2026-12-06",
+      "title": "Lesser Heavens 0.28.0: Spell counters and clearer battle reports",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/lesser-heavens/devlog/1837747/lesser-heavens-0280-spell-counters-and-clearer-battle-reports",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/lesser-heavens"
+    },
+    {
+      "slug": "heavens-mandate",
+      "version": "0.1.1",
+      "date": "2026-12-06",
+      "title": "Heaven's Mandate 0.1.1: Clearer orders before you commit",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate/devlog/1836322",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate"
+    },
+    {
+      "slug": "greater-than-alexander",
+      "version": "0.1.5",
+      "date": "2026-12-06",
+      "title": "Greater than Alexander 0.1.5: stacks march as one",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander/devlog/1838467/greater-than-alexander-015-stacks-march-as-one",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander"
+    },
+    {
+      "slug": "greater-than-alexander",
+      "version": "0.1.4",
+      "date": "2026-12-06",
+      "title": "Greater than Alexander 0.1.4: battles you can see",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander/devlog/1838098/greater-than-alexander-014-battles-you-can-see",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander"
+    },
+    {
+      "slug": "great-battles-of-ww2",
+      "version": "1.0.1",
+      "date": "2026-12-06",
+      "title": "Great Battles of WW2 1.0.1: a clearer board",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1838496/great-battles-of-ww2-101-a-clearer-board",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2"
+    },
+    {
+      "slug": "great-battles-of-ww2",
+      "version": "1.0.0",
+      "date": "2026-12-06",
+      "title": "Great Battles of WW2 1.0.0: the full release",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1838125/great-battles-of-ww2-100-the-full-release",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2"
+    },
+    {
+      "slug": "great-battles-of-ww2",
+      "version": "0.5.14",
+      "date": "2026-12-06",
+      "title": "Great Battles of WW2 0.5.14: A computer opponent with a plan",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1836240/great-battles-of-ww2-0514-a-computer-opponent-with-a-plan",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2"
+    },
+    {
+      "slug": "earth-as-their-memorial",
+      "version": "0.1.15",
+      "date": "2026-12-06",
+      "title": "Earth as Their Memorial 0.1.15: Scenario-bound readouts",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog/1838398/earth-as-their-memorial-0115-scenario-bound-readouts",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial"
+    },
+    {
+      "slug": "earth-as-their-memorial",
+      "version": "0.1.14",
+      "date": "2026-12-06",
+      "title": "Earth as Their Memorial 0.1.14: The War to 404",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog/1837666/earth-as-their-memorial-0114-the-war-to-404",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial"
+    },
+    {
+      "slug": "the-mirror-on-the-road-a-soldier-of-the-empire",
+      "version": "0.1.0",
+      "date": "2026-12-05",
+      "title": "The Mirror on the Road 0.1.0: Early Access",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-mirror-on-the-road-a-soldier-of-the-empire/devlog/1834557/the-mirror-on-the-road-010-early-access",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-mirror-on-the-road-a-soldier-of-the-empire"
+    },
+    {
+      "slug": "the-markdown-man",
+      "version": "0.2.9",
+      "date": "2026-12-05",
+      "title": "The Markdown Man 0.2.9: The First Chase and the Rite",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man/devlog/1834732/the-markdown-man-029-the-first-chase-and-the-rite",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man"
+    },
+    {
+      "slug": "the-markdown-man",
+      "version": "0.2.10",
+      "date": "2026-12-05",
+      "title": "The Markdown Man 0.2.10: Fair Warning",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man/devlog/1835576/the-markdown-man-0210-fair-warning",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man"
+    },
+    {
+      "slug": "takedas-shadow-the-warring-states",
+      "version": "0.1.1",
+      "date": "2026-12-05",
+      "title": "Takeda's Shadow 0.1.1: Fog of War",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/takedas-shadow-the-warring-states/devlog/1835353/takedas-shadow-011-fog-of-war",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/takedas-shadow-the-warring-states"
+    },
+    {
+      "slug": "takedas-shadow-the-warring-states",
+      "version": "0.1.0",
+      "date": "2026-12-05",
+      "title": "Takeda's Shadow 0.1.0: Early Access",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/takedas-shadow-the-warring-states/devlog/1835053/takedas-shadow-010-early-access",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/takedas-shadow-the-warring-states"
+    },
+    {
+      "slug": "infantry-attacks",
+      "version": "0.1.3",
+      "date": "2026-12-05",
+      "title": "Infantry Attacks 0.1.3",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks/devlog/1835416/infantry-attacks-013-guided-first-play",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks"
+    },
+    {
+      "slug": "greater-than-alexander",
+      "version": "0.1.3",
+      "date": "2026-12-05",
+      "title": "Greater than Alexander 0.1.3: a guided first season",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander/devlog/1834817/greater-than-alexander-013-a-guided-first-season",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander"
+    },
+    {
+      "slug": "greater-than-alexander",
+      "version": "0.1.2",
+      "date": "2026-12-05",
+      "title": "Greater than Alexander 0.1.2: clearer wording on the table",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander/devlog/1833786/greater-than-alexander-012-clearer-wording-on-the-table",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander"
+    },
+    {
+      "slug": "great-battles-of-ww2",
+      "version": "0.5.13",
+      "date": "2026-12-05",
+      "title": "Great Battles of WW2 0.5.13",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1835418/great-battles-of-ww2-0513-guided-first-play",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2"
+    },
+    {
+      "slug": "earth-as-their-memorial",
+      "version": "0.1.13",
+      "date": "2026-12-05",
+      "title": "Earth as Their Memorial 0.1.13",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog/1835421/earth-as-their-memorial-0113-a-first-year-guide-and-a-new-score",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial"
+    },
+    {
+      "slug": "earth-as-their-memorial",
+      "version": "0.1.12",
+      "date": "2026-12-05",
+      "title": "Earth as Their Memorial 0.1.12: cleaner text in the side panels",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial"
+    },
+    {
+      "slug": "appendix-n",
+      "version": "0.1.26",
+      "date": "2026-12-05",
+      "title": "https://conflict-simulations-llc.itch.io/appendix-n/devlog/1835714/appendix-n-0126-text-that-no-longer-ends-on-one-stray-word ; GS BOT RESULT #ask-gsbot-night-s479-71 DONE 22:00 EST; seat logged-out curl 2026-12-05 21:5x EST: devlog 200 title exact, page 200 39,848 B, heading \"What's in 0.1.26\", line 0.1.26 character creation/charter/Journal, \"0.1.26 is playable and unfinished\", three Version 0.1.26 rows, $15 price unchanged, all page-facts terms present; uploads rt-DRQ9YT-20261206T0248Z (linux #2610741, mac signed 07ac11a1, windows #2610751); draft docs/handoffs/an-0.1.26-devlog/DEVLOG-0.1.26.md",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/appendix-n/devlog",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/appendix-n"
+    },
+    {
+      "slug": "antigonos-lord-of-asia",
+      "version": "0.1.2",
+      "date": "2026-12-05",
+      "title": "Antigonos: Lord of Asia 0.1.2: the roads armies actually used",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia/devlog/1834133",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia"
+    },
+    {
+      "slug": "twu-1912-thrace",
+      "version": "0.1.9",
+      "date": "2026-12-04",
+      "title": "The World Undone: Balkan Wars 0.1.9: stack moves and a quieter mix",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1832005/the-world-undone-balkan-wars-019-stack-moves-and-a-quieter-mix",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
+    },
+    {
+      "slug": "twu-1912-thrace",
+      "version": "0.1.8",
+      "date": "2026-12-04",
+      "title": "The World Undone: Balkan Wars 0.1.8: the marshes, redrawn",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1831602",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
+    },
+    {
+      "slug": "twu-1912-thrace",
+      "version": "0.1.7",
+      "date": "2026-12-04",
+      "title": "The World Undone: Balkan Wars 0.1.7: the score plays, and the effects sit lower",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1831234",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
+    },
+    {
+      "slug": "twu-1912-thrace",
+      "version": "0.1.6",
+      "date": "2026-12-04",
+      "title": "The World Undone: Balkan Wars 0.1.6: Show me, a PBEM option and a readable map key",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1830802",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
+    },
+    {
+      "slug": "twu-1912-thrace",
+      "version": "0.1.10",
+      "date": "2026-12-04",
+      "title": "The World Undone: Balkan Wars 0.1.10: closer zoom on every map",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1832113/the-world-undone-balkan-wars-0110-closer-zoom-on-every-map",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
+    },
+    {
+      "slug": "the-war-against-russia",
+      "version": "0.1.1",
+      "date": "2026-12-04",
+      "title": "The War Against Russia 0.1.1: The Railway Runs, and the Map Is the Screen",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-war-against-russia/devlog",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-war-against-russia"
+    },
+    {
+      "slug": "the-markdown-man",
+      "version": "0.2.8",
+      "date": "2026-12-04",
+      "title": "The Markdown Man 0.2.8: Three Ways to Be Caught",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man/devlog/1832534/the-markdown-man-028-three-ways-to-be-caught",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man"
+    },
+    {
+      "slug": "men-and-magic",
+      "version": "0.1.28",
+      "date": "2026-12-04",
+      "title": "Men and Magic 0.1.28: Recruits Keep Their Own Names, and Work Pays Once",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/men-and-magic/devlog/1830417/men-and-magic-0128-recruits-keep-their-own-names-and-work-pays-once",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/men-and-magic"
+    },
+    {
+      "slug": "infantry-attacks",
+      "version": "0.1.2",
+      "date": "2026-12-04",
+      "title": "Infantry Attacks 0.1.2: Two Players, by Desk or by Email",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks/devlog/1832024/infantry-attacks-012-two-players-by-desk-or-by-email",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks"
+    },
+    {
+      "slug": "heavens-mandate",
+      "version": "0.1.0",
+      "date": "2026-12-04",
+      "title": "Heaven's Mandate: The Three Kingdoms 0.1.0 is out in Early Access",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate/devlog/1831254",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate"
+    },
+    {
+      "slug": "greater-than-alexander",
+      "version": "0.1.1",
+      "date": "2026-12-04",
+      "title": "Greater than Alexander 0.1.1: stacking, panning and Philip's portrait",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander/devlog/1832448/greater-than-alexander-011-stacking-panning-and-philips-portrait",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander"
+    },
+    {
+      "slug": "greater-than-alexander",
+      "version": "0.1.0",
+      "date": "2026-12-04",
+      "title": "Greater than Alexander 0.1.0: Early Access",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander/devlog/1832094/greater-than-alexander-010-early-access",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander"
+    },
+    {
+      "slug": "garibaldis-way",
+      "version": "0.1.3",
+      "date": "2026-12-04",
+      "title": "Garibaldi's Way 0.1.3: the score arrives",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way/devlog/1831787",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way"
+    },
+    {
+      "slug": "earth-as-their-memorial",
+      "version": "0.1.10",
+      "date": "2026-12-04",
+      "title": "Earth as Their Memorial 0.1.10: the war to Mantinea",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial"
+    },
+    {
+      "slug": "appendix-n",
+      "version": "0.1.25",
+      "date": "2026-12-04",
+      "title": "Appendix N 0.1.25: a cleaner Council Docket",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/appendix-n/devlog/1832311/appendix-n-0125-a-cleaner-council-docket",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/appendix-n"
+    },
+    {
+      "slug": "antigonos-lord-of-asia",
+      "version": "0.1.1",
+      "date": "2026-12-04",
+      "title": "Antigonos: Lord of Asia 0.1.1: the envoy holds his spear",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia/devlog/1831475",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia"
+    },
+    {
+      "slug": "antigonos-lord-of-asia",
+      "version": "0.1.0",
+      "date": "2026-12-04",
+      "title": "Antigonos: Lord of Asia 0.1.0: Early Access",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia/devlog/1830466/antigonos-lord-of-asia-010-early-access",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia"
+    },
+    {
+      "slug": "twu-1912-thrace",
+      "version": "0.1.5",
+      "date": "2026-12-03",
+      "title": "The World Undone: Balkan Wars 0.1.5: Redrawn campaign boards",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
+    },
+    {
+      "slug": "twu-1912-thrace",
+      "version": "0.1.5",
+      "date": "2026-12-03",
+      "title": "The World Undone: Balkan Wars 0.1.5: redrawn campaign boards",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1829499/the-world-undone-balkan-wars-015-redrawn-campaign-boards",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
+    },
+    {
+      "slug": "the-markdown-man",
+      "version": "0.2.7",
+      "date": "2026-12-03",
+      "title": "The Markdown Man 0.2.7: The Caught Screen Listens",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man/devlog/1829255/the-markdown-man-027-the-caught-screen-listens",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man"
+    },
+    {
+      "slug": "red-blue-dawn-83",
+      "version": "0.1.3",
+      "date": "2026-12-03",
+      "title": "Red-Blue Dawn '83 0.1.3: The 1983 Orders of Battle",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83/devlog/1828467",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83"
+    },
+    {
+      "slug": "red-blue-dawn-83",
+      "version": "0.1.2",
+      "date": "2026-12-03",
+      "title": "Red-Blue Dawn '83 0.1.2: Alaska in All Fronts",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83/devlog/1827543/red-blue-dawn-83-012-alaska-in-all-fronts",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83"
+    },
+    {
+      "slug": "john-browns-body",
+      "version": "0.4.0",
+      "date": "2026-12-03",
+      "title": "John Brown's Body 0.4.0: weapon evolutions and the Slave Revolution",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/john-browns-body/devlog",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/john-browns-body"
+    },
+    {
+      "slug": "great-battles-of-ww2",
+      "version": "0.5.12",
+      "date": "2026-12-03",
+      "title": "Great Battles of WW2 0.5.12: Overwatch Orders for Play by Email",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1830502/great-battles-of-ww2-0512-overwatch-orders-for-play-by-email",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2"
+    },
+    {
+      "slug": "great-battles-of-ww2",
+      "version": "0.5.11",
+      "date": "2026-12-03",
+      "title": "Great Battles of WW2 0.5.11: Play by email",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1827551/great-battles-of-ww2-0511-play-by-email",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2"
+    },
+    {
+      "slug": "garibaldis-way",
+      "version": "0.1.2",
+      "date": "2026-12-03",
+      "title": "Garibaldi's Way 0.1.2: The Confederacy Defends Richmond",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way/devlog/1829210/garibaldis-way-012-the-confederacy-defends-richmond",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way"
+    },
+    {
+      "slug": "earth-as-their-memorial",
+      "version": "0.1.9",
+      "date": "2026-12-03",
+      "title": "Earth as Their Memorial 0.1.9: choose your layout",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial"
+    },
+    {
+      "slug": "earth-as-their-memorial",
+      "version": "0.1.8",
+      "date": "2026-12-03",
+      "title": "Earth as Their Memorial 0.1.8: A Period Face",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog/1829293/earth-as-their-memorial-018-a-period-face",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial"
+    },
+    {
+      "slug": "appendix-n",
+      "version": "0.1.24",
+      "date": "2026-12-03",
+      "title": "Appendix N 0.1.24: a creeper that paralyses, and item text that reads clean",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/appendix-n/devlog/1828970/appendix-n-0124-a-creeper-that-paralyses-and-item-text-that-reads-clean",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/appendix-n"
+    },
+    {
+      "slug": "twu-1912-thrace",
+      "version": "0.1.4",
+      "date": "2026-12-02",
+      "title": "Version 0.1.4: 1912: Macedonia",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1827006/version-014-1912-macedonia",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
+    },
+    {
+      "slug": "twu-1912-thrace",
+      "version": "0.1.3",
+      "date": "2026-12-02",
+      "title": "The World Undone: Balkan Wars 0.1.3",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1825987/the-world-undone-balkan-wars-013",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
+    },
+    {
+      "slug": "the-world-undone",
+      "version": "0.1.11",
+      "date": "2026-12-02",
+      "title": "The World Undone: East Front 0.1.11 - desktop apps for Windows, macOS and Linux",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-world-undone/devlog/1826713/the-world-undone-east-front-0111-desktop-apps-for-windows-macos-and-linux",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-world-undone"
+    },
+    {
+      "slug": "red-blue-dawn-83",
+      "version": "0.1.1",
+      "date": "2026-12-02",
+      "title": "Red-Blue Dawn '83 0.1.1: Play by Email",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83/devlog/1826097/red-blue-dawn-83-011-play-by-email",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83"
+    },
+    {
+      "slug": "men-and-magic",
+      "version": "0.1.27",
+      "date": "2026-12-02",
+      "title": "Men and Magic 0.1.27: The Map Draws What You Saw",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/men-and-magic/devlog/1827526/men-and-magic-0127-the-map-draws-what-you-saw",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/men-and-magic"
+    },
+    {
+      "slug": "john-browns-body",
+      "version": "0.3.4",
+      "date": "2026-12-02",
+      "title": "John Brown's Body 0.3.4: Walls Where You See Them",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/john-browns-body/devlog/1824670/john-browns-body-034-walls-where-you-see-them",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/john-browns-body"
+    },
+    {
+      "slug": "innsmouth-2000",
+      "version": "0.1.6",
+      "date": "2026-12-02",
+      "title": "Innsmouth 2000 0.1.6: a half-speed clock, and the current speed always shown",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/innsmouth-2000/devlog/1825887/innsmouth-2000-016-a-half-speed-clock-and-the-current-speed-always-shown",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/innsmouth-2000"
+    },
+    {
+      "slug": "infantry-attacks",
+      "version": "0.1.1",
+      "date": "2026-12-02",
+      "title": "Infantry Attacks 0.1.1: Campaigns That Follow the Fighting",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks/devlog/1824812/infantry-attacks-011-campaigns-that-follow-the-fighting",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks"
+    },
+    {
+      "slug": "great-battles-of-ww2",
+      "version": "0.5.9",
+      "date": "2026-12-02",
+      "title": "Great Battles of WW2 0.5.9: a bigger map and a result screen that explains the end",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1824681/great-battles-of-ww2-059-a-bigger-map-and-a-result-screen-that-explains-the-end",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2"
+    },
+    {
+      "slug": "great-battles-of-ww2",
+      "version": "0.5.10",
+      "date": "2026-12-02",
+      "title": "Great Battles of WW2 0.5.10: manual setup works again",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1825910/great-battles-of-ww2-0510-manual-setup-works-again",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2"
+    },
+    {
+      "slug": "twu-1912-thrace",
+      "version": "0.1.2",
+      "date": "2026-12-01",
+      "title": "The World Undone: Balkan Wars 0.1.2",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1822409",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
+    },
+    {
+      "slug": "triremes",
+      "version": "0.1.1",
+      "date": "2026-12-01",
+      "title": "Trierarchs 0.1.1",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/triremes"
+    },
+    {
+      "slug": "triremes",
+      "version": "0.1.0",
+      "date": "2026-12-01",
+      "title": "Triremes 0.1.0: Early Access",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog/1821764/triremes-010-early-access",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/triremes"
+    },
+    {
+      "slug": "space-is-the-place",
+      "version": "0.1.9",
+      "date": "2026-12-01",
+      "title": "Space is the Place 0.1.9: The Observatory Rings With Its Own Bell https://conflict-simulations-llc.itch.io/space-is-the-place/devlog/1821895/space-is-the-place-019-the-observatory-rings-with-its-own-bell ; GS BOT RESULT #ask-gsbot-s551-41 DONE 03:04 EST (five rows swapped 0.1.8->0.1.9, HTML5 replaced, embed settings untouched, zero attachments); seat logged-out check 03:1x EST: page 200 35,506 B, four 0.1.9 download rows (Win/Linux/macAS/macIntel), no 0.1.8 download row, price and In development unchanged; devlog 200 33,266 B, title exact, credit line present, no em dash; live embed (click-to-launch, headless Chromium on cx2, --mute-audio, html-classic.itch.zone/html/20986564) boots to a title reading v0.1.9; packaged 2026-12-01 sitp-0.1.9-s551 (5 zips from tree 7fa2cb34 = main ac07afd6 content blob-identical, signed mac pair from main 02:25 EST, drop cx2 :8123/sitp-0.1.9-s551/ 5/5 sha, durable home-PC /home/ray/lanes-d/_ship/durable/sitp-0.1.9-s551); Ray ruled the Spitfire sample licence question not an issue 02:3x EST; devlog source docs/handoffs/sitp-0.1.9-devlog/DEVLOG-0.1.9.md (gs-private 0fbc9ebbc8)",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/space-is-the-place/devlog",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/space-is-the-place"
+    }
+  ]
+}
