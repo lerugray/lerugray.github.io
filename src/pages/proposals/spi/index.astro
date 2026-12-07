@@ -1,0 +1,415 @@
+---
+import SpiShell from '@/components/proposals/SpiShell.astro';
+import {
+  allUpdates,
+  businesses,
+  catalogOrderedFlagshipsFirst,
+  featuredEssay,
+  flagshipCommission,
+  flagshipGamesWithCovers,
+  founderProfile,
+  musicInfo,
+  otherCommissions,
+  projects,
+  seedMeta,
+  studioDispatch,
+  tools,
+  writingEntries,
+} from '@/data/proposals-data';
+
+const latestSeven = allUpdates.slice(0, 7);
+const topCovers = flagshipGamesWithCovers.slice(0, 6);
+---
+
+<SpiShell
+  title="Ray Weiss | SPI Print System Proposal"
+  description="SPI / Redmond Simonsen print-system redesign proposal for Ray Weiss: Work With Me commissions, automated Conflict Simulations itch.io updates, and 31-title catalog."
+  activeNav="home"
+>
+  <header class="spi-masthead">
+    <div class="spi-wrap spi-masthead__grid">
+      <div class="spi-counter-frame">
+        <img
+          src="/counter-rw.svg"
+          alt="Ray Weiss unit counter"
+          width="96"
+          height="72"
+          loading="eager"
+        />
+      </div>
+
+      <div class="spi-title-block">
+        <h1 class="spi-wordmark">{founderProfile.name}</h1>
+        <p class="spi-role">{founderProfile.role}</p>
+        <div class="spi-masthead__meta">
+          <a class="spi-btn" href={`mailto:${founderProfile.email}`}>{founderProfile.email}</a>
+          <span class="spi-coord">{founderProfile.location} | {founderProfile.coordinates}</span>
+          <span class="spi-counter-stamp">UNIT RW-26</span>
+        </div>
+      </div>
+
+      <div class="spi-bio-box">
+        <p class="spi-bio-box__prose">{founderProfile.bio}</p>
+        <div class="spi-bio-box__metrics">
+          <div class="spi-metric">
+            <span class="spi-metric__val">{seedMeta.gameCount} TITLES</span>
+            <span class="spi-metric__label">Live on itch.io</span>
+          </div>
+          <div class="spi-metric">
+            <span class="spi-metric__val">{seedMeta.updateCount} DEVLOGS</span>
+            <span class="spi-metric__label">Verified feed</span>
+          </div>
+          <div class="spi-metric">
+            <span class="spi-metric__val">$400 TO $800</span>
+            <span class="spi-metric__label">Module commissions</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="spi-main">
+    <div class="spi-wrap">
+      <!-- ABOVE THE FOLD: [1.0] WORK WITH ME + [2.0] LATEST GAME UPDATES -->
+      <div class="spi-front-door">
+        <section class="spi-case" id="work-with-me" aria-labelledby="case-1">
+          <div class="spi-case__bar">
+            <h2 class="spi-case__head" id="case-1">
+              <span class="spi-case__code">[1.0]</span> WORK WITH ME
+            </h2>
+            <a class="spi-case__bar-link" href="/services">Full Commission Sheet</a>
+          </div>
+          <p class="spi-rule-dek">
+            <strong>General Rule:</strong> A small number of commissions a year. I direct, and the tools implement.
+          </p>
+
+          <div class="spi-case__body">
+            <article class="spi-flagship-commission">
+              <div>
+                <h3 class="spi-subhead">
+                  <a href={flagshipCommission.href}>[1.1] {flagshipCommission.title}</a>
+                </h3>
+                <span class="spi-price-band">{flagshipCommission.priceLine}</span>
+                <p class="spi-prose">{flagshipCommission.lead}</p>
+                <p class="spi-proof-line">{flagshipCommission.proof}</p>
+
+                <div class="spi-tier-strip" aria-label="Commission price tiers">
+                  {
+                    flagshipCommission.tiers.map((tier) => (
+                      <div class="spi-tier">
+                        <span class="spi-tier__price">{tier.price}</span>
+                        <span class="spi-tier__name">{tier.label}</span>
+                      </div>
+                    ))
+                  }
+                </div>
+
+                <div class="spi-actions-row">
+                  <a class="spi-btn spi-btn--teal" href={flagshipCommission.href}>
+                    Wargame Modules
+                  </a>
+                  <a class="spi-btn spi-btn--outline" href={`mailto:${founderProfile.email}`}>
+                    Email Inquiry
+                  </a>
+                </div>
+              </div>
+
+              <figure class="spi-plate">
+                <a href={flagshipCommission.href}>
+                  <img
+                    src={flagshipCommission.image}
+                    alt={flagshipCommission.imageAlt}
+                    width="1600"
+                    height="1000"
+                    loading="eager"
+                  />
+                </a>
+                <figcaption class="spi-plate__cap">
+                  Napoleon at Bay digital module: hex map, counters, weather, morale, and turn sequence.
+                </figcaption>
+              </figure>
+            </article>
+
+            <div class="spi-services-grid">
+              {
+                otherCommissions.map((svc) => (
+                  <article class="spi-service-box">
+                    <span class="spi-service-box__code">[{svc.code}]</span>
+                    <h3 class="spi-service-box__title">
+                      <a href={svc.href}>{svc.title}</a>
+                    </h3>
+                    <p class="spi-service-box__price">{svc.price}</p>
+                    <p class="spi-service-box__desc">{svc.body}</p>
+                  </article>
+                ))
+              }
+            </div>
+          </div>
+        </section>
+
+        <section class="spi-case" id="updates" aria-labelledby="case-2">
+          <div class="spi-case__bar spi-case__bar--teal">
+            <h2 class="spi-case__head" id="case-2">
+              <span class="spi-case__code">[2.0]</span> LATEST GAME UPDATES
+            </h2>
+            <a class="spi-case__bar-link" href="/proposals/spi/updates/">
+              All {seedMeta.updateCount} Devlogs
+            </a>
+          </div>
+          <p class="spi-rule-dek">
+            <strong>General Rule:</strong> Deterministic itch.io devlog sync across all {seedMeta.gameCount} public titles.
+          </p>
+
+          <div class="spi-case__body">
+            <aside class="spi-dispatch-box" aria-label="Weekly Studio Dispatch">
+              <div class="spi-dispatch-box__top">
+                <span class="spi-counter-stamp">WEEKLY DISPATCH</span>
+                <span class="spi-dispatch-box__meta">
+                  {studioDispatch.periodStart} to {studioDispatch.periodEnd} | Hammerstein-7B ($0/mo)
+                </span>
+              </div>
+              <p class="spi-dispatch-box__headline">{studioDispatch.headline}</p>
+              <p class="spi-dispatch-box__disclaimer">
+                Optional local Hammerstein-7B studio roundup. Deterministic version records appear below.
+              </p>
+            </aside>
+
+            <ol class="spi-update-list" aria-label="Newest game devlogs">
+              {
+                latestSeven.map((item) => (
+                  <li class="spi-update-row">
+                    <span class="spi-mono">{item.date}</span>
+                    <span
+                      class:list={[
+                        'spi-counter-chip',
+                        { 'spi-counter-chip--olive': item.version.startsWith('1.') },
+                      ]}
+                    >
+                      {item.version}
+                    </span>
+                    <div>
+                      <a class="spi-update-row__title" href={item.devlogUrl}>
+                        {item.gameName}
+                      </a>
+                      <span class="spi-update-row__note">{item.shortNote}</span>
+                    </div>
+                  </li>
+                ))
+              }
+            </ol>
+
+            <div class="spi-actions-row">
+              <a class="spi-btn spi-btn--full" href="/proposals/spi/updates/">
+                Open Full Updates Feed ({seedMeta.updateCount} Devlogs)
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- [3.0] CONFLICT SIMULATIONS LLC (31 TITLES) -->
+      <section class="spi-case spi-section-gap" id="catalog" aria-labelledby="case-3">
+        <div class="spi-case__bar">
+          <h2 class="spi-case__head" id="case-3">
+            <span class="spi-case__code">[3.0]</span> CONFLICT SIMULATIONS LLC ({seedMeta.gameCount} TITLES)
+          </h2>
+          <a class="spi-case__bar-link" href="/proposals/spi/catalog/">
+            Filterable 31-Title Catalog
+          </a>
+        </div>
+        <p class="spi-rule-dek">
+          <strong>General Rule:</strong> Flagship digital releases pinned first, followed by the full {seedMeta.gameCount}-title live itch.io roster synced from seed data.
+        </p>
+
+        <div class="spi-case__body">
+          <div class="spi-flagship-grid" aria-label="Flagship releases">
+            {
+              topCovers.map((game) => (
+                <article class="spi-game-card">
+                  {game.coverImage && (
+                    <a class="spi-game-card__art" href={game.gameUrl}>
+                      <img
+                        src={game.coverImage}
+                        alt={game.coverAlt ?? `${game.name} cover`}
+                        width="480"
+                        height="300"
+                        loading="eager"
+                      />
+                    </a>
+                  )}
+                  <div class="spi-game-card__body">
+                    <div class="spi-game-card__meta">
+                      <span class="spi-counter-chip">{game.latestVersion}</span>
+                      <span class="spi-mono">{game.updateCount} logs</span>
+                    </div>
+                    <h3 class="spi-game-card__title">
+                      <a href={game.gameUrl}>{game.name}</a>
+                    </h3>
+                    <p class="spi-game-card__note">{game.shortNote}</p>
+                  </div>
+                </article>
+              ))
+            }
+          </div>
+
+          <div class="spi-roster-grid" aria-label="Complete 31-title Conflict Simulations roster">
+            {
+              catalogOrderedFlagshipsFirst.map((game, idx) => (
+                <div class:list={['spi-roster-cell', { 'spi-roster-cell--flagship': game.flagship }]}>
+                  <div class="spi-roster-cell__left">
+                    <span class="spi-roster-cell__idx">{String(idx + 1).padStart(2, '0')}</span>
+                    <a class="spi-roster-cell__name" href={game.gameUrl}>
+                      {game.name}
+                    </a>
+                    <span class="spi-roster-cell__meta">
+                      {game.latestDate} | {game.updateCount} {game.updateCount === 1 ? 'log' : 'logs'}
+                    </span>
+                  </div>
+                  <span
+                    class:list={[
+                      'spi-counter-chip',
+                      game.flagship ? 'spi-counter-chip--olive' : 'spi-counter-chip--screen',
+                    ]}
+                  >
+                    {game.latestVersion}
+                  </span>
+                </div>
+              ))
+            }
+          </div>
+
+          <div class="spi-actions-row">
+            <a class="spi-btn spi-btn--teal" href="/proposals/spi/catalog/">
+              Open Complete 31-Title Catalog Table
+            </a>
+            <a class="spi-btn spi-btn--outline" href={seedMeta.publisherUrl}>
+              Visit itch.io Storefront
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- [4.0] WRITING -->
+      <section class="spi-case spi-section-gap" id="writing" aria-labelledby="case-4">
+        <div class="spi-case__bar">
+          <h2 class="spi-case__head" id="case-4">
+            <span class="spi-case__code">[4.0]</span> WRITING ({writingEntries.length} ENTRIES)
+          </h2>
+          <a class="spi-case__bar-link" href="/writing">Writing Archive</a>
+        </div>
+        <p class="spi-rule-dek">
+          <strong>General Rule:</strong> Essays on AI-assisted engineering, verification gates, wargame design, and honest negative results.
+        </p>
+
+        <div class="spi-case__body">
+          <div class="spi-writing-layout">
+            <aside class="spi-start-here" aria-labelledby="spi-start-here-head">
+              <span class="spi-counter-stamp spi-counter-stamp--deep" id="spi-start-here-head">
+                CASE 4.04 | START HERE
+              </span>
+              <h3 class="spi-start-here__title">{featuredEssay.title}</h3>
+              <p class="spi-start-here__desc">{featuredEssay.description}</p>
+              <div class="spi-actions-row">
+                <a class="spi-btn" href={featuredEssay.href}>Read the Post</a>
+              </div>
+            </aside>
+
+            <ol class="spi-essay-list">
+              {
+                writingEntries.map((post) => (
+                  <li class="spi-essay-item">
+                    <span class="spi-mono">
+                      [{post.code}] {post.date}
+                    </span>
+                    <div>
+                      <a class="spi-essay-item__title" href={post.href}>
+                        {post.title}
+                      </a>
+                      <p class="spi-essay-item__desc">{post.desc}</p>
+                    </div>
+                  </li>
+                ))
+              }
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- [5.0] TOOLS & BUSINESSES -->
+      <section class="spi-case spi-section-gap" id="tools" aria-labelledby="case-5">
+        <div class="spi-case__bar">
+          <h2 class="spi-case__head" id="case-5">
+            <span class="spi-case__code">[5.0]</span> TOOLS &amp; BUSINESSES
+          </h2>
+          <a class="spi-case__bar-link" href="/kit">Explore wright-kit</a>
+        </div>
+        <p class="spi-rule-dek">
+          <strong>General Rule:</strong> Four active businesses, four public engineering tools, four creative projects, and the Brooklyn music archive.
+        </p>
+
+        <div class="spi-case__body">
+          <div class="spi-quad-grid" aria-label="Active businesses">
+            {
+              businesses.map((biz, idx) => (
+                <article class="spi-spec-card">
+                  <span class="spi-counter-stamp spi-counter-stamp--teal">
+                    5.1.{idx + 1} | {biz.since}
+                  </span>
+                  <h3 class="spi-spec-card__title">
+                    <a href={biz.href}>{biz.title}</a>
+                  </h3>
+                  <p class="spi-spec-card__desc">{biz.desc}</p>
+                </article>
+              ))
+            }
+          </div>
+
+          <div class="spi-quad-grid spi-section-gap" aria-label="Engineering tools and models">
+            {
+              tools.map((tool, idx) => (
+                <article class="spi-spec-card">
+                  <span class="spi-counter-stamp">5.2.{idx + 1} | TOOL</span>
+                  <h3 class="spi-spec-card__title">
+                    <a href={tool.href}>{tool.title}</a>
+                  </h3>
+                  <p class="spi-spec-card__desc">{tool.desc}</p>
+                  {tool.command && <code class="spi-code-line">{tool.command}</code>}
+                  <div class="spi-spec-kv">
+                    {tool.specs.map((spec) => (
+                      <span>
+                        <strong>{spec.k}</strong>
+                        {spec.v}
+                      </span>
+                    ))}
+                  </div>
+                </article>
+              ))
+            }
+          </div>
+
+          <div class="spi-quad-grid spi-section-gap" aria-label="Selected projects">
+            {
+              projects.map((proj, idx) => (
+                <article class="spi-spec-card">
+                  <span class="spi-counter-chip spi-counter-chip--screen">5.3.{idx + 1}</span>
+                  <h3 class="spi-spec-card__title">
+                    <a href={proj.href}>{proj.title}</a>
+                  </h3>
+                  <p class="spi-spec-card__desc">{proj.desc}</p>
+                </article>
+              ))
+            }
+          </div>
+
+          <div class="spi-music-strip" aria-label="Music archive">
+            <div>
+              <strong>[5.4] MUSIC:</strong>{' '}
+              <a href={musicInfo.href}>{musicInfo.title}</a> — {musicInfo.desc}
+            </div>
+            <a class="spi-btn spi-btn--outline" href={musicInfo.href}>Listen to Le Rug</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</SpiShell>

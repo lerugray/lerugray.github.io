@@ -1,0 +1,67 @@
+# DRAFT WORKFLOW — rename to `.github/workflows/sync-updates.yml` only after
+# reviewing and merging the site updates redesign onto `main`.
+#
+# Cost: $0/month on public GitHub repositories (uses standard ubuntu-latest
+# minutes, zero paid API keys, zero third-party SaaS).
+#
+# Architecture:
+#   1. Deterministic daily itch.io RSS sync via `scripts/sync-itch-updates.mjs`.
+#   2. Strict schema + fact verification of optional local Hammerstein-7B
+#      `src/data/studio-dispatch.json` via `scripts/generate-studio-dispatch.mjs --verify-only`.
+#   3. If `src/data/itch-updates-seed.json` changed, commits the updated seed to
+#      `main`, which triggers the existing `.github/workflows/deploy.yml` Pages build.
+
+name: Sync Conflict Simulations Updates (Draft)
+
+on:
+  schedule:
+    # Daily at 11:00 UTC (06:00 EST / 07:00 EDT)
+    - cron: '0 11 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-itch-updates
+  cancel-in-progress: true
+
+jobs:
+  sync-updates:
+    name: Sync public itch.io devlogs
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch and merge public itch.io devlog RSS feeds
+        run: node scripts/sync-itch-updates.mjs
+
+      - name: Verify weekly studio dispatch against deterministic seed
+        run: node scripts/generate-studio-dispatch.mjs --verify-only
+
+      - name: Verify Astro check and static build
+        run: |
+          npm run check
+          npm run build
+
+      - name: Commit updated game catalog seed if changed
+        run: |
+          if git diff --quiet src/data/itch-updates-seed.json; then
+            echo "No new itch.io devlogs found."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/itch-updates-seed.json
+          git commit -m "chore(updates): sync Conflict Simulations itch.io devlogs"
+          git push

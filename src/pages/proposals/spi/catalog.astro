@@ -1,0 +1,243 @@
+---
+import SpiShell from '@/components/proposals/SpiShell.astro';
+import {
+  catalogOrderedFlagshipsFirst,
+  flagshipGamesWithCovers,
+  gameCategories,
+  seedMeta,
+} from '@/data/proposals-data';
+---
+
+<SpiShell
+  title="31-Title Catalog | SPI Print System Proposal"
+  description="Complete 31-title Conflict Simulations LLC digital catalog synced from itch.io with flagship releases pinned first."
+  activeNav="catalog"
+>
+  <header class="spi-masthead spi-masthead--sub">
+    <div class="spi-wrap spi-masthead__grid">
+      <a class="spi-counter-frame spi-counter-frame--sm" href="/proposals/spi/" aria-label="Back to SPI front page">
+        <img
+          src="/counter-rw.svg"
+          alt="Ray Weiss unit counter"
+          width="96"
+          height="72"
+          loading="eager"
+        />
+      </a>
+      <div class="spi-title-block">
+        <h1 class="spi-wordmark spi-wordmark--sub">
+          [3.0] CONFLICT SIMULATIONS CATALOG ({seedMeta.gameCount} TITLES)
+        </h1>
+        <p class="spi-role">
+          Every live public digital title on itch.io, synced automatically so the site never falls behind releases.
+        </p>
+      </div>
+      <div class="spi-actions-row">
+        <a class="spi-btn spi-btn--outline" href="/proposals/spi/">Front Page</a>
+        <a class="spi-btn spi-btn--teal" href="/proposals/spi/updates/">Updates Feed</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="spi-main">
+    <div class="spi-wrap">
+      <!-- [3.1] FLAGSHIP RELEASES -->
+      <section class="spi-case" aria-labelledby="spi-flagships-head">
+        <div class="spi-case__bar spi-case__bar--teal">
+          <h2 class="spi-case__head" id="spi-flagships-head">
+            <span class="spi-case__code">[3.1]</span> FLAGSHIP RELEASES
+          </h2>
+          <a class="spi-case__bar-link" href={seedMeta.publisherUrl}>
+            conflict-simulations-llc.itch.io
+          </a>
+        </div>
+        <p class="spi-rule-dek">
+          <strong>General Rule:</strong> Pinned flagship games with cover plates, latest build codes, and direct devlog records.
+        </p>
+
+        <div class="spi-case__body">
+          <div class="spi-flagship-grid">
+            {
+              flagshipGamesWithCovers.slice(0, 6).map((game) => (
+                <article class="spi-game-card">
+                  {game.coverImage && (
+                    <a class="spi-game-card__art" href={game.gameUrl}>
+                      <img
+                        src={game.coverImage}
+                        alt={game.coverAlt ?? `${game.name} cover`}
+                        width="480"
+                        height="300"
+                        loading="eager"
+                      />
+                    </a>
+                  )}
+                  <div class="spi-game-card__body">
+                    <div class="spi-game-card__meta">
+                      <span class="spi-counter-chip spi-counter-chip--olive">{game.latestVersion}</span>
+                      <span class="spi-mono">{game.latestDate}</span>
+                    </div>
+                    <h3 class="spi-game-card__title">
+                      <a href={game.gameUrl}>{game.name}</a>
+                    </h3>
+                    <p class="spi-game-card__note">{game.shortNote}</p>
+                    <div class="spi-spec-kv">
+                      <span>
+                        <strong>Logs</strong>
+                        {game.updateCount}
+                      </span>
+                      {game.localPage && <a href={game.localPage}>Site Page</a>}
+                    </div>
+                  </div>
+                </article>
+              ))
+            }
+          </div>
+        </div>
+      </section>
+
+      <!-- [3.2] COMPLETE 31-TITLE ORDER OF BATTLE -->
+      <section class="spi-case spi-section-gap" aria-labelledby="spi-oob-head" data-filter-root>
+        <div class="spi-case__bar">
+          <h2 class="spi-case__head" id="spi-oob-head">
+            <span class="spi-case__code">[3.2]</span> COMPLETE {seedMeta.gameCount}-TITLE ORDER OF BATTLE
+          </h2>
+          <span class="spi-counter-stamp">{seedMeta.updateCount} VERIFIED DEVLOGS</span>
+        </div>
+
+        <div class="spi-filter-bar" role="region" aria-label="Filter catalog games">
+          <div class="spi-filter-pills" role="group" aria-label="Category filter">
+            <button
+              type="button"
+              class="spi-filter-btn is-active"
+              data-filter-category="all"
+              aria-pressed="true"
+            >
+              All ({seedMeta.gameCount})
+            </button>
+            {
+              gameCategories.map((cat) => (
+                <button
+                  type="button"
+                  class="spi-filter-btn"
+                  data-filter-category={cat}
+                  aria-pressed="false"
+                >
+                  {cat}
+                </button>
+              ))
+            }
+          </div>
+
+          <label class="sr-only" for="spi-catalog-search">Search catalog</label>
+          <input
+            id="spi-catalog-search"
+            type="search"
+            class="spi-filter-input"
+            placeholder="Filter by game title or note"
+            data-filter-search
+          />
+
+          <button type="button" class="spi-filter-btn" data-filter-reset>Reset</button>
+
+          <span class="spi-filter-count" data-filter-count data-unit="titles">
+            {catalogOrderedFlagshipsFirst.length} titles
+          </span>
+        </div>
+
+        <div class="spi-table-wrap">
+          <table class="spi-table">
+            <thead>
+              <tr>
+                <th scope="col">No.</th>
+                <th scope="col">Title</th>
+                <th scope="col">Class</th>
+                <th scope="col">Build</th>
+                <th scope="col">Updated</th>
+                <th scope="col">Logs</th>
+                <th scope="col">Latest Devlog</th>
+              </tr>
+            </thead>
+            <tbody>
+              {
+                catalogOrderedFlagshipsFirst.map((game, idx) => (
+                  <tr
+                    data-filter-row
+                    data-game={game.slug}
+                    data-category={game.category}
+                    data-search={`${game.name} ${game.category} ${game.latestVersion} ${game.latestTitle}`}
+                  >
+                    <td class="spi-mono">{String(idx + 1).padStart(2, '0')}</td>
+                    <td>
+                      <a class="spi-game-link" href={game.gameUrl}>
+                        {game.name}
+                      </a>
+                      {game.flagship && (
+                        <>
+                          {' '}
+                          <span class="spi-counter-stamp">FLAGSHIP</span>
+                        </>
+                      )}
+                    </td>
+                    <td class="spi-mono">{game.category}</td>
+                    <td>
+                      <span
+                        class:list={[
+                          'spi-counter-chip',
+                          game.flagship ? 'spi-counter-chip--olive' : 'spi-counter-chip--teal',
+                        ]}
+                      >
+                        {game.latestVersion}
+                      </span>
+                    </td>
+                    <td class="spi-mono">{game.latestDate}</td>
+                    <td class="spi-mono">{game.updateCount}</td>
+                    <td>
+                      <a href={game.latestDevlogUrl}>{game.shortNote}</a>
+                    </td>
+                  </tr>
+                ))
+              }
+            </tbody>
+          </table>
+          <p class="spi-empty" data-filter-empty hidden>
+            No titles match your search. Click Reset to restore all 31 Conflict Simulations releases.
+          </p>
+        </div>
+      </section>
+
+      <!-- [3.3] PRINT CATALOG & BOOK -->
+      <section class="spi-case spi-section-gap" aria-labelledby="spi-print-head">
+        <div class="spi-case__bar">
+          <h2 class="spi-case__head" id="spi-print-head">
+            <span class="spi-case__code">[3.3]</span> PRINT BOARD WARGAMES &amp; DESIGN BOOK
+          </h2>
+          <a class="spi-case__bar-link" href="/conflict-simulations-llc">CSL Umbrella Page</a>
+        </div>
+        <div class="spi-case__body">
+          <div class="spi-dual-grid">
+            <article class="spi-spec-card">
+              <span class="spi-counter-stamp spi-counter-stamp--teal">PRINT ON DEMAND | BROOKLYN</span>
+              <h3 class="spi-spec-card__title">~30 Published Tabletop Wargames</h3>
+              <p class="spi-spec-card__desc">
+                Operational and strategic-scale historical wargames since 2017, three Charles S. Roberts nominations, and Rostov 41 published through Multi-Man Publishing.
+              </p>
+              <a href="https://consimsltd.com/shop">Browse consimsltd.com/shop</a>
+            </article>
+            <article class="spi-spec-card">
+              <span class="spi-counter-stamp">DRAFTING | PUBLIC REPO</span>
+              <h3 class="spi-spec-card__title">A Contemporary Guide to Wargame Design</h3>
+              <p class="spi-spec-card__desc">
+                A practitioner's book on designing historical wargames across roughly twenty-three chapters drawing on thirty shipped titles.
+              </p>
+              <a href="https://github.com/lerugray/wargame-design-book">
+                github.com/lerugray/wargame-design-book
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="@/scripts/proposals-filter.ts"></script>
+</SpiShell>

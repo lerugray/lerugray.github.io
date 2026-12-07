@@ -1,0 +1,59 @@
+---
+import ProposalLayout from '@/layouts/ProposalLayout.astro';
+import '@/styles/proposal-spi.css';
+import { founderProfile, seedMeta } from '@/data/proposals-data';
+
+interface Props {
+  title: string;
+  description: string;
+  activeNav: 'home' | 'updates' | 'catalog';
+}
+
+const { title, description, activeNav } = Astro.props;
+---
+
+<ProposalLayout title={title} description={description} theme="spi">
+  <div class="spi-dateline" role="banner">
+    <div class="spi-wrap spi-dateline__inner">
+      <p class="spi-dateline__stamp">
+        THE TIME IS: DEC 2026 | {seedMeta.gameCount} LIVE TITLES ON ITCH | BROOKLYN, NY
+      </p>
+      <nav class="spi-dateline__nav" aria-label="SPI proposal navigation">
+        <a href="/proposals/">All Proposals</a>
+        <a href="/proposals/spi/" aria-current={activeNav === 'home' ? 'page' : undefined}>
+          Front Page
+        </a>
+        <a
+          href="/proposals/spi/updates/"
+          aria-current={activeNav === 'updates' ? 'page' : undefined}
+        >
+          Updates [{seedMeta.updateCount}]
+        </a>
+        <a
+          href="/proposals/spi/catalog/"
+          aria-current={activeNav === 'catalog' ? 'page' : undefined}
+        >
+          Catalog [{seedMeta.gameCount}]
+        </a>
+      </nav>
+    </div>
+  </div>
+
+  <slot />
+
+  <footer class="spi-footer">
+    <div class="spi-wrap spi-footer__inner">
+      <div>
+        <strong>RAY WEISS</strong>
+        <span class="spi-footer__muted"> | {founderProfile.location} | {founderProfile.coordinates} | SPI Print System Proposal (Branch Preview)</span>
+      </div>
+      <div class="spi-footer__links">
+        <a href="/proposals/">Compare All 3 Directions</a>
+        <a href="/proposals/spi/">Front Page</a>
+        <a href="/proposals/spi/updates/">Game Updates</a>
+        <a href="/proposals/spi/catalog/">31-Title Catalog</a>
+        <a href={`mailto:${founderProfile.email}`}>{founderProfile.email}</a>
+      </div>
+    </div>
+  </footer>
+</ProposalLayout>

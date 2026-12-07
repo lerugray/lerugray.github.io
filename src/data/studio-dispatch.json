@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "label": "Weekly Studio Dispatch",
+  "disclaimer": "Optional weekly roundup drafted locally by Hammerstein-7B and checked against the deterministic itch.io changelog below. Version records never depend on an LLM.",
+  "generatedAt": "2026-12-07",
+  "periodStart": "2026-12-01",
+  "periodEnd": "2026-12-07",
+  "model": "hf.co/lerugray/hammerstein-7b-lora:Q4_K_M",
+  "runner": "ollama-local",
+  "apiCostUsd": 0,
+  "verificationStatus": "verified-against-seed",
+  "seedGeneratedAt": "2026-12-07",
+  "windowStats": {
+    "totalCatalogGames": 31,
+    "totalVerifiedDevlogs": 206,
+    "gamesUpdatedInWindow": 27,
+    "devlogsPublishedInWindow": 80,
+    "releasesOnFinalDay": 10
+  },
+  "headline": "Great Battles of WW2 hits 1.0, four new Early Access launches, and stack movement lands across the operational slate",
+  "summary": "Between December 1 and December 7, Conflict Simulations shipped updates across 27 of its 31 live itch.io titles. Great Battles of WW2 graduated to its 1.0.0 full release and followed with 1.0.1 for board legibility. Four titles opened in Early Access on December 7: The World Undone: Russo-Japanese War, The World Undone: Poland 1920, Funeral Games, and Get In The Cup. Across the hex-and-counter line, stack selection and stack movement shipped together in The World Undone: Balkan Wars 0.1.11, Heaven's Mandate 0.1.2, Antigonos: Lord of Asia 0.1.3, Takeda's Shadow 0.1.2, and Greater than Alexander 0.1.5, while the roguelike and 4X catalog advanced with Darkness on the Edge of Town 1.1.8, Men and Magic 0.1.30, Lesser Heavens 0.28.0, and Appendix N 0.1.26.",
+  "highlights": [
+    {
+      "slug": "great-battles-of-ww2",
+      "gameTitle": "Great Battles of WW2",
+      "version": "1.0.1",
+      "date": "2026-12-06",
+      "note": "Graduated to 1.0.0 full release and followed with 1.0.1 board clarity updates.",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1838496/great-battles-of-ww2-101-a-clearer-board"
+    },
+    {
+      "slug": "twu-1912-thrace",
+      "gameTitle": "The World Undone: Balkan Wars",
+      "version": "0.1.11",
+      "date": "2026-12-07",
+      "note": "Added stack moves, supply overlay, and built-in manuals alongside two new World Undone Early Access fronts (Poland 1920 and Russo-Japanese War).",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1840420/the-world-undone-balkan-wars-0111-stack-moves-supply-overlay-and-built-in-manuals"
+    },
+    {
+      "slug": "darkness-on-the-edge-of-town",
+      "gameTitle": "Darkness on the Edge of Town",
+      "version": "1.1.8",
+      "date": "2026-12-07",
+      "note": "Shipped social ritual and plate tells in its 18th published devlog.",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/darkness-on-the-edge-of-town/devlog/1839140/darkness-on-the-edge-of-town-118-social-ritual-and-plate-tells"
+    },
+    {
+      "slug": "men-and-magic",
+      "gameTitle": "Men and Magic",
+      "version": "0.1.30",
+      "date": "2026-12-07",
+      "note": "Reached 29 published devlogs with shut gates, stair cues, and a beatable Warden.",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/men-and-magic/devlog/1839219/men-and-magic-0130-shut-gates-and-stair-cues"
+    },
+    {
+      "slug": "lesser-heavens",
+      "gameTitle": "Lesser Heavens",
+      "version": "0.28.0",
+      "date": "2026-12-06",
+      "note": "Added spell counters and clearer battle reports in its 20th devlog.",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/lesser-heavens/devlog/1837747/lesser-heavens-0280-spell-counters-and-clearer-battle-reports"
+    }
+  ]
+}
