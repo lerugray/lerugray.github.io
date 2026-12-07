@@ -1,0 +1,13 @@
+{
+  "repo": "lerugray.github.io",
+  "card_sha256": "37bd277eaeeea15f68ce60402a9ed36d372acf8a8355f0f8ca405a73ac0336cc",
+  "checked_sha256": "37bd277eaeeea15f68ce60402a9ed36d372acf8a8355f0f8ca405a73ac0336cc",
+  "anchor_sha256": null,
+  "feature_word_sources": [],
+  "checker_model": "none",
+  "verdict": "NO-ANCHOR",
+  "admission": "rollout",
+  "timestamp": "2026-12-07T13:49:30-05:00",
+  "host": "DESKTOP-MM0B3G2",
+  "bound_files": {}
+}
