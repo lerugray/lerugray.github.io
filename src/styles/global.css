@@ -990,7 +990,7 @@ hr {
   line-height: 1.35;
 }
 
-/* [3.0] Conflict Simulations 31-Title Catalog */
+/* [3.0] Conflict Simulations Digital Catalog */
 .spi-flagship-grid {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));

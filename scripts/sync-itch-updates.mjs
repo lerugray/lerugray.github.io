@@ -22,6 +22,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = resolve(__dirname, '..');
 const DEFAULT_SEED_PATH = resolve(REPO_ROOT, 'src/data/itch-updates-seed.json');
 const MAX_RECENT_UPDATES = 120;
+const RETIRED_SLUGS = new Set(['csl-50']);
 const USER_AGENT = 'lerugray-site-updates-sync/1.0 (+https://lerugray.github.io)';
 
 function parseArgs(argv) {
@@ -180,25 +181,32 @@ function updateIdentityKey(entry) {
   return `${entry.slug}@${entry.version}@${entry.date}`;
 }
 
+function isBareDevlogUrl(url) {
+  return !url || url.endsWith('/devlog') || /\/devlog\/\d+\/?$/.test(url);
+}
+
 export function mergeFeedEntries(seed, fetchedBySlug) {
   const existingByKey = new Map();
   const existingBySlugVersion = new Map();
 
-  for (const item of seed.recentUpdates) {
+  const activeRecent = seed.recentUpdates.filter((item) => !RETIRED_SLUGS.has(item.slug));
+  for (const item of activeRecent) {
     const key = updateIdentityKey(item);
     existingByKey.set(key, item);
     existingBySlugVersion.set(`${item.slug}@${item.version}`, item);
   }
 
-  const recentCutoffDate = seed.recentUpdates.reduce(
+  const recentCutoffDate = activeRecent.reduce(
     (min, item) => (item.date && item.date < min ? item.date : min),
     seed.generatedAt || '9999-12-31',
   );
 
   let newlyAddedCount = 0;
-  const mergedUpdates = [...seed.recentUpdates];
+  const mergedUpdates = [...activeRecent];
 
-  const updatedGames = seed.games.map((game) => {
+  const updatedGames = seed.games
+    .filter((game) => !RETIRED_SLUGS.has(game.slug))
+    .map((game) => {
     const fetched = fetchedBySlug.get(game.slug) ?? [];
     if (fetched.length === 0) return { ...game };
 
@@ -210,12 +218,16 @@ export function mergeFeedEntries(seed, fetchedBySlug) {
       const existingByVer = existingBySlugVersion.get(svKey);
 
       if (existingById) {
+        if (isBareDevlogUrl(existingById.devlogUrl) && !isBareDevlogUrl(post.devlogUrl)) {
+          existingById.devlogUrl = post.devlogUrl;
+          existingById.title = post.title;
+        }
         continue;
       }
 
       if (existingByVer) {
-        // Upgrade generic /devlog URL to direct post URL if we learned it from the feed.
-        if (existingByVer.devlogUrl.endsWith('/devlog') && !post.devlogUrl.endsWith('/devlog')) {
+        // Upgrade generic /devlog or bare numeric /devlog/<id> URL to canonical slugged URL.
+        if (isBareDevlogUrl(existingByVer.devlogUrl) && !isBareDevlogUrl(post.devlogUrl)) {
           existingByVer.devlogUrl = post.devlogUrl;
           existingByVer.title = post.title;
         }
@@ -249,8 +261,8 @@ export function mergeFeedEntries(seed, fetchedBySlug) {
     const upgradedDirectUrl =
       newest &&
       newest.version === game.latestVersion &&
-      game.latestDevlogUrl.endsWith('/devlog') &&
-      !newest.devlogUrl.endsWith('/devlog');
+      isBareDevlogUrl(game.latestDevlogUrl) &&
+      !isBareDevlogUrl(newest.devlogUrl);
 
     return {
       ...game,

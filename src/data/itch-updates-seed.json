@@ -1,8 +1,8 @@
 {
   "generatedAt": "2026-12-07",
   "publisherUrl": "https://conflict-simulations-llc.itch.io",
-  "gameCount": 31,
-  "updateCount": 206,
+  "gameCount": 30,
+  "updateCount": 205,
   "games": [
     {
       "slug": "antigonos-lord-of-asia",
@@ -21,15 +21,6 @@
       "latestTitle": "Appendix N 0.1.26: text that no longer ends on one stray word",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/appendix-n/devlog/1835714/appendix-n-0126-text-that-no-longer-ends-on-one-stray-word",
       "updateCount": 14
-    },
-    {
-      "slug": "csl-50",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/csl-50",
-      "latestVersion": "0195dc3b",
-      "latestDate": "2026-11-22",
-      "latestTitle": "CSL-50 Early Access Is Open: 48 Playable Games",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/csl-50/devlog/1799837/csl-50-early-access-is-open-48-playable-games",
-      "updateCount": 1
     },
     {
       "slug": "darkness-on-the-edge-of-town",
@@ -55,7 +46,7 @@
       "latestVersion": "0.2.4",
       "latestDate": "2026-11-30",
       "latestTitle": "Field Division 0.2.4: The Division Mark at Taskbar Size",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/field-division/devlog",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/field-division/devlog/1820567/field-division-024-the-division-mark-at-taskbar-size",
       "updateCount": 6
     },
     {
@@ -73,7 +64,7 @@
       "latestVersion": "0.1.3",
       "latestDate": "2026-12-04",
       "latestTitle": "Garibaldi's Way 0.1.3: the score arrives",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way/devlog/1831787",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way/devlog/1831787/garibaldis-way-013-the-score-arrives",
       "updateCount": 4
     },
     {
@@ -145,7 +136,7 @@
       "latestVersion": "0.4.0",
       "latestDate": "2026-12-03",
       "latestTitle": "John Brown's Body 0.4.0: weapon evolutions and the Slave Revolution",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/john-browns-body/devlog",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/john-browns-body/devlog/1829508/john-browns-body-040-weapon-evolutions-and-the-slave-revolution",
       "updateCount": 6
     },
     {
@@ -181,7 +172,7 @@
       "latestVersion": "0.1.1",
       "latestDate": "2026-11-30",
       "latestTitle": "The Office of the Road 0.1.1: The March Keeps Time",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/office-of-the-road/devlog",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/office-of-the-road/devlog/1821297/the-office-of-the-road-011-the-march-keeps-time",
       "updateCount": 2
     },
     {
@@ -190,7 +181,7 @@
       "latestVersion": "0.1.3",
       "latestDate": "2026-12-03",
       "latestTitle": "Red-Blue Dawn '83 0.1.3: The 1983 Orders of Battle",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83/devlog/1828467",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83/devlog/1828467/red-blue-dawn-83-013-the-1983-orders-of-battle",
       "updateCount": 4
     },
     {
@@ -235,7 +226,7 @@
       "latestVersion": "0.1.1",
       "latestDate": "2026-12-04",
       "latestTitle": "The War Against Russia 0.1.1: The Railway Runs, and the Map Is the Screen",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-war-against-russia/devlog",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-war-against-russia/devlog/1832607/the-war-against-russia-011-the-railway-runs-and-the-map-is-the-screen",
       "updateCount": 2
     },
     {
@@ -253,7 +244,7 @@
       "latestVersion": "0.1.1",
       "latestDate": "2026-12-01",
       "latestTitle": "Trierarchs 0.1.1",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog/1823079/trierarchs-011",
       "updateCount": 2
     },
     {
@@ -418,7 +409,7 @@
       "version": "0.1.1",
       "date": "2026-12-06",
       "title": "Heaven's Mandate 0.1.1: Clearer orders before you commit",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate/devlog/1836322",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate/devlog/1836322/heavens-mandate-011-clearer-orders-before-you-commit",
       "gameUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate"
     },
     {
@@ -562,7 +553,7 @@
       "version": "0.1.12",
       "date": "2026-12-05",
       "title": "Earth as Their Memorial 0.1.12: cleaner text in the side panels",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog/1833309/earth-as-their-memorial-0112-cleaner-text-in-the-side-panels",
       "gameUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial"
     },
     {
@@ -578,7 +569,7 @@
       "version": "0.1.2",
       "date": "2026-12-05",
       "title": "Antigonos: Lord of Asia 0.1.2: the roads armies actually used",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia/devlog/1834133",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia/devlog/1834133/antigonos-lord-of-asia-012-the-roads-armies-actually-used",
       "gameUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia"
     },
     {
@@ -594,7 +585,7 @@
       "version": "0.1.8",
       "date": "2026-12-04",
       "title": "The World Undone: Balkan Wars 0.1.8: the marshes, redrawn",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1831602",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1831602/the-world-undone-balkan-wars-018-the-marshes-redrawn",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
     },
     {
@@ -602,7 +593,7 @@
       "version": "0.1.7",
       "date": "2026-12-04",
       "title": "The World Undone: Balkan Wars 0.1.7: the score plays, and the effects sit lower",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1831234",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1831234/the-world-undone-balkan-wars-017-the-score-plays-and-the-effects-sit-lower",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
     },
     {
@@ -610,7 +601,7 @@
       "version": "0.1.6",
       "date": "2026-12-04",
       "title": "The World Undone: Balkan Wars 0.1.6: Show me, a PBEM option and a readable map key",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1830802",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1830802/the-world-undone-balkan-wars-016-show-me-a-pbem-option-and-a-readable-map-key",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
     },
     {
@@ -626,7 +617,7 @@
       "version": "0.1.1",
       "date": "2026-12-04",
       "title": "The War Against Russia 0.1.1: The Railway Runs, and the Map Is the Screen",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-war-against-russia/devlog",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-war-against-russia/devlog/1832607/the-war-against-russia-011-the-railway-runs-and-the-map-is-the-screen",
       "gameUrl": "https://conflict-simulations-llc.itch.io/the-war-against-russia"
     },
     {
@@ -658,7 +649,7 @@
       "version": "0.1.0",
       "date": "2026-12-04",
       "title": "Heaven's Mandate: The Three Kingdoms 0.1.0 is out in Early Access",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate/devlog/1831254",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate/devlog/1831254/heavens-mandate-the-three-kingdoms-010-is-out-in-early-access",
       "gameUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate"
     },
     {
@@ -682,7 +673,7 @@
       "version": "0.1.3",
       "date": "2026-12-04",
       "title": "Garibaldi's Way 0.1.3: the score arrives",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way/devlog/1831787",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way/devlog/1831787/garibaldis-way-013-the-score-arrives",
       "gameUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way"
     },
     {
@@ -690,7 +681,7 @@
       "version": "0.1.10",
       "date": "2026-12-04",
       "title": "Earth as Their Memorial 0.1.10: the war to Mantinea",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog/1832128/earth-as-their-memorial-0110-the-war-to-mantinea",
       "gameUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial"
     },
     {
@@ -706,7 +697,7 @@
       "version": "0.1.1",
       "date": "2026-12-04",
       "title": "Antigonos: Lord of Asia 0.1.1: the envoy holds his spear",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia/devlog/1831475",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia/devlog/1831475/antigonos-lord-of-asia-011-the-envoy-holds-his-spear",
       "gameUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia"
     },
     {
@@ -738,7 +729,7 @@
       "version": "0.1.3",
       "date": "2026-12-03",
       "title": "Red-Blue Dawn '83 0.1.3: The 1983 Orders of Battle",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83/devlog/1828467",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83/devlog/1828467/red-blue-dawn-83-013-the-1983-orders-of-battle",
       "gameUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83"
     },
     {
@@ -754,7 +745,7 @@
       "version": "0.4.0",
       "date": "2026-12-03",
       "title": "John Brown's Body 0.4.0: weapon evolutions and the Slave Revolution",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/john-browns-body/devlog",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/john-browns-body/devlog/1829508/john-browns-body-040-weapon-evolutions-and-the-slave-revolution",
       "gameUrl": "https://conflict-simulations-llc.itch.io/john-browns-body"
     },
     {
@@ -786,7 +777,7 @@
       "version": "0.1.9",
       "date": "2026-12-03",
       "title": "Earth as Their Memorial 0.1.9: choose your layout",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog/1829656/earth-as-their-memorial-019-choose-your-layout",
       "gameUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial"
     },
     {
@@ -890,7 +881,7 @@
       "version": "0.1.2",
       "date": "2026-12-01",
       "title": "The World Undone: Balkan Wars 0.1.2",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1822409",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1822409/the-world-undone-balkan-wars-012",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
     },
     {
@@ -898,7 +889,7 @@
       "version": "0.1.1",
       "date": "2026-12-01",
       "title": "Trierarchs 0.1.1",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog/1823079/trierarchs-011",
       "gameUrl": "https://conflict-simulations-llc.itch.io/triremes"
     },
     {

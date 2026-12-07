@@ -214,7 +214,7 @@ const topCovers = flagshipGamesWithCovers.slice(0, 6);
         </section>
       </div>
 
-      <!-- [3.0] CONFLICT SIMULATIONS LLC (31 TITLES) -->
+      <!-- [3.0] CONFLICT SIMULATIONS LLC -->
       <section class="spi-case spi-section-gap" id="catalog" aria-labelledby="case-3">
         <div class="spi-case__bar">
           <h2 class="spi-case__head" id="case-3">
@@ -222,7 +222,7 @@ const topCovers = flagshipGamesWithCovers.slice(0, 6);
             TITLES)
           </h2>
           <a class="spi-case__bar-link" href="/conflict-simulations-llc/">
-            Full 31-Title Catalog
+            Full {seedMeta.gameCount}-Title Catalog
           </a>
         </div>
         <p class="spi-rule-dek">
@@ -261,7 +261,10 @@ const topCovers = flagshipGamesWithCovers.slice(0, 6);
             }
           </div>
 
-          <div class="spi-roster-grid" aria-label="Complete 31-title Conflict Simulations roster">
+          <div
+            class="spi-roster-grid"
+            aria-label={`Complete ${seedMeta.gameCount}-title Conflict Simulations roster`}
+          >
             {
               catalogOrderedFlagshipsFirst.map((game, idx) => (
                 <div class:list={['spi-roster-cell', { 'spi-roster-cell--flagship': game.flagship }]}>
@@ -290,7 +293,7 @@ const topCovers = flagshipGamesWithCovers.slice(0, 6);
 
           <div class="spi-actions-row">
             <a class="spi-btn spi-btn--teal" href="/conflict-simulations-llc/">
-              Open Complete 31-Title Catalog
+              Open Complete {seedMeta.gameCount}-Title Catalog
             </a>
             <a class="spi-btn spi-btn--outline" href="/updates/">
               Filterable Devlogs ({seedMeta.updateCount})

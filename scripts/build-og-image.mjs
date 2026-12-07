@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const projectRoot = resolve(__dirname, '..');
 const out = resolve(projectRoot, 'public/og-image.png');
+const seed = JSON.parse(readFileSync(resolve(projectRoot, 'src/data/itch-updates-seed.json'), 'utf8'));
 const counterSvgRaw = readFileSync(resolve(projectRoot, 'public/counter-rw.svg'), 'utf8');
 const counterInner = counterSvgRaw
   .replace(/^[\s\S]*?<svg[^>]*>/, '')
@@ -42,7 +43,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" v
   <g transform="translate(360, 380)">
     <rect x="0" y="0" width="232" height="76" fill="#f4f4f0" stroke="#262326" stroke-width="1.2"/>
     <rect x="0" y="0" width="8" height="76" fill="#066a7a"/>
-    <text x="20" y="33" font-family="Liberation Mono, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#262326">31 TITLES</text>
+    <text x="20" y="33" font-family="Liberation Mono, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#262326">${seed.gameCount} TITLES</text>
     <text x="20" y="58" font-family="Liberation Sans, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8" fill="#535353">LIVE ON ITCH.IO</text>
 
     <rect x="252" y="0" width="240" height="76" fill="#f4f4f0" stroke="#262326" stroke-width="1.2"/>

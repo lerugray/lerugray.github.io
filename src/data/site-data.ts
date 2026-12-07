@@ -122,10 +122,6 @@ const GAME_META: Record<string, GameMeta> = {
     name: 'Antigonos: Lord of Asia',
     category: 'Wargame',
   },
-  'csl-50': {
-    name: 'CSL-50',
-    category: 'Collection / Sim',
-  },
   'earth-as-their-memorial': {
     name: 'Earth as Their Memorial',
     category: 'Wargame',
@@ -199,7 +195,7 @@ const GAME_META: Record<string, GameMeta> = {
     category: 'Wargame',
   },
   triremes: {
-    name: 'Triremes',
+    name: 'Trierarchs',
     category: 'Wargame',
   },
   'twu-poland-1920': {
@@ -604,7 +600,7 @@ export const businesses = [
     since: '2017—',
     title: 'Conflict Simulations LLC',
     href: '/conflict-simulations-llc',
-    desc: 'Brooklyn wargame publishing. Around thirty board titles, 31 live digital titles on itch.io, three CSR nominations, and one SCS release through Multi-Man Publishing.',
+    desc: `Brooklyn wargame publishing. Around thirty board titles, ${itchUpdatesSeed.gameCount} active digital titles tracked on itch.io, three CSR nominations, and one SCS release through Multi-Man Publishing.`,
   },
   {
     since: '2025—',

@@ -11,7 +11,7 @@ import {
 
 <BaseLayout
   title="Game Updates | Ray Weiss"
-  description="Automated Conflict Simulations LLC itch.io changelog across 31 public titles and 206 verified devlogs, paired with the Hammerstein-7B Weekly Studio Dispatch."
+  description={`Automated Conflict Simulations LLC itch.io changelog across ${seedMeta.gameCount} public titles and ${seedMeta.updateCount} verified devlogs, paired with the Hammerstein-7B Weekly Studio Dispatch.`}
   fullBleed={true}
 >
   <section class="spi-masthead spi-masthead--sub" aria-label="Game updates masthead">
@@ -34,7 +34,9 @@ import {
       </div>
       <div class="spi-actions-row">
         <a class="spi-btn spi-btn--outline" href="/">Front Page</a>
-        <a class="spi-btn spi-btn--teal" href="/conflict-simulations-llc/">31-Title Catalog</a>
+        <a class="spi-btn spi-btn--teal" href="/conflict-simulations-llc/">
+          {seedMeta.gameCount}-Title Catalog
+        </a>
       </div>
     </div>
   </section>
@@ -87,7 +89,7 @@ import {
         </div>
       </section>
 
-      <!-- [2.2] FILTERABLE 31-GAME CHANGELOG TABLE -->
+      <!-- [2.2] FILTERABLE PER-GAME CHANGELOG TABLE -->
       <section class="spi-case spi-section-gap" aria-labelledby="spi-changelog-head" data-filter-root>
         <div class="spi-case__bar">
           <h2 class="spi-case__head" id="spi-changelog-head">
