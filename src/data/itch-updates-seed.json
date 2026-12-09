@@ -2,7 +2,7 @@
   "generatedAt": "2026-12-09",
   "publisherUrl": "https://conflict-simulations-llc.itch.io",
   "gameCount": 31,
-  "updateCount": 286,
+  "updateCount": 287,
   "games": [
     {
       "slug": "antigonos-lord-of-asia",
@@ -52,11 +52,11 @@
     {
       "slug": "funeral-games",
       "gameUrl": "https://conflict-simulations-llc.itch.io/funeral-games",
-      "latestVersion": "0.1.0",
-      "latestDate": "2026-12-07",
-      "latestTitle": "Funeral Games 0.1.0: Early Access",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/funeral-games/devlog/1839141/funeral-games-010-early-access",
-      "updateCount": 1
+      "latestVersion": "0.1.2",
+      "latestDate": "2026-12-09",
+      "latestTitle": "Funeral Games 0.1.2: the campaign table",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/funeral-games/devlog/1845112/funeral-games-012-the-campaign-table",
+      "updateCount": 2
     },
     {
       "slug": "garibaldis-way",
@@ -316,6 +316,14 @@
       "title": "Get In The Cup 0.1.1",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/get-in-the-cup/devlog/1844863/get-in-the-cup-011",
       "gameUrl": "https://conflict-simulations-llc.itch.io/get-in-the-cup"
+    },
+    {
+      "slug": "funeral-games",
+      "version": "0.1.2",
+      "date": "2026-12-09",
+      "title": "Funeral Games 0.1.2: the campaign table",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/funeral-games/devlog/1845112/funeral-games-012-the-campaign-table",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/funeral-games"
     },
     {
       "slug": "men-and-magic",
