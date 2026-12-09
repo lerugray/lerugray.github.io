@@ -23,6 +23,39 @@ const REPO_ROOT = resolve(__dirname, '..');
 const DEFAULT_SEED_PATH = resolve(REPO_ROOT, 'src/data/itch-updates-seed.json');
 const MAX_RECENT_UPDATES = 120;
 const RETIRED_SLUGS = new Set(['csl-50']);
+// Pages on the publisher profile that are not tracked games (tools, soundtracks, old pages). Any other new slug found on
+// the profile is added to the seed automatically, so a newly released game appears without a hand edit.
+const NOT_TRACKED_SLUGS = new Set([
+  'death-of-an-empire', 'zero-page', 'veridian-contraption', 'veridian-contraption-soundtrack', 'veridian-contraption-original-soundtrack',
+  'prigozhins-march-of-justice', 'devforge', 'hammerstein', 'ethical-consumption',
+]);
+
+async function discoverNewGames(seed, timeoutMs) {
+  const base = (seed.publisherUrl || 'https://conflict-simulations-llc.itch.io').replace(/\/$/, '');
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    const res = await fetch(base, { signal: controller.signal, headers: { 'user-agent': USER_AGENT } });
+    if (!res.ok) return [];
+    const html = await res.text();
+    const esc = base.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const re = new RegExp(`href="${esc}/([a-z0-9-]+)"`, 'g');
+    const known = new Set(seed.games.map((g) => g.slug));
+    const found = new Set();
+    for (const m of html.matchAll(re)) {
+      const slug = m[1];
+      if (!known.has(slug) && !NOT_TRACKED_SLUGS.has(slug) && !RETIRED_SLUGS.has(slug)) found.add(slug);
+    }
+    return [...found].map((slug) => ({
+      slug, gameUrl: `${base}/${slug}`, latestVersion: null, latestDate: null,
+      latestTitle: null, latestDevlogUrl: null, updateCount: 0,
+    }));
+  } catch {
+    return [];
+  } finally {
+    clearTimeout(timer);
+  }
+}
 const USER_AGENT = 'lerugray-site-updates-sync/1.0 (+https://lerugray.github.io)';
 
 function parseArgs(argv) {
@@ -255,7 +288,8 @@ export function mergeFeedEntries(seed, fetchedBySlug) {
     const newest = sortedFetched[0];
     const isNewerThanSeed =
       newest &&
-      (newest.date > game.latestDate ||
+      (!game.latestDate ||
+        newest.date > game.latestDate ||
         (newest.date === game.latestDate && compareVersionParts(game.latestVersion, newest.version) > 0));
 
     const upgradedDirectUrl =
@@ -345,6 +379,13 @@ async function runPool(items, concurrency, worker) {
 async function main() {
   const opts = parseArgs(process.argv.slice(2));
   const seed = JSON.parse(readFileSync(opts.seedPath, 'utf8'));
+  if (!opts.slug && !opts.fixturePath) {
+    const added = await discoverNewGames(seed, opts.timeoutMs);
+    for (const g of added) {
+      seed.games.push(g);
+      if (!opts.quiet) console.log(`[new game] ${g.slug}`);
+    }
+  }
 
   let targetGames = seed.games;
   if (opts.slug) {
