@@ -1,0 +1,49 @@
+name: Refresh updates tracker
+
+# Ray s642 (2026-12-09): "site tracker should refresh once a day".
+# Once a day: read the public itch devlog feeds (and pick up newly released games from the
+# publisher profile), and if the seed changed, commit it and redeploy the site.
+on:
+  schedule:
+    - cron: '17 11 * * *'   # 06:17 EST / 07:17 EDT
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: refresh-updates
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Sync itch devlogs
+        run: node scripts/sync-itch-updates.mjs --quiet
+      - name: Commit the seed if it changed
+        id: commit
+        run: |
+          if git diff --quiet -- src/data/itch-updates-seed.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"; echo "No new devlogs."
+          else
+            git config user.name "updates-tracker-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add src/data/itch-updates-seed.json
+            git commit -m "updates tracker: daily refresh from itch"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  deploy:
+    needs: refresh
+    if: needs.refresh.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy.yml
