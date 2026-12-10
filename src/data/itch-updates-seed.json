@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09",
+  "generatedAt": "2026-12-10",
   "publisherUrl": "https://conflict-simulations-llc.itch.io",
   "gameCount": 31,
-  "updateCount": 287,
+  "updateCount": 288,
   "games": [
     {
       "slug": "antigonos-lord-of-asia",
@@ -187,11 +187,11 @@
     {
       "slug": "space-is-the-place",
       "gameUrl": "https://conflict-simulations-llc.itch.io/space-is-the-place",
-      "latestVersion": "0.1.10",
-      "latestDate": "2026-12-06",
-      "latestTitle": "Space is the Place 0.1.10: The Forum Keeps a Ledger",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/space-is-the-place/devlog/1836289/space-is-the-place-0110-the-forum-keeps-a-ledger",
-      "updateCount": 11
+      "latestVersion": "0.1.11",
+      "latestDate": "2026-12-09",
+      "latestTitle": "Space is the Place 0.1.11: Survey First, Filter the Season",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/space-is-the-place/devlog/1845489/space-is-the-place-0111-survey-first-filter-the-season",
+      "updateCount": 12
     },
     {
       "slug": "takedas-shadow-the-warring-states",
@@ -300,6 +300,14 @@
       "title": "TWU Poland 1920 0.1.1: stack clicks and Undo against the computer",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920/devlog/1844890/twu-poland-1920-011-stack-clicks-and-undo-against-the-computer",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920"
+    },
+    {
+      "slug": "space-is-the-place",
+      "version": "0.1.11",
+      "date": "2026-12-09",
+      "title": "Space is the Place 0.1.11: Survey First, Filter the Season",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/space-is-the-place/devlog/1845489/space-is-the-place-0111-survey-first-filter-the-season",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/space-is-the-place"
     },
     {
       "slug": "infantry-attacks",
