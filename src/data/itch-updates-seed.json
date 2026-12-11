@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-11",
   "publisherUrl": "https://conflict-simulations-llc.itch.io",
   "gameCount": 31,
-  "updateCount": 288,
+  "updateCount": 293,
   "games": [
     {
       "slug": "antigonos-lord-of-asia",
@@ -70,11 +70,11 @@
     {
       "slug": "get-in-the-cup",
       "gameUrl": "https://conflict-simulations-llc.itch.io/get-in-the-cup",
-      "latestVersion": "0.1.1",
-      "latestDate": "2026-12-09",
-      "latestTitle": "Get In The Cup 0.1.1",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/get-in-the-cup/devlog/1844863/get-in-the-cup-011",
-      "updateCount": 2
+      "latestVersion": "0.2.0",
+      "latestDate": "2026-12-10",
+      "latestTitle": "Get In The Cup 0.2.0: company campaigns for all four nations",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/get-in-the-cup/devlog/1849865/get-in-the-cup-020-company-campaigns-for-all-four-nations",
+      "updateCount": 4
     },
     {
       "slug": "great-battles-of-ww2",
@@ -115,11 +115,11 @@
     {
       "slug": "infantry-attacks",
       "gameUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks",
-      "latestVersion": "0.1.5",
-      "latestDate": "2026-12-09",
-      "latestTitle": "Infantry Attacks 0.1.5: the Scenario Library",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks/devlog/1845031/infantry-attacks-015-the-scenario-library",
-      "updateCount": 7
+      "latestVersion": "0.2.0",
+      "latestDate": "2026-12-10",
+      "latestTitle": "Infantry Attacks 0.2.0: carry your own officer through the war",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks/devlog/1849889/infantry-attacks-020-carry-your-own-officer-through-the-war",
+      "updateCount": 9
     },
     {
       "slug": "innsmouth-2000",
@@ -241,11 +241,11 @@
     {
       "slug": "triremes",
       "gameUrl": "https://conflict-simulations-llc.itch.io/triremes",
-      "latestVersion": "0.1.1",
-      "latestDate": "2026-12-01",
-      "latestTitle": "Trierarchs 0.1.1",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog/1823079/trierarchs-011",
-      "updateCount": 2
+      "latestVersion": "0.1.2",
+      "latestDate": "2026-12-09",
+      "latestTitle": "Trierarchs 0.1.2: a guided first battle",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog/1845117/trierarchs-012-a-guided-first-battle",
+      "updateCount": 3
     },
     {
       "slug": "twu-1912-thrace",
@@ -286,6 +286,30 @@
   ],
   "recentUpdates": [
     {
+      "slug": "infantry-attacks",
+      "version": "0.2.0",
+      "date": "2026-12-10",
+      "title": "Infantry Attacks 0.2.0: carry your own officer through the war",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks/devlog/1849889/infantry-attacks-020-carry-your-own-officer-through-the-war",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks"
+    },
+    {
+      "slug": "infantry-attacks",
+      "version": "0.1.6",
+      "date": "2026-12-10",
+      "title": "Infantry Attacks 0.1.6: Scenario Sheets",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks/devlog/1848999/infantry-attacks-016-scenario-sheets",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks"
+    },
+    {
+      "slug": "get-in-the-cup",
+      "version": "0.2.0",
+      "date": "2026-12-10",
+      "title": "Get In The Cup 0.2.0: company campaigns for all four nations",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/get-in-the-cup/devlog/1849865/get-in-the-cup-020-company-campaigns-for-all-four-nations",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/get-in-the-cup"
+    },
+    {
       "slug": "violent-schoolmaster-tactical-series",
       "version": "0.1.0",
       "date": "2026-12-09",
@@ -300,6 +324,14 @@
       "title": "TWU Poland 1920 0.1.1: stack clicks and Undo against the computer",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920/devlog/1844890/twu-poland-1920-011-stack-clicks-and-undo-against-the-computer",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920"
+    },
+    {
+      "slug": "triremes",
+      "version": "0.1.2",
+      "date": "2026-12-09",
+      "title": "Trierarchs 0.1.2: a guided first battle",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog/1845117/trierarchs-012-a-guided-first-battle",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/triremes"
     },
     {
       "slug": "space-is-the-place",
