@@ -206,13 +206,17 @@ import {
                           game.flagship ? 'spi-counter-chip--olive' : 'spi-counter-chip--teal',
                         ]}
                       >
-                        {game.latestVersion}
+                        {game.latestVersion || '—'}
                       </span>
                     </td>
-                    <td class="spi-mono">{game.latestDate}</td>
+                    <td class="spi-mono">{game.latestDate || '—'}</td>
                     <td class="spi-mono">{game.updateCount}</td>
                     <td>
-                      <a href={game.latestDevlogUrl}>{game.shortNote}</a>
+                      {game.latestDevlogUrl ? (
+                        <a href={game.latestDevlogUrl}>{game.shortNote || 'View devlog'}</a>
+                      ) : (
+                        game.shortNote || 'No devlogs yet'
+                      )}
                     </td>
                   </tr>
                 ))

@@ -47,8 +47,7 @@ async function discoverNewGames(seed, timeoutMs) {
       if (!known.has(slug) && !NOT_TRACKED_SLUGS.has(slug) && !RETIRED_SLUGS.has(slug)) found.add(slug);
     }
     return [...found].map((slug) => ({
-      slug, gameUrl: `${base}/${slug}`, latestVersion: null, latestDate: null,
-      latestTitle: null, latestDevlogUrl: null, updateCount: 0,
+      slug, gameUrl: `${base}/${slug}`, updateCount: 0,
     }));
   } catch {
     return [];
@@ -179,7 +178,7 @@ export function parseFeedXml(xmlText, game) {
     entries.push({
       slug: game.slug,
       version: extractVersion(title, link),
-      date: date || game.latestDate,
+      date: date || game.latestDate || '',
       title,
       devlogUrl: link,
       gameUrl: game.gameUrl,
@@ -222,7 +221,9 @@ export function mergeFeedEntries(seed, fetchedBySlug) {
   const existingByKey = new Map();
   const existingBySlugVersion = new Map();
 
-  const activeRecent = seed.recentUpdates.filter((item) => !RETIRED_SLUGS.has(item.slug));
+  const activeRecent = seed.recentUpdates
+    .filter((item) => !RETIRED_SLUGS.has(item.slug))
+    .map((item) => ({ ...item, date: item.date ?? '' }));
   for (const item of activeRecent) {
     const key = updateIdentityKey(item);
     existingByKey.set(key, item);
@@ -237,11 +238,17 @@ export function mergeFeedEntries(seed, fetchedBySlug) {
   let newlyAddedCount = 0;
   const mergedUpdates = [...activeRecent];
 
-  const updatedGames = seed.games
-    .filter((game) => !RETIRED_SLUGS.has(game.slug))
-    .map((game) => {
+  const activeGames = seed.games.filter((game) => !RETIRED_SLUGS.has(game.slug));
+  const updatedGames = activeGames.map((source) => {
+    const game = {
+      ...source,
+      latestVersion: source.latestVersion ?? '',
+      latestDate: source.latestDate ?? '',
+      latestTitle: source.latestTitle ?? '',
+      latestDevlogUrl: source.latestDevlogUrl ?? '',
+    };
     const fetched = fetchedBySlug.get(game.slug) ?? [];
-    if (fetched.length === 0) return { ...game };
+    if (fetched.length === 0) return game;
 
     let addedForGame = 0;
     for (const post of fetched) {

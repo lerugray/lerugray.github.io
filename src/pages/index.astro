@@ -274,7 +274,7 @@ const topCovers = flagshipGamesWithCovers.slice(0, 6);
                       {game.name}
                     </a>
                     <span class="spi-roster-cell__meta">
-                      {game.latestDate} | {game.updateCount}{' '}
+                      {game.latestDate && `${game.latestDate} | `}{game.updateCount}{' '}
                       {game.updateCount === 1 ? 'log' : 'logs'}
                     </span>
                   </div>
@@ -284,7 +284,7 @@ const topCovers = flagshipGamesWithCovers.slice(0, 6);
                       game.flagship ? 'spi-counter-chip--olive' : 'spi-counter-chip--screen',
                     ]}
                   >
-                    {game.latestVersion}
+                    {game.latestVersion || '—'}
                   </span>
                 </div>
               ))

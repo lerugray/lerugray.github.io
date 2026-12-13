@@ -167,7 +167,7 @@ import {
                     data-category={entry.category}
                     data-search={`${entry.gameName} ${entry.version} ${entry.title} ${entry.category}`}
                   >
-                    <td class="spi-mono">{entry.date}</td>
+                    <td class="spi-mono">{entry.date || '—'}</td>
                     <td>
                       <span
                         class:list={[
@@ -177,7 +177,7 @@ import {
                             : 'spi-counter-chip--teal',
                         ]}
                       >
-                        {entry.version}
+                        {entry.version || '—'}
                       </span>
                     </td>
                     <td>
@@ -187,7 +187,11 @@ import {
                     </td>
                     <td class="spi-mono">{entry.category}</td>
                     <td>
-                      <a href={entry.devlogUrl}>{entry.title}</a>
+                      {entry.devlogUrl ? (
+                        <a href={entry.devlogUrl}>{entry.title || 'View devlog'}</a>
+                      ) : (
+                        entry.title || 'Untitled devlog'
+                      )}
                     </td>
                     <td class="spi-mono">
                       <a href={entry.gameUrl}>itch.io</a>

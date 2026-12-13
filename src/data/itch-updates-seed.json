@@ -304,10 +304,10 @@
     {
       "slug": "auftragstaktik",
       "gameUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik",
-      "latestVersion": null,
-      "latestDate": null,
-      "latestTitle": null,
-      "latestDevlogUrl": null,
+      "latestVersion": "",
+      "latestDate": "",
+      "latestTitle": "",
+      "latestDevlogUrl": "",
       "updateCount": 0
     }
   ],

@@ -216,7 +216,7 @@ function humanizeSlug(slug: string): string {
 }
 
 function extractNoteFromTitle(rawTitle: string, version: string): string {
-  const idx = rawTitle.indexOf(version);
+  const idx = version ? rawTitle.indexOf(version) : -1;
   if (idx !== -1) {
     const after = rawTitle
       .slice(idx + version.length)
@@ -242,8 +242,14 @@ export const studioDispatch = studioDispatchData;
 
 export const catalogGames: CatalogGame[] = itchUpdatesSeed.games.map((g) => {
   const meta = GAME_META[g.slug];
+  const latestVersion = g.latestVersion ?? '';
+  const latestTitle = g.latestTitle ?? '';
   return {
     ...g,
+    latestVersion,
+    latestDate: g.latestDate ?? '',
+    latestTitle,
+    latestDevlogUrl: g.latestDevlogUrl ?? '',
     name: meta?.name ?? humanizeSlug(g.slug),
     category: meta?.category ?? 'Wargame',
     flagship: Boolean(meta?.flagship),
@@ -251,7 +257,7 @@ export const catalogGames: CatalogGame[] = itchUpdatesSeed.games.map((g) => {
     localPage: meta?.localPage,
     coverImage: meta?.coverImage,
     coverAlt: meta?.coverAlt,
-    shortNote: extractNoteFromTitle(g.latestTitle, g.latestVersion),
+    shortNote: extractNoteFromTitle(latestTitle, latestVersion),
   };
 });
 
@@ -277,20 +283,27 @@ function buildAllUpdates(): EnrichedUpdate[] {
   const rows: EnrichedUpdate[] = [];
 
   for (const u of itchUpdatesSeed.recentUpdates) {
-    const key = `${u.slug}@${u.version}`;
+    const version = u.version ?? '';
+    const title = u.title ?? '';
+    const key = `${u.slug}@${version}`;
     if (seen.has(key)) continue;
     seen.add(key);
     const meta = gameBySlug.get(u.slug);
     rows.push({
       ...u,
+      version,
+      title,
+      date: u.date ?? '',
+      devlogUrl: u.devlogUrl ?? '',
       gameName: meta?.name ?? humanizeSlug(u.slug),
       category: meta?.category ?? 'Wargame',
       flagship: Boolean(meta?.flagship),
-      shortNote: extractNoteFromTitle(u.title, u.version),
+      shortNote: extractNoteFromTitle(title, version),
     });
   }
 
   for (const g of catalogGames) {
+    if (!g.latestTitle && !g.latestDevlogUrl) continue;
     const key = `${g.slug}@${g.latestVersion}`;
     if (seen.has(key)) continue;
     seen.add(key);
