@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-13",
+  "generatedAt": "2026-12-14",
   "publisherUrl": "https://conflict-simulations-llc.itch.io",
   "gameCount": 34,
-  "updateCount": 304,
+  "updateCount": 308,
   "games": [
     {
       "slug": "antigonos-lord-of-asia",
@@ -106,11 +106,11 @@
     {
       "slug": "heavens-mandate",
       "gameUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate",
-      "latestVersion": "0.1.2",
-      "latestDate": "2026-12-07",
-      "latestTitle": "Heaven's Mandate 0.1.2: move stacks at once",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate/devlog/1840409/heavens-mandate-012-move-stacks-at-once",
-      "updateCount": 3
+      "latestVersion": "0.1.3",
+      "latestDate": "2026-12-13",
+      "latestTitle": "Heaven's Mandate 0.1.3: drag the map",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate/devlog/1856545/heavens-mandate-013-drag-the-map",
+      "updateCount": 4
     },
     {
       "slug": "infantry-attacks",
@@ -142,11 +142,11 @@
     {
       "slug": "kreuzfeuer",
       "gameUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer",
-      "latestVersion": "0.29.0",
-      "latestDate": "2026-12-01",
-      "latestTitle": "Kreuzfeuer v0.29.0: five Lutheran quests",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1821348/kreuzfeuer-v0290-five-lutheran-quests",
-      "updateCount": 28
+      "latestVersion": "0.30.0",
+      "latestDate": "2026-12-13",
+      "latestTitle": "Kreuzfeuer v0.30.0 Early Access: roads in relief, campaign aids, and new endings",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1859842/kreuzfeuer-v0300-early-access-roads-in-relief-campaign-aids-and-new-endings",
+      "updateCount": 29
     },
     {
       "slug": "lesser-heavens",
@@ -214,11 +214,11 @@
     {
       "slug": "the-mirror-on-the-road-a-soldier-of-the-empire",
       "gameUrl": "https://conflict-simulations-llc.itch.io/the-mirror-on-the-road-a-soldier-of-the-empire",
-      "latestVersion": "0.1.1",
-      "latestDate": "2026-12-07",
-      "latestTitle": "The Mirror on the Road 0.1.1: real cards",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-mirror-on-the-road-a-soldier-of-the-empire/devlog/1838543/the-mirror-on-the-road-011-real-cards",
-      "updateCount": 2
+      "latestVersion": "0.1.2",
+      "latestDate": "2026-12-13",
+      "latestTitle": "The Mirror on the Road 0.1.2: rivals, the company roll, and hotseat",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-mirror-on-the-road-a-soldier-of-the-empire/devlog/1858024/the-mirror-on-the-road-012-rivals-the-company-roll-and-hotseat",
+      "updateCount": 3
     },
     {
       "slug": "the-war-against-russia",
@@ -241,11 +241,11 @@
     {
       "slug": "triremes",
       "gameUrl": "https://conflict-simulations-llc.itch.io/triremes",
-      "latestVersion": "0.1.2",
-      "latestDate": "2026-12-09",
-      "latestTitle": "Trierarchs 0.1.2: a guided first battle",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog/1845117/trierarchs-012-a-guided-first-battle",
-      "updateCount": 3
+      "latestVersion": "0.1.3",
+      "latestDate": "2026-12-13",
+      "latestTitle": "Trierarchs 0.1.3: fifteen battles, and you can see the rams",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog/1857739/trierarchs-013-fifteen-battles-and-you-can-see-the-rams",
+      "updateCount": 4
     },
     {
       "slug": "twu-1912-thrace",
@@ -337,12 +337,44 @@
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920"
     },
     {
+      "slug": "triremes",
+      "version": "0.1.3",
+      "date": "2026-12-13",
+      "title": "Trierarchs 0.1.3: fifteen battles, and you can see the rams",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog/1857739/trierarchs-013-fifteen-battles-and-you-can-see-the-rams",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/triremes"
+    },
+    {
+      "slug": "the-mirror-on-the-road-a-soldier-of-the-empire",
+      "version": "0.1.2",
+      "date": "2026-12-13",
+      "title": "The Mirror on the Road 0.1.2: rivals, the company roll, and hotseat",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-mirror-on-the-road-a-soldier-of-the-empire/devlog/1858024/the-mirror-on-the-road-012-rivals-the-company-roll-and-hotseat",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-mirror-on-the-road-a-soldier-of-the-empire"
+    },
+    {
+      "slug": "kreuzfeuer",
+      "version": "0.30.0",
+      "date": "2026-12-13",
+      "title": "Kreuzfeuer v0.30.0 Early Access: roads in relief, campaign aids, and new endings",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1859842/kreuzfeuer-v0300-early-access-roads-in-relief-campaign-aids-and-new-endings",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer"
+    },
+    {
       "slug": "imperial-bayonets",
       "version": "post-1856598",
       "date": "2026-12-13",
       "title": "Imperial Bayonets is out in Early Access",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/imperial-bayonets/devlog/1856598/imperial-bayonets-is-out-in-early-access",
       "gameUrl": "https://conflict-simulations-llc.itch.io/imperial-bayonets"
+    },
+    {
+      "slug": "heavens-mandate",
+      "version": "0.1.3",
+      "date": "2026-12-13",
+      "title": "Heaven's Mandate 0.1.3: drag the map",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate/devlog/1856545/heavens-mandate-013-drag-the-map",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate"
     },
     {
       "slug": "violent-schoolmaster-tactical-series",
@@ -1239,38 +1271,6 @@
       "title": "Innsmouth 2000 0.1.5: every instrument in the town now has its own voice",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/innsmouth-2000/devlog/1821791/innsmouth-2000-015-every-instrument-in-the-town-now-has-its-own-voice",
       "gameUrl": "https://conflict-simulations-llc.itch.io/innsmouth-2000"
-    },
-    {
-      "slug": "guns-of-the-americas",
-      "version": "0.1.0",
-      "date": "2026-12-01",
-      "title": "Guns of the Americas 0.1.0: Early Access",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/guns-of-the-americas/devlog/1822067/guns-of-the-americas-010-early-access",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/guns-of-the-americas"
-    },
-    {
-      "slug": "great-battles-of-ww2",
-      "version": "0.5.8",
-      "date": "2026-12-01",
-      "title": "Great Battles of WW2 0.5.8: Early Access",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1822141/great-battles-of-ww2-058-early-access",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2"
-    },
-    {
-      "slug": "garibaldis-way",
-      "version": "0.1.1",
-      "date": "2026-12-01",
-      "title": "Garibaldi's Way 0.1.1: campaign results now match the score",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way/devlog/1821836/garibaldis-way-011-campaign-results-now-match-the-score",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way"
-    },
-    {
-      "slug": "earth-as-their-memorial",
-      "version": "0.1.6",
-      "date": "2026-12-01",
-      "title": "Earth as Their Memorial 0.1.6: drag the map",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog/1821282/earth-as-their-memorial-016-drag-the-map",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial"
     }
   ]
 }
