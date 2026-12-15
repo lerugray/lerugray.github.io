@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-15",
   "publisherUrl": "https://conflict-simulations-llc.itch.io",
-  "gameCount": 34,
-  "updateCount": 308,
+  "gameCount": 38,
+  "updateCount": 315,
   "games": [
     {
       "slug": "antigonos-lord-of-asia",
@@ -29,7 +29,7 @@
       "latestDate": "2026-12-07",
       "latestTitle": "Darkness on the Edge of Town 1.1.8: social ritual and plate tells",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/darkness-on-the-edge-of-town/devlog/1839140/darkness-on-the-edge-of-town-118-social-ritual-and-plate-tells",
-      "updateCount": 19
+      "updateCount": 20
     },
     {
       "slug": "earth-as-their-memorial",
@@ -52,11 +52,11 @@
     {
       "slug": "funeral-games",
       "gameUrl": "https://conflict-simulations-llc.itch.io/funeral-games",
-      "latestVersion": "0.1.3",
-      "latestDate": "2026-12-12",
-      "latestTitle": "Funeral Games 0.1.3: map life and a cleaner campaign screen",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/funeral-games/devlog/1856057/funeral-games-013-map-life-and-a-cleaner-campaign-screen",
-      "updateCount": 3
+      "latestVersion": "0.1.4",
+      "latestDate": "2026-12-14",
+      "latestTitle": "Funeral Games 0.1.4: two players, at one screen or by email",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/funeral-games/devlog/1861875/funeral-games-014-two-players-at-one-screen-or-by-email",
+      "updateCount": 4
     },
     {
       "slug": "garibaldis-way",
@@ -83,16 +83,16 @@
       "latestDate": "2026-12-07",
       "latestTitle": "Great Battles of WW2 1.0.2: Human vs. Computer control and easier-to-find saves",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1841203/great-battles-of-ww2-102-human-vs-computer-control-and-easier-to-find-saves",
-      "updateCount": 11
+      "updateCount": 12
     },
     {
       "slug": "greater-than-alexander",
       "gameUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander",
-      "latestVersion": "0.1.8",
-      "latestDate": "2026-12-08",
-      "latestTitle": "Greater than Alexander 0.1.8: sound effects",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander/devlog/1843953/greater-than-alexander-018-sound-effects",
-      "updateCount": 9
+      "latestVersion": "0.1.9",
+      "latestDate": "2026-12-14",
+      "latestTitle": "Greater than Alexander 0.1.9: the rules, inside the game",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander/devlog/1863135/greater-than-alexander-019-the-rules-inside-the-game",
+      "updateCount": 10
     },
     {
       "slug": "guns-of-the-americas",
@@ -101,7 +101,7 @@
       "latestDate": "2026-12-12",
       "latestTitle": "Guns of the Americas 0.1.3: Tutorial",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/guns-of-the-americas/devlog/1853703/guns-of-the-americas-013-tutorial",
-      "updateCount": 4
+      "updateCount": 5
     },
     {
       "slug": "heavens-mandate",
@@ -142,11 +142,11 @@
     {
       "slug": "kreuzfeuer",
       "gameUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer",
-      "latestVersion": "0.30.0",
-      "latestDate": "2026-12-13",
-      "latestTitle": "Kreuzfeuer v0.30.0 Early Access: roads in relief, campaign aids, and new endings",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1859842/kreuzfeuer-v0300-early-access-roads-in-relief-campaign-aids-and-new-endings",
-      "updateCount": 29
+      "latestVersion": "0.31.0",
+      "latestDate": "2026-12-15",
+      "latestTitle": "Kreuzfeuer v0.31.0: a 2.5D look, in progress",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1866381/kreuzfeuer-v0310-a-25d-look-in-progress",
+      "updateCount": 30
     },
     {
       "slug": "lesser-heavens",
@@ -309,9 +309,77 @@
       "latestTitle": "",
       "latestDevlogUrl": "",
       "updateCount": 0
+    },
+    {
+      "slug": "frog-tribulations",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/frog-tribulations",
+      "updateCount": 0,
+      "latestVersion": "",
+      "latestDate": "",
+      "latestTitle": "",
+      "latestDevlogUrl": ""
+    },
+    {
+      "slug": "emu-war",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/emu-war",
+      "updateCount": 1,
+      "latestVersion": "post-1866100",
+      "latestDate": "2026-12-15",
+      "latestTitle": "The Emu War enters Early Access",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/emu-war/devlog/1866100/the-emu-war-enters-early-access"
+    },
+    {
+      "slug": "for-pay-and-cause",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/for-pay-and-cause",
+      "updateCount": 0,
+      "latestVersion": "",
+      "latestDate": "",
+      "latestTitle": "",
+      "latestDevlogUrl": ""
+    },
+    {
+      "slug": "2022-ukraine",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/2022-ukraine",
+      "updateCount": 0,
+      "latestVersion": "",
+      "latestDate": "",
+      "latestTitle": "",
+      "latestDevlogUrl": ""
     }
   ],
   "recentUpdates": [
+    {
+      "slug": "kreuzfeuer",
+      "version": "0.31.0",
+      "date": "2026-12-15",
+      "title": "Kreuzfeuer v0.31.0: a 2.5D look, in progress",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1866381/kreuzfeuer-v0310-a-25d-look-in-progress",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer"
+    },
+    {
+      "slug": "emu-war",
+      "version": "post-1866100",
+      "date": "2026-12-15",
+      "title": "The Emu War enters Early Access",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/emu-war/devlog/1866100/the-emu-war-enters-early-access",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/emu-war"
+    },
+    {
+      "slug": "greater-than-alexander",
+      "version": "0.1.9",
+      "date": "2026-12-14",
+      "title": "Greater than Alexander 0.1.9: the rules, inside the game",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander/devlog/1863135/greater-than-alexander-019-the-rules-inside-the-game",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander"
+    },
+    {
+      "slug": "funeral-games",
+      "version": "0.1.4",
+      "date": "2026-12-14",
+      "title": "Funeral Games 0.1.4: two players, at one screen or by email",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/funeral-games/devlog/1861875/funeral-games-014-two-players-at-one-screen-or-by-email",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/funeral-games"
+    },
     {
       "slug": "violent-schoolmaster-tactical-series",
       "version": "0.2.1",
@@ -1239,38 +1307,6 @@
       "title": "Men and Magic 0.1.26: Two Rings, Whole Names, and an Icon of Its Own",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/men-and-magic/devlog/1821823/men-and-magic-0126-two-rings-whole-names-and-an-icon-of-its-own",
       "gameUrl": "https://conflict-simulations-llc.itch.io/men-and-magic"
-    },
-    {
-      "slug": "lesser-heavens",
-      "version": "0.27.11",
-      "date": "2026-12-01",
-      "title": "Lesser Heavens 0.27.11: The Game's Own Instruments",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/lesser-heavens/devlog/1822432/lesser-heavens-02711-the-games-own-instruments",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/lesser-heavens"
-    },
-    {
-      "slug": "kreuzfeuer",
-      "version": "0.29.0",
-      "date": "2026-12-01",
-      "title": "Kreuzfeuer v0.29.0: five Lutheran quests",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1821348/kreuzfeuer-v0290-five-lutheran-quests",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer"
-    },
-    {
-      "slug": "john-browns-body",
-      "version": "0.3.3",
-      "date": "2026-12-01",
-      "title": "John Brown's Body 0.3.3: The Yard Fills",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/john-browns-body/devlog/1823383/john-browns-body-033-the-yard-fills",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/john-browns-body"
-    },
-    {
-      "slug": "innsmouth-2000",
-      "version": "0.1.5",
-      "date": "2026-12-01",
-      "title": "Innsmouth 2000 0.1.5: every instrument in the town now has its own voice",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/innsmouth-2000/devlog/1821791/innsmouth-2000-015-every-instrument-in-the-town-now-has-its-own-voice",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/innsmouth-2000"
     }
   ]
 }
