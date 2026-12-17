@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-17",
   "publisherUrl": "https://conflict-simulations-llc.itch.io",
-  "gameCount": 42,
-  "updateCount": 355,
+  "gameCount": 50,
+  "updateCount": 371,
   "games": [
     {
       "slug": "antigonos-lord-of-asia",
@@ -38,7 +38,7 @@
       "latestDate": "2026-12-06",
       "latestTitle": "Earth as Their Memorial 0.1.15: Scenario-bound readouts",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog/1838398/earth-as-their-memorial-0115-scenario-bound-readouts",
-      "updateCount": 14
+      "updateCount": 16
     },
     {
       "slug": "field-division",
@@ -47,7 +47,7 @@
       "latestDate": "2026-11-30",
       "latestTitle": "Field Division 0.2.4: The Division Mark at Taskbar Size",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/field-division/devlog/1820567/field-division-024-the-division-mark-at-taskbar-size",
-      "updateCount": 9
+      "updateCount": 10
     },
     {
       "slug": "funeral-games",
@@ -65,7 +65,7 @@
       "latestDate": "2026-12-04",
       "latestTitle": "Garibaldi's Way 0.1.3: the score arrives",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way/devlog/1831787/garibaldis-way-013-the-score-arrives",
-      "updateCount": 7
+      "updateCount": 8
     },
     {
       "slug": "get-in-the-cup",
@@ -83,7 +83,7 @@
       "latestDate": "2026-12-07",
       "latestTitle": "Great Battles of WW2 1.0.2: Human vs. Computer control and easier-to-find saves",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1841203/great-battles-of-ww2-102-human-vs-computer-control-and-easier-to-find-saves",
-      "updateCount": 13
+      "updateCount": 15
     },
     {
       "slug": "greater-than-alexander",
@@ -164,7 +164,7 @@
       "latestDate": "2026-12-14",
       "latestTitle": "Men and Magic 0.1.32: a new look",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/men-and-magic/devlog/1862144/men-and-magic-0132-a-new-look",
-      "updateCount": 33
+      "updateCount": 34
     },
     {
       "slug": "office-of-the-road",
@@ -182,7 +182,7 @@
       "latestDate": "2026-12-14",
       "latestTitle": "Red-Blue Dawn '83 0.1.6: a new look",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83/devlog/1864314/red-blue-dawn-83-016-a-new-look",
-      "updateCount": 7
+      "updateCount": 8
     },
     {
       "slug": "space-is-the-place",
@@ -250,11 +250,11 @@
     {
       "slug": "twu-1912-thrace",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace",
-      "latestVersion": "0.1.12",
-      "latestDate": "2026-12-13",
-      "latestTitle": "The World Undone: Balkan Wars 0.1.12: Refreshed interface and safer computer HQs",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1857742/the-world-undone-balkan-wars-0112-refreshed-interface-and-safer-computer-hqs",
-      "updateCount": 14
+      "latestVersion": "0.1.13",
+      "latestDate": "2026-12-16",
+      "latestTitle": "Balkan Wars 0.1.13 | What the computer knows under Hidden Movement",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1869791/balkan-wars-0113-what-the-computer-knows-under-hidden-movement",
+      "updateCount": 16
     },
     {
       "slug": "twu-poland-1920",
@@ -268,11 +268,11 @@
     {
       "slug": "twu-russo-japanese",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-russo-japanese",
-      "latestVersion": "0.1.1",
-      "latestDate": "2026-12-13",
-      "latestTitle": "The World Undone: Russo-Japanese War 0.1.1: three new battles and the 1904-05 campaign",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-russo-japanese/devlog/1856667/the-world-undone-russo-japanese-war-011-three-new-battles-and-the-1904-05-campaign",
-      "updateCount": 2
+      "latestVersion": "0.1.2",
+      "latestDate": "2026-12-16",
+      "latestTitle": "Russo-Japanese War 0.1.2 | Hidden Movement and the Mukden campaign",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-russo-japanese/devlog/1869869/russo-japanese-war-012-hidden-movement-and-the-mukden-campaign",
+      "updateCount": 3
     },
     {
       "slug": "violent-schoolmaster-tactical-series",
@@ -376,6 +376,78 @@
     {
       "slug": "twu-peninsula",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-peninsula",
+      "updateCount": 2,
+      "latestVersion": "post-1873781",
+      "latestDate": "2026-12-17",
+      "latestTitle": "Seven Days · The move to the James",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-peninsula/devlog/1873781/seven-days-the-move-to-the-james"
+    },
+    {
+      "slug": "before-the-ice",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/before-the-ice",
+      "updateCount": 0,
+      "latestVersion": "",
+      "latestDate": "",
+      "latestTitle": "",
+      "latestDevlogUrl": ""
+    },
+    {
+      "slug": "twu-schleswig",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-schleswig",
+      "updateCount": 0,
+      "latestVersion": "",
+      "latestDate": "",
+      "latestTitle": "",
+      "latestDevlogUrl": ""
+    },
+    {
+      "slug": "twu-overland",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-overland",
+      "updateCount": 1,
+      "latestVersion": "post-1873812",
+      "latestDate": "2026-12-17",
+      "latestTitle": "Overland · Getty at the crossroads",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-overland/devlog/1873812/overland-getty-at-the-crossroads"
+    },
+    {
+      "slug": "twu-1866",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1866",
+      "updateCount": 0,
+      "latestVersion": "",
+      "latestDate": "",
+      "latestTitle": "",
+      "latestDevlogUrl": ""
+    },
+    {
+      "slug": "twu-1870",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1870",
+      "updateCount": 1,
+      "latestVersion": "post-1873767",
+      "latestDate": "2026-12-17",
+      "latestTitle": "1870–71 · The crossing of the Sarre",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-1870/devlog/1873767/187071-the-crossing-of-the-sarre"
+    },
+    {
+      "slug": "twu-1877",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1877",
+      "updateCount": 0,
+      "latestVersion": "",
+      "latestDate": "",
+      "latestTitle": "",
+      "latestDevlogUrl": ""
+    },
+    {
+      "slug": "twu-1898",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1898",
+      "updateCount": 1,
+      "latestVersion": "post-1873826",
+      "latestDate": "2026-12-17",
+      "latestTitle": "Santiago · The road out of Daiquirí",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-1898/devlog/1873826/santiago-the-road-out-of-daiquir"
+    },
+    {
+      "slug": "with-the-hammer",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/with-the-hammer",
       "updateCount": 0,
       "latestVersion": "",
       "latestDate": "",
@@ -385,12 +457,68 @@
   ],
   "recentUpdates": [
     {
+      "slug": "twu-peninsula",
+      "version": "post-1873781",
+      "date": "2026-12-17",
+      "title": "Seven Days · The move to the James",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-peninsula/devlog/1873781/seven-days-the-move-to-the-james",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-peninsula"
+    },
+    {
+      "slug": "twu-overland",
+      "version": "post-1873812",
+      "date": "2026-12-17",
+      "title": "Overland · Getty at the crossroads",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-overland/devlog/1873812/overland-getty-at-the-crossroads",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-overland"
+    },
+    {
+      "slug": "twu-1898",
+      "version": "post-1873826",
+      "date": "2026-12-17",
+      "title": "Santiago · The road out of Daiquirí",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1898/devlog/1873826/santiago-the-road-out-of-daiquir",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1898"
+    },
+    {
+      "slug": "twu-1870",
+      "version": "post-1873767",
+      "date": "2026-12-17",
+      "title": "1870–71 · The crossing of the Sarre",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1870/devlog/1873767/187071-the-crossing-of-the-sarre",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1870"
+    },
+    {
+      "slug": "twu-russo-japanese",
+      "version": "0.1.2",
+      "date": "2026-12-16",
+      "title": "Russo-Japanese War 0.1.2 | Hidden Movement and the Mukden campaign",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-russo-japanese/devlog/1869869/russo-japanese-war-012-hidden-movement-and-the-mukden-campaign",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-russo-japanese"
+    },
+    {
       "slug": "twu-poland-1920",
       "version": "0.1.3",
       "date": "2026-12-16",
       "title": "Poland 1920 0.1.3 | Hidden Movement and the victory tally",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920/devlog/1869795/poland-1920-013-hidden-movement-and-the-victory-tally",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920"
+    },
+    {
+      "slug": "twu-peninsula",
+      "version": "0.1.1",
+      "date": "2026-12-16",
+      "title": "Seven Days 0.1.1 adds play by email",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-peninsula/devlog/1871815/seven-days-011-adds-play-by-email",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-peninsula"
+    },
+    {
+      "slug": "twu-1912-thrace",
+      "version": "0.1.13",
+      "date": "2026-12-16",
+      "title": "Balkan Wars 0.1.13 | What the computer knows under Hidden Movement",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1869791/balkan-wars-0113-what-the-computer-knows-under-hidden-movement",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
     },
     {
       "slug": "the-world-undone",
@@ -1281,68 +1409,12 @@
       "gameUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander"
     },
     {
-      "slug": "garibaldis-way",
-      "version": "0.1.3",
+      "slug": "great-battles-of-ww2",
+      "version": "0.5.12",
       "date": "2026-12-04",
-      "title": "Garibaldi's Way 0.1.3: the score arrives",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way/devlog/1831787/garibaldis-way-013-the-score-arrives",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way"
-    },
-    {
-      "slug": "earth-as-their-memorial",
-      "version": "0.1.10",
-      "date": "2026-12-04",
-      "title": "Earth as Their Memorial 0.1.10: the war to Mantinea",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog/1832128/earth-as-their-memorial-0110-the-war-to-mantinea",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial"
-    },
-    {
-      "slug": "appendix-n",
-      "version": "0.1.25",
-      "date": "2026-12-04",
-      "title": "Appendix N 0.1.25: a cleaner Council Docket",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/appendix-n/devlog/1832311/appendix-n-0125-a-cleaner-council-docket",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/appendix-n"
-    },
-    {
-      "slug": "antigonos-lord-of-asia",
-      "version": "0.1.1",
-      "date": "2026-12-04",
-      "title": "Antigonos: Lord of Asia 0.1.1: the envoy holds his spear",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia/devlog/1831475/antigonos-lord-of-asia-011-the-envoy-holds-his-spear",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia"
-    },
-    {
-      "slug": "antigonos-lord-of-asia",
-      "version": "0.1.0",
-      "date": "2026-12-04",
-      "title": "Antigonos: Lord of Asia 0.1.0: Early Access",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia/devlog/1830466/antigonos-lord-of-asia-010-early-access",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia"
-    },
-    {
-      "slug": "twu-1912-thrace",
-      "version": "0.1.5",
-      "date": "2026-12-03",
-      "title": "The World Undone: Balkan Wars 0.1.5: redrawn campaign boards",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1829499/the-world-undone-balkan-wars-015-redrawn-campaign-boards",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
-    },
-    {
-      "slug": "the-markdown-man",
-      "version": "0.2.7",
-      "date": "2026-12-03",
-      "title": "The Markdown Man 0.2.7: The Caught Screen Listens",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man/devlog/1829255/the-markdown-man-027-the-caught-screen-listens",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man"
-    },
-    {
-      "slug": "red-blue-dawn-83",
-      "version": "0.1.3",
-      "date": "2026-12-03",
-      "title": "Red-Blue Dawn '83 0.1.3: The 1983 Orders of Battle",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83/devlog/1828467/red-blue-dawn-83-013-the-1983-orders-of-battle",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83"
+      "title": "Great Battles of WW2 0.5.12: Overwatch Orders for Play by Email",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1830502/great-battles-of-ww2-0512-overwatch-orders-for-play-by-email",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2"
     }
   ]
 }
