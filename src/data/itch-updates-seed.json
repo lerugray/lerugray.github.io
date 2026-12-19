@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-19",
   "publisherUrl": "https://conflict-simulations-llc.itch.io",
   "gameCount": 50,
-  "updateCount": 380,
+  "updateCount": 397,
   "games": [
     {
       "slug": "antigonos-lord-of-asia",
@@ -11,7 +11,7 @@
       "latestDate": "2026-12-13",
       "latestTitle": "Antigonos: Lord of Asia 0.1.4: drag the map",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia/devlog/1857377/antigonos-lord-of-asia-014-drag-the-map",
-      "updateCount": 7
+      "updateCount": 9
     },
     {
       "slug": "appendix-n",
@@ -20,7 +20,7 @@
       "latestDate": "2026-12-06",
       "latestTitle": "Appendix N 0.1.26: text that no longer ends on one stray word",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/appendix-n/devlog/1835714/appendix-n-0126-text-that-no-longer-ends-on-one-stray-word",
-      "updateCount": 24
+      "updateCount": 25
     },
     {
       "slug": "darkness-on-the-edge-of-town",
@@ -38,7 +38,7 @@
       "latestDate": "2026-12-06",
       "latestTitle": "Earth as Their Memorial 0.1.15: Scenario-bound readouts",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog/1838398/earth-as-their-memorial-0115-scenario-bound-readouts",
-      "updateCount": 17
+      "updateCount": 18
     },
     {
       "slug": "field-division",
@@ -79,11 +79,11 @@
     {
       "slug": "great-battles-of-ww2",
       "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2",
-      "latestVersion": "1.0.2",
-      "latestDate": "2026-12-07",
-      "latestTitle": "Great Battles of WW2 1.0.2: Human vs. Computer control and easier-to-find saves",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1841203/great-battles-of-ww2-102-human-vs-computer-control-and-easier-to-find-saves",
-      "updateCount": 15
+      "latestVersion": "1.0.3",
+      "latestDate": "2026-12-18",
+      "latestTitle": "Great Battles of WW2 1.0.3 lets you start in Travel mode",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1879188/great-battles-of-ww2-103-lets-you-start-in-travel-mode",
+      "updateCount": 17
     },
     {
       "slug": "greater-than-alexander",
@@ -92,7 +92,7 @@
       "latestDate": "2026-12-14",
       "latestTitle": "Greater than Alexander 0.1.9: the rules, inside the game",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander/devlog/1863135/greater-than-alexander-019-the-rules-inside-the-game",
-      "updateCount": 10
+      "updateCount": 12
     },
     {
       "slug": "guns-of-the-americas",
@@ -286,11 +286,11 @@
     {
       "slug": "imperial-bayonets",
       "gameUrl": "https://conflict-simulations-llc.itch.io/imperial-bayonets",
-      "latestVersion": "post-1856598",
-      "latestDate": "2026-12-13",
-      "latestTitle": "Imperial Bayonets is out in Early Access",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/imperial-bayonets/devlog/1856598/imperial-bayonets-is-out-in-early-access",
-      "updateCount": 3
+      "latestVersion": "post-1880474",
+      "latestDate": "2026-12-19",
+      "latestTitle": "Marching feet, cavalry and gunfire",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/imperial-bayonets/devlog/1880474/marching-feet-cavalry-and-gunfire",
+      "updateCount": 5
     },
     {
       "slug": "path-of-alexander",
@@ -376,11 +376,11 @@
     {
       "slug": "twu-peninsula",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-peninsula",
-      "updateCount": 2,
-      "latestVersion": "post-1873781",
-      "latestDate": "2026-12-17",
-      "latestTitle": "Seven Days · The move to the James",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-peninsula/devlog/1873781/seven-days-the-move-to-the-james"
+      "updateCount": 4,
+      "latestVersion": "0.1.2",
+      "latestDate": "2026-12-19",
+      "latestTitle": "The points around Richmond · 0.1.2+5",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-peninsula/devlog/1880503/the-points-around-richmond-0125"
     },
     {
       "slug": "before-the-ice",
@@ -403,11 +403,11 @@
     {
       "slug": "twu-overland",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-overland",
-      "updateCount": 2,
-      "latestVersion": "post-1874642",
-      "latestDate": "2026-12-17",
-      "latestTitle": "Overland 1864 · Is that a division or a decoy?",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-overland/devlog/1874642/overland-1864-is-that-a-division-or-a-decoy"
+      "updateCount": 3,
+      "latestVersion": "0.1.2",
+      "latestDate": "2026-12-19",
+      "latestTitle": "Where the points count today · 0.1.2+4",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-overland/devlog/1880487/where-the-points-count-today-0124"
     },
     {
       "slug": "twu-1866",
@@ -430,20 +430,20 @@
     {
       "slug": "twu-1877",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1877",
-      "updateCount": 0,
-      "latestVersion": "",
-      "latestDate": "",
-      "latestTitle": "",
-      "latestDevlogUrl": ""
+      "updateCount": 2,
+      "latestVersion": "0.1.0",
+      "latestDate": "2026-12-19",
+      "latestTitle": "Reading the objectives on the road to Plevna · 0.1.0+2",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-1877/devlog/1880507/reading-the-objectives-on-the-road-to-plevna-0102"
     },
     {
       "slug": "twu-1898",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1898",
-      "updateCount": 1,
-      "latestVersion": "post-1873826",
-      "latestDate": "2026-12-17",
-      "latestTitle": "Santiago · The road out of Daiquirí",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-1898/devlog/1873826/santiago-the-road-out-of-daiquir"
+      "updateCount": 3,
+      "latestVersion": "0.1.0",
+      "latestDate": "2026-12-19",
+      "latestTitle": "Two hills and a deadline · 0.1.0+7",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-1898/devlog/1880520/two-hills-and-a-deadline-0107"
     },
     {
       "slug": "with-the-hammer",
@@ -456,6 +456,62 @@
     }
   ],
   "recentUpdates": [
+    {
+      "slug": "twu-peninsula",
+      "version": "0.1.2",
+      "date": "2026-12-19",
+      "title": "The points around Richmond · 0.1.2+5",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-peninsula/devlog/1880503/the-points-around-richmond-0125",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-peninsula"
+    },
+    {
+      "slug": "twu-overland",
+      "version": "0.1.2",
+      "date": "2026-12-19",
+      "title": "Where the points count today · 0.1.2+4",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-overland/devlog/1880487/where-the-points-count-today-0124",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-overland"
+    },
+    {
+      "slug": "twu-1898",
+      "version": "0.1.0",
+      "date": "2026-12-19",
+      "title": "Two hills and a deadline · 0.1.0+7",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1898/devlog/1880520/two-hills-and-a-deadline-0107",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1898"
+    },
+    {
+      "slug": "twu-1877",
+      "version": "0.1.0",
+      "date": "2026-12-19",
+      "title": "Reading the objectives on the road to Plevna · 0.1.0+2",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1877/devlog/1880507/reading-the-objectives-on-the-road-to-plevna-0102",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1877"
+    },
+    {
+      "slug": "imperial-bayonets",
+      "version": "post-1880474",
+      "date": "2026-12-19",
+      "title": "Marching feet, cavalry and gunfire",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/imperial-bayonets/devlog/1880474/marching-feet-cavalry-and-gunfire",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/imperial-bayonets"
+    },
+    {
+      "slug": "imperial-bayonets",
+      "version": "0.1.3",
+      "date": "2026-12-18",
+      "title": "Imperial Bayonets 0.1.3 lets you give the orders at La Moncelle",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/imperial-bayonets/devlog/1878745/imperial-bayonets-013-lets-you-give-the-orders-at-la-moncelle",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/imperial-bayonets"
+    },
+    {
+      "slug": "great-battles-of-ww2",
+      "version": "1.0.3",
+      "date": "2026-12-18",
+      "title": "Great Battles of WW2 1.0.3 lets you start in Travel mode",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1879188/great-battles-of-ww2-103-lets-you-start-in-travel-mode",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2"
+    },
     {
       "slug": "twu-peninsula",
       "version": "post-1873781",
@@ -1359,62 +1415,6 @@
       "title": "The World Undone: Balkan Wars 0.1.9: stack moves and a quieter mix",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1832005/the-world-undone-balkan-wars-019-stack-moves-and-a-quieter-mix",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
-    },
-    {
-      "slug": "twu-1912-thrace",
-      "version": "0.1.8",
-      "date": "2026-12-04",
-      "title": "The World Undone: Balkan Wars 0.1.8: the marshes, redrawn",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1831602/the-world-undone-balkan-wars-018-the-marshes-redrawn",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
-    },
-    {
-      "slug": "twu-1912-thrace",
-      "version": "0.1.7",
-      "date": "2026-12-04",
-      "title": "The World Undone: Balkan Wars 0.1.7: the score plays, and the effects sit lower",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1831234/the-world-undone-balkan-wars-017-the-score-plays-and-the-effects-sit-lower",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
-    },
-    {
-      "slug": "twu-1912-thrace",
-      "version": "0.1.6",
-      "date": "2026-12-04",
-      "title": "The World Undone: Balkan Wars 0.1.6: Show me, a PBEM option and a readable map key",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1830802/the-world-undone-balkan-wars-016-show-me-a-pbem-option-and-a-readable-map-key",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
-    },
-    {
-      "slug": "the-war-against-russia",
-      "version": "0.1.1",
-      "date": "2026-12-04",
-      "title": "The War Against Russia 0.1.1: The Railway Runs, and the Map Is the Screen",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-war-against-russia/devlog/1832607/the-war-against-russia-011-the-railway-runs-and-the-map-is-the-screen",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/the-war-against-russia"
-    },
-    {
-      "slug": "the-markdown-man",
-      "version": "0.2.8",
-      "date": "2026-12-04",
-      "title": "The Markdown Man 0.2.8: Three Ways to Be Caught",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man/devlog/1832534/the-markdown-man-028-three-ways-to-be-caught",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man"
-    },
-    {
-      "slug": "men-and-magic",
-      "version": "0.1.28",
-      "date": "2026-12-04",
-      "title": "Men and Magic 0.1.28: Recruits Keep Their Own Names, and Work Pays Once",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/men-and-magic/devlog/1830417/men-and-magic-0128-recruits-keep-their-own-names-and-work-pays-once",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/men-and-magic"
-    },
-    {
-      "slug": "infantry-attacks",
-      "version": "0.1.2",
-      "date": "2026-12-04",
-      "title": "Infantry Attacks 0.1.2: Two Players, by Desk or by Email",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks/devlog/1832024/infantry-attacks-012-two-players-by-desk-or-by-email",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks"
     }
   ]
 }
