@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-22",
   "publisherUrl": "https://conflict-simulations-llc.itch.io",
   "gameCount": 50,
-  "updateCount": 418,
+  "updateCount": 429,
   "games": [
     {
       "slug": "antigonos-lord-of-asia",
@@ -11,7 +11,7 @@
       "latestDate": "2026-12-13",
       "latestTitle": "Antigonos: Lord of Asia 0.1.4: drag the map",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia/devlog/1857377/antigonos-lord-of-asia-014-drag-the-map",
-      "updateCount": 11
+      "updateCount": 12
     },
     {
       "slug": "appendix-n",
@@ -38,7 +38,7 @@
       "latestDate": "2026-12-06",
       "latestTitle": "Earth as Their Memorial 0.1.15: Scenario-bound readouts",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog/1838398/earth-as-their-memorial-0115-scenario-bound-readouts",
-      "updateCount": 18
+      "updateCount": 20
     },
     {
       "slug": "field-division",
@@ -47,7 +47,7 @@
       "latestDate": "2026-11-30",
       "latestTitle": "Field Division 0.2.4: The Division Mark at Taskbar Size",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/field-division/devlog/1820567/field-division-024-the-division-mark-at-taskbar-size",
-      "updateCount": 12
+      "updateCount": 13
     },
     {
       "slug": "funeral-games",
@@ -61,11 +61,11 @@
     {
       "slug": "garibaldis-way",
       "gameUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way",
-      "latestVersion": "0.1.3",
-      "latestDate": "2026-12-04",
-      "latestTitle": "Garibaldi's Way 0.1.3: the score arrives",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way/devlog/1831787/garibaldis-way-013-the-score-arrives",
-      "updateCount": 8
+      "latestVersion": "0.1.4",
+      "latestDate": "2026-12-22",
+      "latestTitle": "Garibaldi's Way 0.1.4: a new table, a new war, and a second player",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way/devlog/1895040/garibaldis-way-014-a-new-table-a-new-war-and-a-second-player",
+      "updateCount": 9
     },
     {
       "slug": "get-in-the-cup",
@@ -83,7 +83,7 @@
       "latestDate": "2026-12-18",
       "latestTitle": "Great Battles of WW2 1.0.3 lets you start in Travel mode",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1879188/great-battles-of-ww2-103-lets-you-start-in-travel-mode",
-      "updateCount": 19
+      "updateCount": 20
     },
     {
       "slug": "greater-than-alexander",
@@ -92,16 +92,16 @@
       "latestDate": "2026-12-14",
       "latestTitle": "Greater than Alexander 0.1.9: the rules, inside the game",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander/devlog/1863135/greater-than-alexander-019-the-rules-inside-the-game",
-      "updateCount": 14
+      "updateCount": 16
     },
     {
       "slug": "guns-of-the-americas",
       "gameUrl": "https://conflict-simulations-llc.itch.io/guns-of-the-americas",
-      "latestVersion": "0.1.3",
-      "latestDate": "2026-12-12",
-      "latestTitle": "Guns of the Americas 0.1.3: Tutorial",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/guns-of-the-americas/devlog/1853703/guns-of-the-americas-013-tutorial",
-      "updateCount": 6
+      "latestVersion": "0.1.4",
+      "latestDate": "2026-12-22",
+      "latestTitle": "Guns of the Americas 0.1.4: long wars save again",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/guns-of-the-americas/devlog/1894719/guns-of-the-americas-014-long-wars-save-again",
+      "updateCount": 7
     },
     {
       "slug": "heavens-mandate",
@@ -178,11 +178,11 @@
     {
       "slug": "red-blue-dawn-83",
       "gameUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83",
-      "latestVersion": "0.1.6",
-      "latestDate": "2026-12-14",
-      "latestTitle": "Red-Blue Dawn '83 0.1.6: a new look",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83/devlog/1864314/red-blue-dawn-83-016-a-new-look",
-      "updateCount": 8
+      "latestVersion": "0.1.7",
+      "latestDate": "2026-12-22",
+      "latestTitle": "Red-Blue Dawn '83 0.1.7: a computer that holds its ground",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83/devlog/1894409/red-blue-dawn-83-017-a-computer-that-holds-its-ground",
+      "updateCount": 9
     },
     {
       "slug": "space-is-the-place",
@@ -232,11 +232,11 @@
     {
       "slug": "the-world-undone",
       "gameUrl": "https://conflict-simulations-llc.itch.io/the-world-undone",
-      "latestVersion": "0.1.14",
-      "latestDate": "2026-12-16",
-      "latestTitle": "East Front Trilogy 0.1.14 | What a face-down counter tells you",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-world-undone/devlog/1869946/east-front-trilogy-0114-what-a-face-down-counter-tells-you",
-      "updateCount": 11
+      "latestVersion": "0.1.15",
+      "latestDate": "2026-12-22",
+      "latestTitle": "East Front Trilogy 0.1.15 | Open the printed rules during play",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-world-undone/devlog/1894421/east-front-trilogy-0115-open-the-printed-rules-during-play",
+      "updateCount": 12
     },
     {
       "slug": "triremes",
@@ -456,6 +456,38 @@
     }
   ],
   "recentUpdates": [
+    {
+      "slug": "the-world-undone",
+      "version": "0.1.15",
+      "date": "2026-12-22",
+      "title": "East Front Trilogy 0.1.15 | Open the printed rules during play",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-world-undone/devlog/1894421/east-front-trilogy-0115-open-the-printed-rules-during-play",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-world-undone"
+    },
+    {
+      "slug": "red-blue-dawn-83",
+      "version": "0.1.7",
+      "date": "2026-12-22",
+      "title": "Red-Blue Dawn '83 0.1.7: a computer that holds its ground",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83/devlog/1894409/red-blue-dawn-83-017-a-computer-that-holds-its-ground",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83"
+    },
+    {
+      "slug": "guns-of-the-americas",
+      "version": "0.1.4",
+      "date": "2026-12-22",
+      "title": "Guns of the Americas 0.1.4: long wars save again",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/guns-of-the-americas/devlog/1894719/guns-of-the-americas-014-long-wars-save-again",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/guns-of-the-americas"
+    },
+    {
+      "slug": "garibaldis-way",
+      "version": "0.1.4",
+      "date": "2026-12-22",
+      "title": "Garibaldi's Way 0.1.4: a new table, a new war, and a second player",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way/devlog/1895040/garibaldis-way-014-a-new-table-a-new-war-and-a-second-player",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way"
+    },
     {
       "slug": "twu-schleswig",
       "version": "0.1.2",
@@ -1383,38 +1415,6 @@
       "title": "The Markdown Man 0.2.9: The First Chase and the Rite",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man/devlog/1834732/the-markdown-man-029-the-first-chase-and-the-rite",
       "gameUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man"
-    },
-    {
-      "slug": "the-markdown-man",
-      "version": "0.2.8",
-      "date": "2026-12-05",
-      "title": "The Markdown Man 0.2.8: Three Ways to Be Caught",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man/devlog/1832534/the-markdown-man-028-three-ways-to-be-caught",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man"
-    },
-    {
-      "slug": "takedas-shadow-the-warring-states",
-      "version": "0.1.1",
-      "date": "2026-12-05",
-      "title": "Takeda's Shadow 0.1.1: Fog of War",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/takedas-shadow-the-warring-states/devlog/1835353/takedas-shadow-011-fog-of-war",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/takedas-shadow-the-warring-states"
-    },
-    {
-      "slug": "takedas-shadow-the-warring-states",
-      "version": "0.1.0",
-      "date": "2026-12-05",
-      "title": "Takeda's Shadow 0.1.0: Early Access",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/takedas-shadow-the-warring-states/devlog/1835053/takedas-shadow-010-early-access",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/takedas-shadow-the-warring-states"
-    },
-    {
-      "slug": "infantry-attacks",
-      "version": "0.1.3",
-      "date": "2026-12-05",
-      "title": "Infantry Attacks 0.1.3",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks/devlog/1835416/infantry-attacks-013-guided-first-play",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks"
     }
   ]
 }
