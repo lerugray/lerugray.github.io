@@ -137,7 +137,7 @@ test('built pages: 400 items, shipping, donations, every state, nothing private'
 });
 
 test('without a donation link or a shipping sentence the page is silent about both', (t) => {
-  const { code, page } = build(t, loadCatalog());
+  const { code, page } = build(t, { ...loadCatalog(), shipping: '', donationLink: null });
   assert.equal(code, 0);
   // Item 132 is a paper about SPI's own shipping; its title is not a word about this sale.
   const own = page('.')
