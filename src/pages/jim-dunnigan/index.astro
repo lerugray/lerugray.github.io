@@ -1,0 +1,307 @@
+---
+import '@/styles/jim-dunnigan.css';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import DunniganTerms from '@/components/DunniganTerms.astro';
+import {
+  KIND_LABELS,
+  KINDS,
+  SALE_EMAIL,
+  SECTION_TITLE,
+  STATE_LABELS,
+  STATES,
+  contentsText,
+  copiesLeft,
+  dollars,
+  inListOrder,
+  issueLine,
+  loadCatalog,
+  longDate,
+  mailLink,
+  previewPath,
+  shownPrice,
+  tie,
+} from '@/lib/dunnigan-catalog.mjs';
+
+const catalog = loadCatalog();
+const items = inListOrder(catalog.items);
+const available = items.filter((item) => item.state === 'available').length;
+const kinds = KINDS.filter((kind) => items.some((item) => item.kind === kind));
+const states = STATES.filter((state) => items.some((item) => item.state === state));
+const [lead, ...photos] = catalog.photos;
+
+const rows = items.map((item) => {
+  const price = shownPrice(item, catalog.price);
+  const contents = contentsText(item);
+  const meta = [
+    issueLine(item),
+    item.copy && `Copy ${item.copy}`,
+    item.by,
+    !item.series && item.publisher,
+    item.condition && `Condition: ${item.condition.toLowerCase()}`,
+    item.note,
+  ].filter(Boolean);
+  return {
+    item,
+    price,
+    contents,
+    meta: meta.join('. '),
+    open: item.contents === 'incomplete' || item.contents === 'not-specified',
+    left: copiesLeft(item),
+    search: [
+      item.number,
+      item.title,
+      ...meta,
+      item.publisher,
+      item.year,
+      item.series === 'Strategy & Tactics' && 'S&T',
+      KIND_LABELS[item.kind],
+      contents,
+    ]
+      .filter(Boolean)
+      .join(' '),
+  };
+});
+---
+
+<BaseLayout
+  title={`${SECTION_TITLE} | Ray Weiss`}
+  description="Signed games, magazines and papers from Jim Dunnigan, founder of SPI, for sale."
+  image={previewPath(catalog)}
+  imageAlt={lead.alt}
+  fullBleed={true}
+>
+  <main id="main-content">
+    <section class="spi-masthead" aria-labelledby="jd-title">
+      <div class="spi-wrap jd-masthead">
+        <h1 class="spi-wordmark" id="jd-title">{tie(SECTION_TITLE)}</h1>
+        <figure class="spi-plate spi-plate--natural jd-lead">
+          <img
+            src={`/images/jim-dunnigan/${lead.file}`}
+            alt={lead.alt}
+            width={lead.width}
+            height={lead.height}
+            fetchpriority="high"
+          />
+          <figcaption class="spi-plate__cap">{tie(lead.caption)}</figcaption>
+        </figure>
+        <div class="jd-intro">
+          <p>
+            Jim Dunnigan founded SPI in 1969. He designed <i>PanzerBlitz</i> and wrote
+            <i>How to Make War</i>. His signed games, magazines and papers are for sale here, first come,
+            first served, to buyers anywhere in the&nbsp;world.
+          </p>
+          {catalog.giftNote && <p class="jd-gift">{catalog.giftNote}</p>}
+          <div class="spi-actions-row">
+            <a class="spi-btn spi-btn--teal" href="#list">See the list</a>
+            <a class="spi-btn spi-btn--outline" href="#how-to-buy">How to buy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="spi-main">
+      <div class="spi-wrap">
+        <section class="spi-case" aria-labelledby="jd-terms">
+          <div class="spi-case__bar spi-case__bar--teal">
+            <h2 class="spi-case__head" id="jd-terms">
+              <span class="spi-case__code">[1.0]</span> The terms
+            </h2>
+          </div>
+          <div class="spi-case__body">
+            <DunniganTerms shipping={catalog.shipping} />
+          </div>
+        </section>
+
+        <section class="spi-case spi-section-gap" id="list" aria-labelledby="jd-list" data-jd-list>
+          <div class="spi-case__bar">
+            <h2 class="spi-case__head" id="jd-list">
+              <span class="spi-case__code">[2.0]</span> The list
+            </h2>
+            <p class="jd-count">{available} of {items.length} still available</p>
+          </div>
+          <p class="spi-rule-dek jd-price-line">
+            <b>{dollars(catalog.price)} per signed item.</b> Every item is signed.
+          </p>
+          <div class="spi-filter-bar jd-filter" role="search" aria-label="The list">
+            <label class="jd-field jd-field--search">
+              <span>Search</span>
+              <input
+                class="spi-filter-input"
+                type="search"
+                name="q"
+                autocomplete="off"
+                placeholder="Title, issue or number"
+              />
+            </label>
+            <label class="jd-field">
+              <span>Kind</span>
+              <select class="spi-filter-select" name="kind">
+                <option value="">All</option>
+                {kinds.map((kind) => <option value={kind}>{KIND_LABELS[kind]}</option>)}
+              </select>
+            </label>
+            <label class="jd-field">
+              <span>State</span>
+              <select class="spi-filter-select" name="state">
+                <option value="">All</option>
+                {states.map((state) => <option value={state}>{STATE_LABELS[state]}</option>)}
+              </select>
+            </label>
+            <label class="jd-field">
+              <span>Sort by</span>
+              <select class="spi-filter-select" name="sort">
+                <option value="number">Number</option>
+                <option value="title">Title</option>
+                <option value="year">Year</option>
+                <option value="price">Price</option>
+              </select>
+            </label>
+            <p class="spi-filter-count" role="status" data-jd-shown></p>
+          </div>
+          <a class="jd-skip" href="#how-to-buy">Skip the list</a>
+          <table class="spi-table jd-table" role="table" aria-labelledby="jd-list">
+            <thead role="rowgroup">
+              <tr role="row">
+                <th role="columnheader" scope="col">No.</th>
+                <th role="columnheader" scope="col">Title</th>
+                <th role="columnheader" scope="col">Kind</th>
+                <th role="columnheader" scope="col">Year</th>
+                <th role="columnheader" scope="col">What is there</th>
+                <th role="columnheader" scope="col">Price</th>
+                <th role="columnheader" scope="col">State</th>
+                <th role="columnheader" scope="col">Buy</th>
+              </tr>
+            </thead>
+            <tbody role="rowgroup">
+              {
+                rows.map(({ item, price, contents, meta, open, left, search }) => (
+                  <tr
+                    role="row"
+                    id={`no-${item.number}`}
+                    class:list={['jd-row', { 'jd-row--sold': item.state === 'sold' }]}
+                    data-number={item.number}
+                    data-kind={item.kind}
+                    data-state={item.state}
+                    data-year={item.year}
+                    data-issue={item.issue}
+                    data-price={price.amount}
+                    data-search={search}
+                  >
+                    <td role="cell" class="jd-no">
+                      {item.number}
+                    </td>
+                    <td role="cell" class="jd-title">
+                      <a class="spi-game-link" href={`/jim-dunnigan/${item.number}/`}>
+                        {tie(item.title)}
+                      </a>
+                      {meta && <span class="jd-meta">{tie(meta)}</span>}
+                    </td>
+                    <td role="cell" class="jd-kind">
+                      {KIND_LABELS[item.kind]}
+                    </td>
+                    <td role="cell" class="jd-year">
+                      {item.year}
+                    </td>
+                    <td role="cell" class:list={['jd-contents', { 'jd-contents--open': open }]}>
+                      {tie(contents)}
+                    </td>
+                    <td role="cell" class="jd-price">
+                      {price.label}
+                    </td>
+                    <td role="cell" class="jd-state">
+                      <span class:list={['jd-state__name', `jd-state__name--${item.state}`]}>
+                        {STATE_LABELS[item.state]}
+                      </span>
+                      {left && <span class="jd-meta">{tie(left)}</span>}
+                      {item.state === 'auction' && item.auctionEnds && (
+                        <a class="jd-meta" href={item.auctionLink}>
+                          Bid until {longDate(item.auctionEnds)}
+                        </a>
+                      )}
+                    </td>
+                    <td role="cell" class="jd-buy">
+                      {item.state !== 'sold' && (
+                        <a
+                          class="spi-btn spi-btn--outline"
+                          href={mailLink(item)}
+                          aria-label={`Email about No. ${item.number}`}
+                        >
+                          Email
+                        </a>
+                      )}
+                    </td>
+                  </tr>
+                ))
+              }
+            </tbody>
+          </table>
+          <div class="spi-empty" data-jd-empty hidden>
+            <p>Nothing on the list fits that search.</p>
+            <button class="spi-btn spi-btn--outline" type="button" data-jd-reset>
+              Show the whole list
+            </button>
+          </div>
+        </section>
+
+        <section class="spi-case spi-section-gap" id="how-to-buy" aria-labelledby="jd-buy">
+          <div class="spi-case__bar">
+            <h2 class="spi-case__head" id="jd-buy">
+              <span class="spi-case__code">[3.0]</span> How to buy
+            </h2>
+          </div>
+          <div class="spi-case__body jd-text">
+            <p>
+              Press Email beside an item. A mail to me opens with its number and title in the
+              subject. You can also write to <a href={`mailto:${SALE_EMAIL}`}>{SALE_EMAIL}</a> and name
+              the&nbsp;number.
+            </p>
+          </div>
+        </section>
+
+        {
+          catalog.donationLink && (
+            <section class="spi-case spi-section-gap" aria-labelledby="jd-donate">
+              <div class="spi-case__bar">
+                <h2 class="spi-case__head" id="jd-donate">
+                  <span class="spi-case__code">[4.0]</span> Donations
+                </h2>
+              </div>
+              <div class="spi-case__body jd-text">
+                <p>You can also give without buying. Donations go straight to Jim, less fees.</p>
+                <div class="spi-actions-row">
+                  <a class="spi-btn spi-btn--teal" href={catalog.donationLink}>
+                    Donate to Jim
+                  </a>
+                </div>
+              </div>
+            </section>
+          )
+        }
+
+        <section class="spi-section-gap jd-photos" aria-label="Photographs">
+          {
+            photos.map((photo) => (
+              <figure
+                class="spi-plate spi-plate--natural"
+                style={`--ratio: ${(photo.width / photo.height).toFixed(4)}`}
+              >
+                <img
+                  src={`/images/jim-dunnigan/${photo.file}`}
+                  alt={photo.alt}
+                  width={photo.width}
+                  height={photo.height}
+                  loading="lazy"
+                />
+                <figcaption class="spi-plate__cap">{tie(photo.caption)}</figcaption>
+              </figure>
+            ))
+          }
+        </section>
+      </div>
+    </div>
+  </main>
+</BaseLayout>
+
+<script>
+  import '@/scripts/dunnigan-list';
+</script>

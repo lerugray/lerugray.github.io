@@ -1,0 +1,13 @@
+---
+import { TERMS } from '@/lib/dunnigan-catalog.mjs';
+
+interface Props {
+  /** Empty until Jim has decided; printed under the terms as soon as it holds text. */
+  shipping: string;
+}
+
+const { shipping } = Astro.props;
+---
+
+<p class="jd-terms">{TERMS}</p>
+{shipping && <p class="jd-terms">{shipping}</p>}

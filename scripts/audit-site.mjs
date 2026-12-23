@@ -30,12 +30,16 @@ const pages = [
   { path: '/auftragstaktik/', name: '11-auftragstaktik' },
   { path: '/buddies/', name: '12-buddies' },
   { path: '/music/', name: '13-music' },
+  { path: '/jim-dunnigan/', name: '14-jim-dunnigan' },
+  { path: '/jim-dunnigan/68/', name: '15-jim-dunnigan-item' },
 ];
 
 const mobilePagesToShoot = new Set([
   '01-home',
   '05-csl-umbrella',
   '06-csl-veridian',
+  '14-jim-dunnigan',
+  '15-jim-dunnigan-item',
 ]);
 
 console.log(`Auditing ${baseURL}`);

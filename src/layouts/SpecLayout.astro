@@ -7,6 +7,7 @@ interface Props {
   title: string;
   description?: string;
   image?: string;
+  imageAlt?: string;
   ogType?: 'website' | 'article';
   flushHeader?: boolean;
 }
@@ -15,6 +16,7 @@ const {
   title,
   description = 'Personal site of Ray Weiss. Brooklyn wargame designer, running four businesses.',
   image = '/og-image.png',
+  imageAlt = 'Ray Weiss. Brooklyn wargame designer, running four businesses.',
   ogType = 'website',
   flushHeader = false,
 } = Astro.props;
@@ -57,10 +59,7 @@ const ogImageURL = new URL(image, Astro.site).toString();
     <meta property="og:image" content={ogImageURL} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta
-      property="og:image:alt"
-      content="Ray Weiss. Brooklyn wargame designer, running four businesses."
-    />
+    <meta property="og:image:alt" content={imageAlt} />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />

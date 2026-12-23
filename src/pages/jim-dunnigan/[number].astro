@@ -1,0 +1,181 @@
+---
+import '@/styles/jim-dunnigan.css';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import DunniganTerms from '@/components/DunniganTerms.astro';
+import {
+  CONTENTS_LABELS,
+  KIND_LABELS,
+  SECTION_TITLE,
+  STATE_LABELS,
+  copiesLeft,
+  fullTitle,
+  issueLine,
+  loadCatalog,
+  longDate,
+  mailLink,
+  previewPath,
+  shownPrice,
+  tie,
+} from '@/lib/dunnigan-catalog.mjs';
+
+export function getStaticPaths() {
+  return loadCatalog().items.map((item) => ({
+    params: { number: String(item.number) },
+    props: { item },
+  }));
+}
+
+const { item } = Astro.props;
+const catalog = loadCatalog();
+const price = shownPrice(item, catalog.price);
+const sold = item.state === 'sold';
+const left = copiesLeft(item);
+const several = item.copies > 1;
+const issue = issueLine(item);
+const [first] = item.pictures;
+const preview = first ?? catalog.photos[0];
+
+const contents = item.contents
+  ? [item.contents === 'partial' ? null : CONTENTS_LABELS[item.contents], item.contentsNote].filter(
+      Boolean
+    )
+  : [];
+const warning = sold
+  ? ''
+  : item.contents === 'not-specified'
+    ? 'The list does not say whether this item is complete. Ask me before you buy.'
+    : item.contents === 'incomplete'
+      ? 'This item is not complete. Ask me what is there before you buy.'
+      : '';
+
+const facts = [
+  ['Number', item.number],
+  ['Kind', KIND_LABELS[item.kind]],
+  ['Issue', issue],
+  ['By', item.by],
+  ['Publisher', item.publisher],
+  ['Year', item.year],
+  ['What is there', contents.join('. ')],
+  ['Copy', item.copy],
+  ['Condition', item.condition],
+  ['Signed by', item.signedBy],
+  ['Note', item.note],
+].filter(([, value]) => value) as [string, string | number][];
+---
+
+<BaseLayout
+  title={`No. ${item.number}: ${fullTitle(item)} | ${SECTION_TITLE}`}
+  description={`No. ${item.number} on the list of Jim Dunnigan’s signed games, magazines and papers.`}
+  image={previewPath(catalog, item)}
+  imageAlt={preview.alt}
+  fullBleed={true}
+>
+  <main id="main-content">
+    <section class="spi-masthead" aria-labelledby="jd-title">
+      <div class="spi-wrap jd-item-head">
+        <p class="jd-back"><a href={`/jim-dunnigan/#no-${item.number}`}>{SECTION_TITLE}</a></p>
+        <h1 class:list={['spi-wordmark', 'spi-wordmark--sub', { 'jd-struck': sold }]} id="jd-title">
+          {tie(item.title)}
+        </h1>
+      </div>
+    </section>
+
+    <div class="spi-main">
+      <div
+        class:list={['spi-wrap', 'jd-item', { 'jd-item--pictured': first }]}
+        style={first && `--ratio: ${(first.width / first.height).toFixed(4)}`}
+      >
+        {
+          first && (
+            <div class="jd-item__pictures">
+              {item.pictures.map((picture) => (
+                <figure class="spi-plate spi-plate--natural">
+                  <img
+                    src={`/images/jim-dunnigan/${picture.file}`}
+                    alt={picture.alt}
+                    width={picture.width}
+                    height={picture.height}
+                  />
+                  {picture.caption && (
+                    <figcaption class="spi-plate__cap">{tie(picture.caption)}</figcaption>
+                  )}
+                </figure>
+              ))}
+            </div>
+          )
+        }
+
+        <div class="jd-item__text">
+          <section class="spi-case" aria-labelledby="jd-item-line">
+            <div class="spi-case__bar">
+              <h2 class="spi-case__head" id="jd-item-line">
+                <span class="spi-case__code">[1.0]</span> No. {item.number}
+              </h2>
+              <p class="jd-count">{STATE_LABELS[item.state]}</p>
+            </div>
+            {warning && <p class="spi-rule-dek jd-warning">{tie(warning)}</p>}
+            <dl class="jd-facts">
+              {
+                facts.map(([name, value]) => (
+                  <div>
+                    <dt>{name}</dt>
+                    <dd>{typeof value === 'string' ? tie(value) : value}</dd>
+                  </div>
+                ))
+              }
+              {
+                price.label && (
+                  <div>
+                    <dt>Price</dt>
+                    <dd>
+                      {price.label}
+                      {several && price.amount !== null && ' each'}
+                    </dd>
+                  </div>
+                )
+              }
+              <div>
+                <dt>State</dt>
+                <dd>
+                  {STATE_LABELS[item.state]}{left && `, ${left}`}
+                  {
+                    item.state === 'auction' && item.auctionEnds && (
+                      <>
+                        {' until '}
+                        {longDate(item.auctionEnds)}. <a href={item.auctionLink}>See the auction</a>
+                      </>
+                    )
+                  }
+                </dd>
+              </div>
+            </dl>
+            {
+              !sold && (
+                <div class="jd-item__buy">
+                  <a class="spi-btn spi-btn--teal" href={mailLink(item)}>
+                    Email about No. {item.number}
+                  </a>
+                </div>
+              )
+            }
+          </section>
+
+          <section class="spi-case" aria-labelledby="jd-terms">
+            <div class="spi-case__bar spi-case__bar--teal">
+              <h2 class="spi-case__head" id="jd-terms">
+                <span class="spi-case__code">[2.0]</span> The terms
+              </h2>
+            </div>
+            <div class="spi-case__body">
+              <DunniganTerms shipping={catalog.shipping} />
+            </div>
+          </section>
+
+          <p class="jd-back-row">
+            <a class="spi-btn spi-btn--outline" href="/jim-dunnigan/#list">Back to the list</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+</BaseLayout>
