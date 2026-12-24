@@ -123,8 +123,9 @@ test('built pages: 400 items, shipping, donations, every state, nothing private'
     if (listLine?.includes('(')) assert.ok(!text.includes(listLine), `line of item ${number}`);
   }
 
+  const game58 = real.items.find((each) => each.number === 58);
   assert.match(page('58'), /\$500 each/);
-  assert.match(page('58'), /72 copies/);
+  assert.match(page('58'), new RegExp(`${game58.copies - game58.copiesSold} copies`));
   assert.match(page('135'), /about 24 copies/);
   assert.match(page('158'), /\$45/);
   assert.match(page('76'), /This item is not complete/);

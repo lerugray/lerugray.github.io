@@ -394,9 +394,9 @@
       "note": null,
       "signedBy": "Jim Dunnigan",
       "price": null,
-      "state": "available",
+      "state": "sold",
       "copies": 1,
-      "copiesSold": 0,
+      "copiesSold": 1,
       "pictures": [],
       "listLine": "Strategy & Tactics #177 — The Hundred Years War (Complete with map and counters; signed by Jim)"
     },
@@ -1344,7 +1344,7 @@
       "price": null,
       "state": "available",
       "copies": 73,
-      "copiesSold": 1,
+      "copiesSold": 2,
       "pictures": [],
       "listLine": "Up Against the Wall Motherfucker (73 copies; signed by Jim)"
     },
