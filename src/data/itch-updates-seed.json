@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23",
+  "generatedAt": "2026-12-24",
   "publisherUrl": "https://conflict-simulations-llc.itch.io",
-  "gameCount": 52,
-  "updateCount": 483,
+  "gameCount": 54,
+  "updateCount": 512,
   "games": [
     {
       "slug": "antigonos-lord-of-asia",
@@ -16,11 +16,11 @@
     {
       "slug": "appendix-n",
       "gameUrl": "https://conflict-simulations-llc.itch.io/appendix-n",
-      "latestVersion": "0.1.26",
-      "latestDate": "2026-12-06",
-      "latestTitle": "Appendix N 0.1.26: text that no longer ends on one stray word",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/appendix-n/devlog/1835714/appendix-n-0126-text-that-no-longer-ends-on-one-stray-word",
-      "updateCount": 25
+      "latestVersion": "0.1.27",
+      "latestDate": "2026-12-24",
+      "latestTitle": "Appendix N 0.1.27: the world stands up",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/appendix-n/devlog/1903423/appendix-n-0127-the-world-stands-up",
+      "updateCount": 26
     },
     {
       "slug": "darkness-on-the-edge-of-town",
@@ -47,7 +47,7 @@
       "latestDate": "2026-11-30",
       "latestTitle": "Field Division 0.2.4: The Division Mark at Taskbar Size",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/field-division/devlog/1820567/field-division-024-the-division-mark-at-taskbar-size",
-      "updateCount": 14
+      "updateCount": 15
     },
     {
       "slug": "funeral-games",
@@ -74,7 +74,7 @@
       "latestDate": "2026-12-10",
       "latestTitle": "Get In The Cup 0.2.0: company campaigns for all four nations",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/get-in-the-cup/devlog/1849865/get-in-the-cup-020-company-campaigns-for-all-four-nations",
-      "updateCount": 4
+      "updateCount": 5
     },
     {
       "slug": "great-battles-of-ww2",
@@ -115,11 +115,11 @@
     {
       "slug": "infantry-attacks",
       "gameUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks",
-      "latestVersion": "0.2.7",
+      "latestVersion": "0.2.8",
       "latestDate": "2026-12-23",
-      "latestTitle": "Infantry Attacks 0.2.7: lead an Italian officer",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks/devlog/1899952/infantry-attacks-027-lead-an-italian-officer",
-      "updateCount": 17
+      "latestTitle": "Infantry Attacks 0.2.8: the computer attacks",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks/devlog/1901702/infantry-attacks-028-the-computer-attacks",
+      "updateCount": 18
     },
     {
       "slug": "innsmouth-2000",
@@ -142,11 +142,11 @@
     {
       "slug": "kreuzfeuer",
       "gameUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer",
-      "latestVersion": "0.31.1",
-      "latestDate": "2026-12-16",
-      "latestTitle": "Kreuzfeuer 0.31.1 | Readable tooltips in dialogs and battles",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1869909/kreuzfeuer-0311-readable-tooltips-in-dialogs-and-battles",
-      "updateCount": 32
+      "latestVersion": "0.31.2",
+      "latestDate": "2026-12-24",
+      "latestTitle": "Kreuzfeuer 0.31.2: a soundtrack of its own",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1905514/kreuzfeuer-0312-a-soundtrack-of-its-own",
+      "updateCount": 33
     },
     {
       "slug": "lesser-heavens",
@@ -209,7 +209,7 @@
       "latestDate": "2026-12-06",
       "latestTitle": "The Markdown Man 0.2.11: Loose Ends",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man/devlog/1837629/the-markdown-man-0211-loose-ends",
-      "updateCount": 14
+      "updateCount": 15
     },
     {
       "slug": "the-mirror-on-the-road-a-soldier-of-the-empire",
@@ -232,74 +232,74 @@
     {
       "slug": "the-world-undone",
       "gameUrl": "https://conflict-simulations-llc.itch.io/the-world-undone",
-      "latestVersion": "0.1.18",
-      "latestDate": "2026-12-23",
-      "latestTitle": "The World Undone: East Front 0.1.18",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-world-undone/devlog/1899211/the-world-undone-east-front-0118",
-      "updateCount": 15
+      "latestVersion": "0.1.21",
+      "latestDate": "2026-12-24",
+      "latestTitle": "TWU East Front 0.1.21: Who would win if it ended now",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-world-undone/devlog/1904513/twu-east-front-0121-who-would-win-if-it-ended-now",
+      "updateCount": 18
     },
     {
       "slug": "triremes",
       "gameUrl": "https://conflict-simulations-llc.itch.io/triremes",
-      "latestVersion": "0.1.5",
-      "latestDate": "2026-12-23",
-      "latestTitle": "Trierarchs 0.1.5",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog/1899443/trierarchs-015",
-      "updateCount": 6
+      "latestVersion": "0.1.6",
+      "latestDate": "2026-12-24",
+      "latestTitle": "Trierarchs 0.1.6: the enemy admiral learns to wait",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog/1902855/trierarchs-016-the-enemy-admiral-learns-to-wait",
+      "updateCount": 7
     },
     {
       "slug": "twu-1912-thrace",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace",
-      "latestVersion": "0.1.17",
-      "latestDate": "2026-12-23",
-      "latestTitle": "Balkan Wars 0.1.17: a computer that fights for Thrace",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1900113/balkan-wars-0117-a-computer-that-fights-for-thrace",
-      "updateCount": 19
+      "latestVersion": "0.1.18",
+      "latestDate": "2026-12-24",
+      "latestTitle": "TWU 1912, the Balkan Wars 0.1.18: Who would win if it ended now",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1904044/twu-1912-the-balkan-wars-0118-who-would-win-if-it-ended-now",
+      "updateCount": 20
     },
     {
       "slug": "twu-poland-1920",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920",
-      "latestVersion": "0.1.5",
-      "latestDate": "2026-12-23",
-      "latestTitle": "The World Undone: Poland 1920 0.1.5: You see the die roll",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920/devlog/1899286/the-world-undone-poland-1920-015-you-see-the-die-roll",
-      "updateCount": 6
+      "latestVersion": "0.1.6",
+      "latestDate": "2026-12-24",
+      "latestTitle": "TWU Poland 1920 0.1.6: See who would win right now",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920/devlog/1904069/twu-poland-1920-016-see-who-would-win-right-now",
+      "updateCount": 7
     },
     {
       "slug": "twu-russo-japanese",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-russo-japanese",
-      "latestVersion": "0.1.4",
-      "latestDate": "2026-12-23",
-      "latestTitle": "The World Undone: Russo-Japanese War 0.1.4: see every attack",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-russo-japanese/devlog/1899379/the-world-undone-russo-japanese-war-014-see-every-attack",
-      "updateCount": 5
+      "latestVersion": "0.1.5",
+      "latestDate": "2026-12-24",
+      "latestTitle": "TWU Russo-Japanese War 0.1.5: who is ahead",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-russo-japanese/devlog/1904087/twu-russo-japanese-war-015-who-is-ahead",
+      "updateCount": 6
     },
     {
       "slug": "violent-schoolmaster-tactical-series",
       "gameUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series",
-      "latestVersion": "0.2.1",
-      "latestDate": "2026-12-13",
-      "latestTitle": "Violent Schoolmaster Tactical Series 0.2.1: drag the map",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series/devlog/1856543/violent-schoolmaster-tactical-series-021-drag-the-map",
-      "updateCount": 4
+      "latestVersion": "0.2.2",
+      "latestDate": "2026-12-22",
+      "latestTitle": "0.2.2: A smarter commander and saves that remember your side",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series/devlog/1895916/022-a-smarter-commander-and-saves-that-remember-your-side",
+      "updateCount": 5
     },
     {
       "slug": "imperial-bayonets",
       "gameUrl": "https://conflict-simulations-llc.itch.io/imperial-bayonets",
-      "latestVersion": "0.1.5",
-      "latestDate": "2026-12-22",
-      "latestTitle": "Imperial Bayonets 0.1.5: march with one click and watch the enemy's turn",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/imperial-bayonets/devlog/1895732/imperial-bayonets-015-march-with-one-click-and-watch-the-enemys-turn",
-      "updateCount": 6
+      "latestVersion": "0.1.6",
+      "latestDate": "2026-12-24",
+      "latestTitle": "Imperial Bayonets 0.1.6: a sharper computer opponent and a new rulebook",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/imperial-bayonets/devlog/1904197/imperial-bayonets-016-a-sharper-computer-opponent-and-a-new-rulebook",
+      "updateCount": 7
     },
     {
       "slug": "path-of-alexander",
       "gameUrl": "https://conflict-simulations-llc.itch.io/path-of-alexander",
-      "latestVersion": "post-1856033",
-      "latestDate": "2026-12-12",
-      "latestTitle": "Path of Alexander is out in Early Access",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/path-of-alexander/devlog/1856033/path-of-alexander-is-out-in-early-access",
-      "updateCount": 1
+      "latestVersion": "0.2.0",
+      "latestDate": "2026-12-23",
+      "latestTitle": "Path of Alexander 0.2.0: The Granicus and the Aegean",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/path-of-alexander/devlog/1897226/path-of-alexander-020-the-granicus-and-the-aegean",
+      "updateCount": 3
     },
     {
       "slug": "auftragstaktik",
@@ -358,11 +358,11 @@
     {
       "slug": "defenestration",
       "gameUrl": "https://conflict-simulations-llc.itch.io/defenestration",
-      "updateCount": 2,
-      "latestVersion": "0.1.1",
-      "latestDate": "2026-12-19",
-      "latestTitle": "Defenestration 0.1.1 adds fog of war to solo campaigns",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/defenestration/devlog/1883119/defenestration-011-adds-fog-of-war-to-solo-campaigns"
+      "updateCount": 3,
+      "latestVersion": "0.1.2",
+      "latestDate": "2026-12-22",
+      "latestTitle": "Defenestration 0.1.2: the rules and the game now agree",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/defenestration/devlog/1896516/defenestration-012-the-rules-and-the-game-now-agree"
     },
     {
       "slug": "twu-afrika",
@@ -403,11 +403,11 @@
     {
       "slug": "twu-overland",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-overland",
-      "updateCount": 3,
-      "latestVersion": "0.1.2",
-      "latestDate": "2026-12-19",
-      "latestTitle": "Where the points count today · 0.1.2+4",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-overland/devlog/1880487/where-the-points-count-today-0124"
+      "updateCount": 6,
+      "latestVersion": "0.1.5",
+      "latestDate": "2026-12-24",
+      "latestTitle": "TWU 1864, the Overland Campaign 0.1.5: Who is ahead",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-overland/devlog/1903838/twu-1864-the-overland-campaign-015-who-is-ahead"
     },
     {
       "slug": "twu-1866",
@@ -430,11 +430,11 @@
     {
       "slug": "twu-1877",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1877",
-      "updateCount": 4,
-      "latestVersion": "0.1.2",
-      "latestDate": "2026-12-23",
-      "latestTitle": "The Race for Plevna 0.1.2: The Die on the Map and a Page for John Young",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-1877/devlog/1900020/the-race-for-plevna-012-the-die-on-the-map-and-a-page-for-john-young"
+      "updateCount": 5,
+      "latestVersion": "0.1.3",
+      "latestDate": "2026-12-24",
+      "latestTitle": "TWU 1877, Plevna 0.1.3: See who is ahead at a glance",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-1877/devlog/1903762/twu-1877-plevna-013-see-who-is-ahead-at-a-glance"
     },
     {
       "slug": "twu-1898",
@@ -466,6 +466,24 @@
     {
       "slug": "twu-barbarossa",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-barbarossa",
+      "updateCount": 7,
+      "latestVersion": "0.2.3",
+      "latestDate": "2026-12-24",
+      "latestTitle": "TWU Barbarossa 0.2.3: Who is ahead right now",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/twu-barbarossa/devlog/1904179/twu-barbarossa-023-who-is-ahead-right-now"
+    },
+    {
+      "slug": "transfer-agreement",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/transfer-agreement",
+      "updateCount": 0,
+      "latestVersion": "",
+      "latestDate": "",
+      "latestTitle": "",
+      "latestDevlogUrl": ""
+    },
+    {
+      "slug": "twu-xuzhou-1938",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-xuzhou-1938",
       "updateCount": 0,
       "latestVersion": "",
       "latestDate": "",
@@ -474,6 +492,110 @@
     }
   ],
   "recentUpdates": [
+    {
+      "slug": "twu-russo-japanese",
+      "version": "0.1.5",
+      "date": "2026-12-24",
+      "title": "TWU Russo-Japanese War 0.1.5: who is ahead",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-russo-japanese/devlog/1904087/twu-russo-japanese-war-015-who-is-ahead",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-russo-japanese"
+    },
+    {
+      "slug": "twu-poland-1920",
+      "version": "0.1.6",
+      "date": "2026-12-24",
+      "title": "TWU Poland 1920 0.1.6: See who would win right now",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920/devlog/1904069/twu-poland-1920-016-see-who-would-win-right-now",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920"
+    },
+    {
+      "slug": "twu-overland",
+      "version": "0.1.5",
+      "date": "2026-12-24",
+      "title": "TWU 1864, the Overland Campaign 0.1.5: Who is ahead",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-overland/devlog/1903838/twu-1864-the-overland-campaign-015-who-is-ahead",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-overland"
+    },
+    {
+      "slug": "twu-barbarossa",
+      "version": "0.2.3",
+      "date": "2026-12-24",
+      "title": "TWU Barbarossa 0.2.3: Who is ahead right now",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-barbarossa/devlog/1904179/twu-barbarossa-023-who-is-ahead-right-now",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-barbarossa"
+    },
+    {
+      "slug": "twu-barbarossa",
+      "version": "0.2.2",
+      "date": "2026-12-24",
+      "title": "The World Undone: Barbarossa 0.2.2: the Germans hold a front",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-barbarossa/devlog/1903434/the-world-undone-barbarossa-022-the-germans-hold-a-front",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-barbarossa"
+    },
+    {
+      "slug": "twu-1912-thrace",
+      "version": "0.1.18",
+      "date": "2026-12-24",
+      "title": "TWU 1912, the Balkan Wars 0.1.18: Who would win if it ended now",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1904044/twu-1912-the-balkan-wars-0118-who-would-win-if-it-ended-now",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
+    },
+    {
+      "slug": "twu-1877",
+      "version": "0.1.3",
+      "date": "2026-12-24",
+      "title": "TWU 1877, Plevna 0.1.3: See who is ahead at a glance",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1877/devlog/1903762/twu-1877-plevna-013-see-who-is-ahead-at-a-glance",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1877"
+    },
+    {
+      "slug": "triremes",
+      "version": "0.1.6",
+      "date": "2026-12-24",
+      "title": "Trierarchs 0.1.6: the enemy admiral learns to wait",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog/1902855/trierarchs-016-the-enemy-admiral-learns-to-wait",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/triremes"
+    },
+    {
+      "slug": "the-world-undone",
+      "version": "0.1.21",
+      "date": "2026-12-24",
+      "title": "TWU East Front 0.1.21: Who would win if it ended now",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-world-undone/devlog/1904513/twu-east-front-0121-who-would-win-if-it-ended-now",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-world-undone"
+    },
+    {
+      "slug": "the-world-undone",
+      "version": "0.1.20",
+      "date": "2026-12-24",
+      "title": "The World Undone: East Front 0.1.20",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-world-undone/devlog/1904159/the-world-undone-east-front-0120",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-world-undone"
+    },
+    {
+      "slug": "kreuzfeuer",
+      "version": "0.31.2",
+      "date": "2026-12-24",
+      "title": "Kreuzfeuer 0.31.2: a soundtrack of its own",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1905514/kreuzfeuer-0312-a-soundtrack-of-its-own",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer"
+    },
+    {
+      "slug": "imperial-bayonets",
+      "version": "0.1.6",
+      "date": "2026-12-24",
+      "title": "Imperial Bayonets 0.1.6: a sharper computer opponent and a new rulebook",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/imperial-bayonets/devlog/1904197/imperial-bayonets-016-a-sharper-computer-opponent-and-a-new-rulebook",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/imperial-bayonets"
+    },
+    {
+      "slug": "appendix-n",
+      "version": "0.1.27",
+      "date": "2026-12-24",
+      "title": "Appendix N 0.1.27: the world stands up",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/appendix-n/devlog/1903423/appendix-n-0127-the-world-stands-up",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/appendix-n"
+    },
     {
       "slug": "twu-russo-japanese",
       "version": "0.1.4",
@@ -489,6 +611,54 @@
       "title": "The World Undone: Poland 1920 0.1.5: You see the die roll",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920/devlog/1899286/the-world-undone-poland-1920-015-you-see-the-die-roll",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920"
+    },
+    {
+      "slug": "twu-overland",
+      "version": "0.1.4",
+      "date": "2026-12-23",
+      "title": "Overland 1864 0.1.4: See the die roll",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-overland/devlog/1899465/overland-1864-014-see-the-die-roll",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-overland"
+    },
+    {
+      "slug": "twu-barbarossa",
+      "version": "post-1896564",
+      "date": "2026-12-23",
+      "title": "Barbarossa is in Early Access",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-barbarossa/devlog/1896564/barbarossa-is-in-early-access",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-barbarossa"
+    },
+    {
+      "slug": "twu-barbarossa",
+      "version": "0.2.1",
+      "date": "2026-12-23",
+      "title": "The World Undone: Barbarossa 0.2.1: The historical reading",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-barbarossa/devlog/1901360/the-world-undone-barbarossa-021-the-historical-reading",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-barbarossa"
+    },
+    {
+      "slug": "twu-barbarossa",
+      "version": "0.2.0",
+      "date": "2026-12-23",
+      "title": "The World Undone: Barbarossa 0.2.0: the armies of 1941 are complete",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-barbarossa/devlog/1900737/the-world-undone-barbarossa-020-the-armies-of-1941-are-complete",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-barbarossa"
+    },
+    {
+      "slug": "twu-barbarossa",
+      "version": "0.1.2",
+      "date": "2026-12-23",
+      "title": "TWU Barbarossa 0.1.2",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-barbarossa/devlog/1899178/twu-barbarossa-012",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-barbarossa"
+    },
+    {
+      "slug": "twu-barbarossa",
+      "version": "0.1.1",
+      "date": "2026-12-23",
+      "title": "Barbarossa 0.1.1: the first repairs",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-barbarossa/devlog/1897171/barbarossa-011-the-first-repairs",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-barbarossa"
     },
     {
       "slug": "twu-1912-thrace",
@@ -521,6 +691,14 @@
       "title": "Trierarchs 0.1.5",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog/1899443/trierarchs-015",
       "gameUrl": "https://conflict-simulations-llc.itch.io/triremes"
+    },
+    {
+      "slug": "the-world-undone",
+      "version": "0.1.19",
+      "date": "2026-12-23",
+      "title": "The World Undone: East Front 0.1.19",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-world-undone/devlog/1900789/the-world-undone-east-front-0119",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-world-undone"
     },
     {
       "slug": "the-world-undone",
@@ -561,6 +739,22 @@
       "title": "Red-Blue Dawn '83 0.1.8: landings by the rulebook, and a better Soviet Far East",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83/devlog/1897428/red-blue-dawn-83-018-landings-by-the-rulebook-and-a-better-soviet-far-east",
       "gameUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83"
+    },
+    {
+      "slug": "path-of-alexander",
+      "version": "0.2.0",
+      "date": "2026-12-23",
+      "title": "Path of Alexander 0.2.0: The Granicus and the Aegean",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/path-of-alexander/devlog/1897226/path-of-alexander-020-the-granicus-and-the-aegean",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/path-of-alexander"
+    },
+    {
+      "slug": "infantry-attacks",
+      "version": "0.2.8",
+      "date": "2026-12-23",
+      "title": "Infantry Attacks 0.2.8: the computer attacks",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks/devlog/1901702/infantry-attacks-028-the-computer-attacks",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks"
     },
     {
       "slug": "infantry-attacks",
@@ -675,6 +869,14 @@
       "gameUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia"
     },
     {
+      "slug": "violent-schoolmaster-tactical-series",
+      "version": "0.2.2",
+      "date": "2026-12-22",
+      "title": "0.2.2: A smarter commander and saves that remember your side",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series/devlog/1895916/022-a-smarter-commander-and-saves-that-remember-your-side",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series"
+    },
+    {
       "slug": "twu-schleswig",
       "version": "0.1.3",
       "date": "2026-12-22",
@@ -697,6 +899,14 @@
       "title": "Poland 1920, version 0.1.4: a harder Hard and fairer retreats",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920/devlog/1895511/poland-1920-version-014-a-harder-hard-and-fairer-retreats",
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920"
+    },
+    {
+      "slug": "twu-overland",
+      "version": "0.1.3",
+      "date": "2026-12-22",
+      "title": "Overland 1864 0.1.3: Send a brigade ahead",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-overland/devlog/1895670/overland-1864-013-send-a-brigade-ahead",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-overland"
     },
     {
       "slug": "twu-1912-thrace",
@@ -761,6 +971,14 @@
       "title": "Red-Blue Dawn '83 0.1.7: a computer that holds its ground",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83/devlog/1894409/red-blue-dawn-83-017-a-computer-that-holds-its-ground",
       "gameUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83"
+    },
+    {
+      "slug": "path-of-alexander",
+      "version": "0.1.1",
+      "date": "2026-12-22",
+      "title": "Path of Alexander 0.1.1: the army comes home",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/path-of-alexander/devlog/1895479/path-of-alexander-011-the-army-comes-home",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/path-of-alexander"
     },
     {
       "slug": "infantry-attacks",
@@ -841,6 +1059,14 @@
       "title": "Version 1.1.0: the full release",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog/1896278/version-110-the-full-release",
       "gameUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial"
+    },
+    {
+      "slug": "defenestration",
+      "version": "0.1.2",
+      "date": "2026-12-22",
+      "title": "Defenestration 0.1.2: the rules and the game now agree",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/defenestration/devlog/1896516/defenestration-012-the-rules-and-the-game-now-agree",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/defenestration"
     },
     {
       "slug": "antigonos-lord-of-asia",
@@ -1225,214 +1451,6 @@
       "title": "Auftragstaktik 0.1.4: playtest fixes, right-click orders and a Rules key",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik/devlog/1865065/auftragstaktik-014-playtest-fixes-right-click-orders-and-a-rules-key",
       "gameUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik"
-    },
-    {
-      "slug": "2022-ukraine",
-      "version": "post-1864142",
-      "date": "2026-12-14",
-      "title": "2022: Ukraine is out in Early Access",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/2022-ukraine/devlog/1864142/2022-ukraine-is-out-in-early-access",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/2022-ukraine"
-    },
-    {
-      "slug": "2022-ukraine",
-      "version": "0.1.1",
-      "date": "2026-12-14",
-      "title": "2022: Ukraine 0.1.1: Quick setup",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/2022-ukraine/devlog/1864374/2022-ukraine-011-quick-setup",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/2022-ukraine"
-    },
-    {
-      "slug": "violent-schoolmaster-tactical-series",
-      "version": "0.2.1",
-      "date": "2026-12-13",
-      "title": "Violent Schoolmaster Tactical Series 0.2.1: drag the map",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series/devlog/1856543/violent-schoolmaster-tactical-series-021-drag-the-map",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series"
-    },
-    {
-      "slug": "twu-russo-japanese",
-      "version": "0.1.1",
-      "date": "2026-12-13",
-      "title": "The World Undone: Russo-Japanese War 0.1.1: three new battles and the 1904-05 campaign",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-russo-japanese/devlog/1856667/the-world-undone-russo-japanese-war-011-three-new-battles-and-the-1904-05-campaign",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-russo-japanese"
-    },
-    {
-      "slug": "twu-poland-1920",
-      "version": "0.1.2",
-      "date": "2026-12-13",
-      "title": "TWU Poland 1920 0.1.2: Ukraine, the Niemen and the 1920 campaign",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920/devlog/1856559/twu-poland-1920-012-ukraine-the-niemen-and-the-1920-campaign",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-poland-1920"
-    },
-    {
-      "slug": "twu-1912-thrace",
-      "version": "0.1.12",
-      "date": "2026-12-13",
-      "title": "The World Undone: Balkan Wars 0.1.12: Refreshed interface and safer computer HQs",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace/devlog/1857742/the-world-undone-balkan-wars-0112-refreshed-interface-and-safer-computer-hqs",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1912-thrace"
-    },
-    {
-      "slug": "triremes",
-      "version": "0.1.3",
-      "date": "2026-12-13",
-      "title": "Trierarchs 0.1.3: fifteen battles, and you can see the rams",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog/1857739/trierarchs-013-fifteen-battles-and-you-can-see-the-rams",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/triremes"
-    },
-    {
-      "slug": "the-mirror-on-the-road-a-soldier-of-the-empire",
-      "version": "0.1.2",
-      "date": "2026-12-13",
-      "title": "The Mirror on the Road 0.1.2: rivals, the company roll, and hotseat",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-mirror-on-the-road-a-soldier-of-the-empire/devlog/1858024/the-mirror-on-the-road-012-rivals-the-company-roll-and-hotseat",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/the-mirror-on-the-road-a-soldier-of-the-empire"
-    },
-    {
-      "slug": "kreuzfeuer",
-      "version": "0.30.0",
-      "date": "2026-12-13",
-      "title": "Kreuzfeuer v0.30.0 Early Access: roads in relief, campaign aids, and new endings",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1859842/kreuzfeuer-v0300-early-access-roads-in-relief-campaign-aids-and-new-endings",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer"
-    },
-    {
-      "slug": "imperial-bayonets",
-      "version": "post-1856598",
-      "date": "2026-12-13",
-      "title": "Imperial Bayonets is out in Early Access",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/imperial-bayonets/devlog/1856598/imperial-bayonets-is-out-in-early-access",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/imperial-bayonets"
-    },
-    {
-      "slug": "imperial-bayonets",
-      "version": "0.1.2",
-      "date": "2026-12-13",
-      "title": "Imperial Bayonets 0.1.2: Schmidt gets his portrait at Königgrätz",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/imperial-bayonets/devlog/1859856/imperial-bayonets-012-schmidt-gets-his-portrait-at-kniggrtz",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/imperial-bayonets"
-    },
-    {
-      "slug": "imperial-bayonets",
-      "version": "0.1.1",
-      "date": "2026-12-13",
-      "title": "Imperial Bayonets 0.1.1: the right markers on the table",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/imperial-bayonets/devlog/1857722/imperial-bayonets-011-the-right-markers-on-the-table",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/imperial-bayonets"
-    },
-    {
-      "slug": "heavens-mandate",
-      "version": "0.1.3",
-      "date": "2026-12-13",
-      "title": "Heaven's Mandate 0.1.3: drag the map",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate/devlog/1856545/heavens-mandate-013-drag-the-map",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate"
-    },
-    {
-      "slug": "auftragstaktik",
-      "version": "0.1.2",
-      "date": "2026-12-13",
-      "title": "Auftragstaktik 0.1.2: keys for moving your units, and a tidier screen",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik/devlog/1857734/auftragstaktik-012-keys-for-moving-your-units-and-a-tidier-screen",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik"
-    },
-    {
-      "slug": "auftragstaktik",
-      "version": "0.1.1",
-      "date": "2026-12-13",
-      "title": "Auftragstaktik 0.1.1: moves land where you point, and the guns have sound",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik/devlog/1856778/auftragstaktik-011-moves-land-where-you-point-and-the-guns-have-sound",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik"
-    },
-    {
-      "slug": "antigonos-lord-of-asia",
-      "version": "0.1.4",
-      "date": "2026-12-13",
-      "title": "Antigonos: Lord of Asia 0.1.4: drag the map",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia/devlog/1857377/antigonos-lord-of-asia-014-drag-the-map",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia"
-    },
-    {
-      "slug": "violent-schoolmaster-tactical-series",
-      "version": "0.2.0",
-      "date": "2026-12-12",
-      "title": "Violent Schoolmaster Tactical Series 0.2.0: Great Battles of Lacedaemon",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series/devlog/1855837/violent-schoolmaster-tactical-series-020-great-battles-of-lacedaemon",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series"
-    },
-    {
-      "slug": "red-blue-dawn-83",
-      "version": "0.1.5",
-      "date": "2026-12-12",
-      "title": "Red-Blue Dawn '83 0.1.5: play by email, group moves and new maps",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83/devlog/1855668/red-blue-dawn-83-015-play-by-email-group-moves-and-new-maps",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83"
-    },
-    {
-      "slug": "path-of-alexander",
-      "version": "post-1856033",
-      "date": "2026-12-12",
-      "title": "Path of Alexander is out in Early Access",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/path-of-alexander/devlog/1856033/path-of-alexander-is-out-in-early-access",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/path-of-alexander"
-    },
-    {
-      "slug": "infantry-attacks",
-      "version": "0.2.1",
-      "date": "2026-12-12",
-      "title": "Infantry Attacks 0.2.1: the Peilrahmen look and the Italian defence",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks/devlog/1854569/infantry-attacks-021-the-peilrahmen-look-and-the-italian-defence",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks"
-    },
-    {
-      "slug": "guns-of-the-americas",
-      "version": "0.1.3",
-      "date": "2026-12-12",
-      "title": "Guns of the Americas 0.1.3: Tutorial",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/guns-of-the-americas/devlog/1853703/guns-of-the-americas-013-tutorial",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/guns-of-the-americas"
-    },
-    {
-      "slug": "funeral-games",
-      "version": "0.1.3",
-      "date": "2026-12-12",
-      "title": "Funeral Games 0.1.3: map life and a cleaner campaign screen",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/funeral-games/devlog/1856057/funeral-games-013-map-life-and-a-cleaner-campaign-screen",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/funeral-games"
-    },
-    {
-      "slug": "auftragstaktik",
-      "version": "post-1855581",
-      "date": "2026-12-12",
-      "title": "Auftragstaktik is out in Early Access",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik/devlog/1855581/auftragstaktik-is-out-in-early-access",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik"
-    },
-    {
-      "slug": "violent-schoolmaster-tactical-series",
-      "version": "0.1.1",
-      "date": "2026-12-11",
-      "title": "Violent Schoolmaster Tactical Series 0.1.1: marching sounds",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series/devlog/1852965/violent-schoolmaster-tactical-series-011-marching-sounds",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series"
-    },
-    {
-      "slug": "infantry-attacks",
-      "version": "0.2.0",
-      "date": "2026-12-10",
-      "title": "Infantry Attacks 0.2.0: carry your own officer through the war",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks/devlog/1849889/infantry-attacks-020-carry-your-own-officer-through-the-war",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks"
-    },
-    {
-      "slug": "infantry-attacks",
-      "version": "0.1.6",
-      "date": "2026-12-10",
-      "title": "Infantry Attacks 0.1.6: Scenario Sheets",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks/devlog/1848999/infantry-attacks-016-scenario-sheets",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks"
     }
   ]
 }
