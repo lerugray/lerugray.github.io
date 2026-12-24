@@ -105,7 +105,8 @@ test('built pages: 400 items, shipping, donations, every state, nothing private'
   assert.equal(code, 0, err);
   const section = page('.');
   assert.equal(section.match(/data-number=/g).length, 400);
-  assert.match(section, /396 of 400 still available|395 of 400 still available/);
+  const left = [...real.items, ...extra].filter((each) => each.state === 'available').length;
+  assert.ok(section.includes(`${left} of 400 still available`), `count line should say ${left} of 400`);
   assert.match(section, /https:\/\/example\.com\/give/);
   assert.match(section, /Bid until January 31, 2027/);
 
