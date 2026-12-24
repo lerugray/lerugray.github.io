@@ -55,7 +55,7 @@ export const SALE_EMAIL = 'rweiss@consimsltd.com';
 export const SECTION_TITLE = 'From Jim Dunnigan’s Shelves';
 /** Ray's own wording, 23 December 2026. It stands the same wherever the terms stand. */
 export const TERMS =
-  'My friend and I each receive 10% of every sale for helping Jim out. Donations go straight to Jim, less fees.';
+  'My friend and I each receive 10% of every sale for helping Jim out. Donations go straight to Jim, less PayPal fees.';
 
 const isDate = (/** @type {string} */ text) =>
   /^\d{4}-\d{2}-\d{2}$/.test(text) &&
