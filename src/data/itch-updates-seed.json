@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-24",
+  "generatedAt": "2026-12-25",
   "publisherUrl": "https://conflict-simulations-llc.itch.io",
-  "gameCount": 54,
-  "updateCount": 512,
+  "gameCount": 55,
+  "updateCount": 528,
   "games": [
     {
       "slug": "antigonos-lord-of-asia",
       "gameUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia",
-      "latestVersion": "0.1.6",
-      "latestDate": "2026-12-23",
-      "latestTitle": "Antigonos 0.1.6: fog of war",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia/devlog/1896938/antigonos-016-fog-of-war",
-      "updateCount": 15
+      "latestVersion": "post-1908593",
+      "latestDate": "2026-12-25",
+      "latestTitle": "Antigonos: print it and play it on your table",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia/devlog/1908593/antigonos-print-it-and-play-it-on-your-table",
+      "updateCount": 17
     },
     {
       "slug": "appendix-n",
@@ -47,7 +47,7 @@
       "latestDate": "2026-11-30",
       "latestTitle": "Field Division 0.2.4: The Division Mark at Taskbar Size",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/field-division/devlog/1820567/field-division-024-the-division-mark-at-taskbar-size",
-      "updateCount": 15
+      "updateCount": 16
     },
     {
       "slug": "funeral-games",
@@ -61,11 +61,11 @@
     {
       "slug": "garibaldis-way",
       "gameUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way",
-      "latestVersion": "0.1.7",
-      "latestDate": "2026-12-23",
-      "latestTitle": "0.1.7: A map that is true to 1861",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way/devlog/1899435/017-a-map-that-is-true-to-1861",
-      "updateCount": 12
+      "latestVersion": "0.1.8",
+      "latestDate": "2026-12-25",
+      "latestTitle": "0.1.8: the Confederate computer builds",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way/devlog/1909945/018-the-confederate-computer-builds",
+      "updateCount": 13
     },
     {
       "slug": "get-in-the-cup",
@@ -74,7 +74,7 @@
       "latestDate": "2026-12-10",
       "latestTitle": "Get In The Cup 0.2.0: company campaigns for all four nations",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/get-in-the-cup/devlog/1849865/get-in-the-cup-020-company-campaigns-for-all-four-nations",
-      "updateCount": 5
+      "updateCount": 6
     },
     {
       "slug": "great-battles-of-ww2",
@@ -88,11 +88,11 @@
     {
       "slug": "greater-than-alexander",
       "gameUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander",
-      "latestVersion": "0.1.11",
-      "latestDate": "2026-12-23",
-      "latestTitle": "Greater than Alexander 0.1.11: fog of war",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander/devlog/1896883/greater-than-alexander-0111-fog-of-war",
-      "updateCount": 20
+      "latestVersion": "0.1.12",
+      "latestDate": "2026-12-25",
+      "latestTitle": "Greater than Alexander 0.1.12: stronger opponents, full rules, clearer orders",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander/devlog/1910203/greater-than-alexander-0112-stronger-opponents-full-rules-clearer-orders",
+      "updateCount": 21
     },
     {
       "slug": "guns-of-the-americas",
@@ -106,20 +106,20 @@
     {
       "slug": "heavens-mandate",
       "gameUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate",
-      "latestVersion": "0.1.6",
-      "latestDate": "2026-12-23",
-      "latestTitle": "Heaven's Mandate 0.1.6: fog of war",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate/devlog/1896866/heavens-mandate-016-fog-of-war",
-      "updateCount": 8
+      "latestVersion": "post-1907845",
+      "latestDate": "2026-12-25",
+      "latestTitle": "Heaven's Mandate: print it and play it on your table",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate/devlog/1907845/heavens-mandate-print-it-and-play-it-on-your-table",
+      "updateCount": 9
     },
     {
       "slug": "infantry-attacks",
       "gameUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks",
-      "latestVersion": "0.2.8",
-      "latestDate": "2026-12-23",
-      "latestTitle": "Infantry Attacks 0.2.8: the computer attacks",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks/devlog/1901702/infantry-attacks-028-the-computer-attacks",
-      "updateCount": 18
+      "latestVersion": "0.2.9",
+      "latestDate": "2026-12-25",
+      "latestTitle": "Infantry Attacks 0.2.9: the campaign from the other side",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks/devlog/1910007/infantry-attacks-029-the-campaign-from-the-other-side",
+      "updateCount": 19
     },
     {
       "slug": "innsmouth-2000",
@@ -142,11 +142,11 @@
     {
       "slug": "kreuzfeuer",
       "gameUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer",
-      "latestVersion": "0.31.2",
-      "latestDate": "2026-12-24",
-      "latestTitle": "Kreuzfeuer 0.31.2: a soundtrack of its own",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1905514/kreuzfeuer-0312-a-soundtrack-of-its-own",
-      "updateCount": 33
+      "latestVersion": "0.32",
+      "latestDate": "2026-12-25",
+      "latestTitle": "Kreuzfeuer 0.32: the land with depth",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1908154/kreuzfeuer-032-the-land-with-depth",
+      "updateCount": 34
     },
     {
       "slug": "lesser-heavens",
@@ -178,11 +178,11 @@
     {
       "slug": "red-blue-dawn-83",
       "gameUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83",
-      "latestVersion": "0.1.9",
-      "latestDate": "2026-12-23",
-      "latestTitle": "Red-Blue Dawn '83 0.1.9",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83/devlog/1899456/red-blue-dawn-83-019",
-      "updateCount": 11
+      "latestVersion": "0.1.10",
+      "latestDate": "2026-12-25",
+      "latestTitle": "Red-Blue Dawn '83 0.1.10",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83/devlog/1910136/red-blue-dawn-83-0110",
+      "updateCount": 12
     },
     {
       "slug": "space-is-the-place",
@@ -196,11 +196,11 @@
     {
       "slug": "takedas-shadow-the-warring-states",
       "gameUrl": "https://conflict-simulations-llc.itch.io/takedas-shadow-the-warring-states",
-      "latestVersion": "0.1.5",
-      "latestDate": "2026-12-22",
-      "latestTitle": "Takeda’s Shadow 0.1.5: a computer that plays to win",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/takedas-shadow-the-warring-states/devlog/1895878/takedas-shadow-015-a-computer-that-plays-to-win",
-      "updateCount": 7
+      "latestVersion": "post-1908649",
+      "latestDate": "2026-12-25",
+      "latestTitle": "Takeda's Shadow: print it and play it on your table",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/takedas-shadow-the-warring-states/devlog/1908649/takedas-shadow-print-it-and-play-it-on-your-table",
+      "updateCount": 9
     },
     {
       "slug": "the-markdown-man",
@@ -209,7 +209,7 @@
       "latestDate": "2026-12-06",
       "latestTitle": "The Markdown Man 0.2.11: Loose Ends",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man/devlog/1837629/the-markdown-man-0211-loose-ends",
-      "updateCount": 15
+      "updateCount": 16
     },
     {
       "slug": "the-mirror-on-the-road-a-soldier-of-the-empire",
@@ -475,11 +475,11 @@
     {
       "slug": "transfer-agreement",
       "gameUrl": "https://conflict-simulations-llc.itch.io/transfer-agreement",
-      "updateCount": 0,
-      "latestVersion": "",
-      "latestDate": "",
-      "latestTitle": "",
-      "latestDevlogUrl": ""
+      "updateCount": 3,
+      "latestVersion": "0.1.2",
+      "latestDate": "2026-12-25",
+      "latestTitle": "The Transfer Agreement 0.1.2: a clearer table",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/transfer-agreement/devlog/1908193/the-transfer-agreement-012-a-clearer-table"
     },
     {
       "slug": "twu-xuzhou-1938",
@@ -489,9 +489,106 @@
       "latestDate": "",
       "latestTitle": "",
       "latestDevlogUrl": ""
+    },
+    {
+      "slug": "twu-aragon-1938",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-aragon-1938",
+      "updateCount": 0,
+      "latestVersion": "",
+      "latestDate": "",
+      "latestTitle": "",
+      "latestDevlogUrl": ""
     }
   ],
   "recentUpdates": [
+    {
+      "slug": "transfer-agreement",
+      "version": "0.1.2",
+      "date": "2026-12-25",
+      "title": "The Transfer Agreement 0.1.2: a clearer table",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/transfer-agreement/devlog/1908193/the-transfer-agreement-012-a-clearer-table",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/transfer-agreement"
+    },
+    {
+      "slug": "takedas-shadow-the-warring-states",
+      "version": "post-1908649",
+      "date": "2026-12-25",
+      "title": "Takeda's Shadow: print it and play it on your table",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/takedas-shadow-the-warring-states/devlog/1908649/takedas-shadow-print-it-and-play-it-on-your-table",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/takedas-shadow-the-warring-states"
+    },
+    {
+      "slug": "takedas-shadow-the-warring-states",
+      "version": "0.1.6",
+      "date": "2026-12-25",
+      "title": "Takeda’s Shadow 0.1.6: a sharper computer, clearer reports",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/takedas-shadow-the-warring-states/devlog/1910157/takedas-shadow-016-a-sharper-computer-clearer-reports",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/takedas-shadow-the-warring-states"
+    },
+    {
+      "slug": "red-blue-dawn-83",
+      "version": "0.1.10",
+      "date": "2026-12-25",
+      "title": "Red-Blue Dawn '83 0.1.10",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83/devlog/1910136/red-blue-dawn-83-0110",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83"
+    },
+    {
+      "slug": "kreuzfeuer",
+      "version": "0.32",
+      "date": "2026-12-25",
+      "title": "Kreuzfeuer 0.32: the land with depth",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1908154/kreuzfeuer-032-the-land-with-depth",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer"
+    },
+    {
+      "slug": "infantry-attacks",
+      "version": "0.2.9",
+      "date": "2026-12-25",
+      "title": "Infantry Attacks 0.2.9: the campaign from the other side",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks/devlog/1910007/infantry-attacks-029-the-campaign-from-the-other-side",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks"
+    },
+    {
+      "slug": "heavens-mandate",
+      "version": "post-1907845",
+      "date": "2026-12-25",
+      "title": "Heaven's Mandate: print it and play it on your table",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate/devlog/1907845/heavens-mandate-print-it-and-play-it-on-your-table",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate"
+    },
+    {
+      "slug": "greater-than-alexander",
+      "version": "0.1.12",
+      "date": "2026-12-25",
+      "title": "Greater than Alexander 0.1.12: stronger opponents, full rules, clearer orders",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander/devlog/1910203/greater-than-alexander-0112-stronger-opponents-full-rules-clearer-orders",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander"
+    },
+    {
+      "slug": "garibaldis-way",
+      "version": "0.1.8",
+      "date": "2026-12-25",
+      "title": "0.1.8: the Confederate computer builds",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way/devlog/1909945/018-the-confederate-computer-builds",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way"
+    },
+    {
+      "slug": "antigonos-lord-of-asia",
+      "version": "post-1908593",
+      "date": "2026-12-25",
+      "title": "Antigonos: print it and play it on your table",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia/devlog/1908593/antigonos-print-it-and-play-it-on-your-table",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia"
+    },
+    {
+      "slug": "antigonos-lord-of-asia",
+      "version": "0.1.7",
+      "date": "2026-12-25",
+      "title": "Antigonos 0.1.7: stronger opponents, full rules, a readable order panel",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia/devlog/1910331/antigonos-017-stronger-opponents-full-rules-a-readable-order-panel",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia"
+    },
     {
       "slug": "twu-russo-japanese",
       "version": "0.1.5",
@@ -555,6 +652,14 @@
       "title": "Trierarchs 0.1.6: the enemy admiral learns to wait",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog/1902855/trierarchs-016-the-enemy-admiral-learns-to-wait",
       "gameUrl": "https://conflict-simulations-llc.itch.io/triremes"
+    },
+    {
+      "slug": "transfer-agreement",
+      "version": "0.1.1",
+      "date": "2026-12-24",
+      "title": "The Transfer Agreement 0.1.1: more records name their documents",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/transfer-agreement/devlog/1902765/the-transfer-agreement-011-more-records-name-their-documents",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/transfer-agreement"
     },
     {
       "slug": "the-world-undone",
@@ -691,6 +796,14 @@
       "title": "Trierarchs 0.1.5",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog/1899443/trierarchs-015",
       "gameUrl": "https://conflict-simulations-llc.itch.io/triremes"
+    },
+    {
+      "slug": "transfer-agreement",
+      "version": "post-1900819",
+      "date": "2026-12-23",
+      "title": "The Transfer Agreement is in Early Access",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/transfer-agreement/devlog/1900819/the-transfer-agreement-is-in-early-access",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/transfer-agreement"
     },
     {
       "slug": "the-world-undone",
@@ -1347,110 +1460,6 @@
       "title": "Frog Tribulations enters Early Access",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/frog-tribulations/devlog/1866302/frog-tribulations-enters-early-access",
       "gameUrl": "https://conflict-simulations-llc.itch.io/frog-tribulations"
-    },
-    {
-      "slug": "for-pay-and-cause",
-      "version": "post-1865345",
-      "date": "2026-12-15",
-      "title": "For Pay and Cause enters Early Access",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/for-pay-and-cause/devlog/1865345/for-pay-and-cause-enters-early-access",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/for-pay-and-cause"
-    },
-    {
-      "slug": "emu-war",
-      "version": "post-1866100",
-      "date": "2026-12-15",
-      "title": "The Emu War enters Early Access",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/emu-war/devlog/1866100/the-emu-war-enters-early-access",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/emu-war"
-    },
-    {
-      "slug": "defenestration",
-      "version": "0.1.0",
-      "date": "2026-12-15",
-      "title": "Defenestration 0.1.0: Early Access opens",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/defenestration/devlog/1866887/defenestration-010-early-access-opens",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/defenestration"
-    },
-    {
-      "slug": "auftragstaktik",
-      "version": "0.1.6",
-      "date": "2026-12-15",
-      "title": "Auftragstaktik 0.1.6: six new battles and straighter orders",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik/devlog/1866256/auftragstaktik-016-six-new-battles-and-straighter-orders",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik"
-    },
-    {
-      "slug": "amfiog",
-      "version": "0.1.0",
-      "date": "2026-12-15",
-      "title": "A Mighty Fortress Is Our God 0.1.0: Early Access",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/amfiog/devlog/1867443/a-mighty-fortress-is-our-god-010-early-access",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/amfiog"
-    },
-    {
-      "slug": "the-war-against-russia",
-      "version": "0.1.2",
-      "date": "2026-12-14",
-      "title": "The War Against Russia 0.1.2: Three More Theaters, and Every Battle Opens on Your Army",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-war-against-russia/devlog/1863120/the-war-against-russia-012-three-more-theaters-and-every-battle-opens-on-your-army",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/the-war-against-russia"
-    },
-    {
-      "slug": "the-mirror-on-the-road-a-soldier-of-the-empire",
-      "version": "0.1.3",
-      "date": "2026-12-14",
-      "title": "The Mirror on the Road 0.1.3: a new look for the table",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-mirror-on-the-road-a-soldier-of-the-empire/devlog/1862195/the-mirror-on-the-road-013-a-new-look-for-the-table",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/the-mirror-on-the-road-a-soldier-of-the-empire"
-    },
-    {
-      "slug": "red-blue-dawn-83",
-      "version": "0.1.6",
-      "date": "2026-12-14",
-      "title": "Red-Blue Dawn '83 0.1.6: a new look",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83/devlog/1864314/red-blue-dawn-83-016-a-new-look",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/red-blue-dawn-83"
-    },
-    {
-      "slug": "men-and-magic",
-      "version": "0.1.32",
-      "date": "2026-12-14",
-      "title": "Men and Magic 0.1.32: a new look",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/men-and-magic/devlog/1862144/men-and-magic-0132-a-new-look",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/men-and-magic"
-    },
-    {
-      "slug": "greater-than-alexander",
-      "version": "0.1.9",
-      "date": "2026-12-14",
-      "title": "Greater than Alexander 0.1.9: the rules, inside the game",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander/devlog/1863135/greater-than-alexander-019-the-rules-inside-the-game",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander"
-    },
-    {
-      "slug": "funeral-games",
-      "version": "0.1.4",
-      "date": "2026-12-14",
-      "title": "Funeral Games 0.1.4: two players, at one screen or by email",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/funeral-games/devlog/1861875/funeral-games-014-two-players-at-one-screen-or-by-email",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/funeral-games"
-    },
-    {
-      "slug": "auftragstaktik",
-      "version": "0.1.5",
-      "date": "2026-12-14",
-      "title": "Auftragstaktik 0.1.5: clear objectives in all 25 battles",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik/devlog/1865397/auftragstaktik-015-clear-objectives-in-all-25-battles",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik"
-    },
-    {
-      "slug": "auftragstaktik",
-      "version": "0.1.4",
-      "date": "2026-12-14",
-      "title": "Auftragstaktik 0.1.4: playtest fixes, right-click orders and a Rules key",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik/devlog/1865065/auftragstaktik-014-playtest-fixes-right-click-orders-and-a-rules-key",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik"
     }
   ]
 }
