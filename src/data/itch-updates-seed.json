@@ -2,7 +2,7 @@
   "generatedAt": "2026-12-28",
   "publisherUrl": "https://conflict-simulations-llc.itch.io",
   "gameCount": 69,
-  "updateCount": 956,
+  "updateCount": 986,
   "games": [
     {
       "slug": "antigonos-lord-of-asia",
@@ -11,7 +11,7 @@
       "latestDate": "2026-12-27",
       "latestTitle": "Antigonos 0.1.10: following a battle from the map",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia/devlog/1918463/antigonos-0110-following-a-battle-from-the-map",
-      "updateCount": 25,
+      "updateCount": 26,
       "name": "Antigonos: Lord of Asia"
     },
     {
@@ -41,7 +41,7 @@
       "latestDate": "2026-12-26",
       "latestTitle": "Earth as Their Memorial: the Peloponnesian War on your table",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog/1913754/earth-as-their-memorial-the-peloponnesian-war-on-your-table",
-      "updateCount": 28,
+      "updateCount": 29,
       "name": "Earth as Their Memorial"
     },
     {
@@ -51,7 +51,7 @@
       "latestDate": "2026-11-30",
       "latestTitle": "Field Division 0.2.4: The Division Mark at Taskbar Size",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/field-division/devlog/1820567/field-division-024-the-division-mark-at-taskbar-size",
-      "updateCount": 22,
+      "updateCount": 23,
       "name": "Field Division"
     },
     {
@@ -61,17 +61,17 @@
       "latestDate": "2026-12-27",
       "latestTitle": "Funeral Games 0.1.12: what you can hold through winter",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/funeral-games/devlog/1919036/funeral-games-0112-what-you-can-hold-through-winter",
-      "updateCount": 20,
+      "updateCount": 22,
       "name": "Funeral Games"
     },
     {
       "slug": "garibaldis-way",
       "gameUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way",
-      "latestVersion": "post-1918350",
-      "latestDate": "2026-12-27",
-      "latestTitle": "Garibaldi’s Way: control markers for the print and play set",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way/devlog/1918350/garibaldis-way-control-markers-for-the-print-and-play-set",
-      "updateCount": 29,
+      "latestVersion": "0.1.14",
+      "latestDate": "2026-12-28",
+      "latestTitle": "Garibaldi's Way 0.1.14: find your army on the whole map",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way/devlog/1925795/garibaldis-way-0114-find-your-army-on-the-whole-map",
+      "updateCount": 33,
       "name": "Garibaldi's Way"
     },
     {
@@ -157,11 +157,11 @@
     {
       "slug": "kreuzfeuer",
       "gameUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer",
-      "latestVersion": "0.40.0",
+      "latestVersion": "0.41.0",
       "latestDate": "2026-12-28",
-      "latestTitle": "Kreuzfeuer 0.40.0: the names on the paper",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1924890/kreuzfeuer-0400-the-names-on-the-paper",
-      "updateCount": 47,
+      "latestTitle": "Kreuzfeuer 0.41.0: the small things, mended",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1926129/kreuzfeuer-0410-the-small-things-mended",
+      "updateCount": 48,
       "name": "Kreuzfeuer"
     },
     {
@@ -231,7 +231,7 @@
       "latestDate": "2026-12-06",
       "latestTitle": "The Markdown Man 0.2.11: Loose Ends",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man/devlog/1837629/the-markdown-man-0211-loose-ends",
-      "updateCount": 22,
+      "updateCount": 23,
       "name": "The Markdown Man"
     },
     {
@@ -247,11 +247,11 @@
     {
       "slug": "the-war-against-russia",
       "gameUrl": "https://conflict-simulations-llc.itch.io/the-war-against-russia",
-      "latestVersion": "0.1.8",
-      "latestDate": "2026-12-27",
-      "latestTitle": "The War Against Russia 0.1.8: prepare the guns at Flagstaff",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-war-against-russia/devlog/1919114/the-war-against-russia-018-prepare-the-guns-at-flagstaff",
-      "updateCount": 12,
+      "latestVersion": "0.1.9",
+      "latestDate": "2026-12-28",
+      "latestTitle": "The War Against Russia 0.1.9: find your unit, and a computer that marches",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-war-against-russia/devlog/1925705/the-war-against-russia-019-find-your-unit-and-a-computer-that-marches",
+      "updateCount": 13,
       "name": "The War Against Russia"
     },
     {
@@ -267,11 +267,11 @@
     {
       "slug": "triremes",
       "gameUrl": "https://conflict-simulations-llc.itch.io/triremes",
-      "latestVersion": "post-1918410",
-      "latestDate": "2026-12-27",
-      "latestTitle": "Trierarchs: a Minute marker for the print and play set",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog/1918410/trierarchs-a-minute-marker-for-the-print-and-play-set",
-      "updateCount": 15,
+      "latestVersion": "0.1.11",
+      "latestDate": "2026-12-28",
+      "latestTitle": "Trierarchs 0.1.11: find your squadron on the whole chart",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog/1925570/trierarchs-0111-find-your-squadron-on-the-whole-chart",
+      "updateCount": 16,
       "name": "Trierarchs"
     },
     {
@@ -307,11 +307,11 @@
     {
       "slug": "violent-schoolmaster-tactical-series",
       "gameUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series",
-      "latestVersion": "post-1918506",
-      "latestDate": "2026-12-27",
-      "latestTitle": "Violent Schoolmaster: a Turn marker for the print and play set",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series/devlog/1918506/violent-schoolmaster-a-turn-marker-for-the-print-and-play-set",
-      "updateCount": 12,
+      "latestVersion": "0.2.7",
+      "latestDate": "2026-12-28",
+      "latestTitle": "Violent Schoolmaster 0.2.7: follow every clash",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series/devlog/1925716/violent-schoolmaster-027-follow-every-clash",
+      "updateCount": 13,
       "name": "Violent Schoolmaster Tactical Series"
     },
     {
@@ -337,11 +337,11 @@
     {
       "slug": "auftragstaktik",
       "gameUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik",
-      "latestVersion": "0.4.6",
+      "latestVersion": "0.4.7",
       "latestDate": "2026-12-28",
-      "latestTitle": "Auftragstaktik 0.4.6: the soldiers move",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik/devlog/1923471/auftragstaktik-046-the-soldiers-move",
-      "updateCount": 39,
+      "latestTitle": "Auftragstaktik 0.4.7: After the volley",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik/devlog/1926611/auftragstaktik-047-after-the-volley",
+      "updateCount": 43,
       "name": "Auftragstaktik"
     },
     {
@@ -377,7 +377,7 @@
     {
       "slug": "2022-ukraine",
       "gameUrl": "https://conflict-simulations-llc.itch.io/2022-ukraine",
-      "updateCount": 11,
+      "updateCount": 14,
       "latestVersion": "post-1918268",
       "latestDate": "2026-12-27",
       "latestTitle": "2022: Ukraine: control markers for the print and play set",
@@ -497,7 +497,7 @@
     {
       "slug": "with-the-hammer",
       "gameUrl": "https://conflict-simulations-llc.itch.io/with-the-hammer",
-      "updateCount": 4,
+      "updateCount": 5,
       "latestVersion": "post-1907619",
       "latestDate": "2026-12-25",
       "latestTitle": "With the Hammer: the board game to print and play",
@@ -597,7 +597,7 @@
     {
       "slug": "great-battles-of-the-age-of-reason",
       "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason",
-      "updateCount": 13,
+      "updateCount": 21,
       "latestVersion": "post-1924839",
       "latestDate": "2026-12-28",
       "latestTitle": "Age of Reason: all fifty-two battles on paper",
@@ -697,6 +697,14 @@
   ],
   "recentUpdates": [
     {
+      "slug": "violent-schoolmaster-tactical-series",
+      "version": "0.2.7",
+      "date": "2026-12-28",
+      "title": "Violent Schoolmaster 0.2.7: follow every clash",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series/devlog/1925716/violent-schoolmaster-027-follow-every-clash",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series"
+    },
+    {
       "slug": "twu-russo-japanese",
       "version": "0.1.9",
       "date": "2026-12-28",
@@ -745,12 +753,36 @@
       "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1870"
     },
     {
+      "slug": "triremes",
+      "version": "0.1.11",
+      "date": "2026-12-28",
+      "title": "Trierarchs 0.1.11: find your squadron on the whole chart",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog/1925570/trierarchs-0111-find-your-squadron-on-the-whole-chart",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/triremes"
+    },
+    {
+      "slug": "the-war-against-russia",
+      "version": "0.1.9",
+      "date": "2026-12-28",
+      "title": "The War Against Russia 0.1.9: find your unit, and a computer that marches",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-war-against-russia/devlog/1925705/the-war-against-russia-019-find-your-unit-and-a-computer-that-marches",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-war-against-russia"
+    },
+    {
       "slug": "tet-1968",
       "version": "post-1923426",
       "date": "2026-12-28",
       "title": "The first build of Tet 1968",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/tet-1968/devlog/1923426/the-first-build-of-tet-1968",
       "gameUrl": "https://conflict-simulations-llc.itch.io/tet-1968"
+    },
+    {
+      "slug": "kreuzfeuer",
+      "version": "0.41.0",
+      "date": "2026-12-28",
+      "title": "Kreuzfeuer 0.41.0: the small things, mended",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1926129/kreuzfeuer-0410-the-small-things-mended",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer"
     },
     {
       "slug": "kreuzfeuer",
@@ -818,6 +850,14 @@
     },
     {
       "slug": "great-battles-of-the-age-of-reason",
+      "version": "0.3.4",
+      "date": "2026-12-28",
+      "title": "Age of Reason 0.3.4: the line in motion",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason/devlog/1926249/age-of-reason-034-the-line-in-motion",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason"
+    },
+    {
+      "slug": "great-battles-of-the-age-of-reason",
       "version": "0.3.3",
       "date": "2026-12-28",
       "title": "Age of Reason 0.3.3: strengths in plain sight",
@@ -831,6 +871,22 @@
       "title": "Age of Reason 0.3.2: every regiment by its name",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason/devlog/1924305/age-of-reason-032-every-regiment-by-its-name",
       "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason"
+    },
+    {
+      "slug": "garibaldis-way",
+      "version": "0.1.14",
+      "date": "2026-12-28",
+      "title": "Garibaldi's Way 0.1.14: find your army on the whole map",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way/devlog/1925795/garibaldis-way-0114-find-your-army-on-the-whole-map",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way"
+    },
+    {
+      "slug": "auftragstaktik",
+      "version": "0.4.7",
+      "date": "2026-12-28",
+      "title": "Auftragstaktik 0.4.7: After the volley",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik/devlog/1926611/auftragstaktik-047-after-the-volley",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik"
     },
     {
       "slug": "auftragstaktik",
@@ -1599,62 +1655,6 @@
       "title": "Guns of the Americas 0.1.10: guarding the capitals",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/guns-of-the-americas/devlog/1918592/guns-of-the-americas-0110-guarding-the-capitals",
       "gameUrl": "https://conflict-simulations-llc.itch.io/guns-of-the-americas"
-    },
-    {
-      "slug": "guns-of-the-americas",
-      "version": "0.1.9",
-      "date": "2026-12-27",
-      "title": "Guns of the Americas 0.1.9: choose your starting army",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/guns-of-the-americas/devlog/1917988/guns-of-the-americas-019-choose-your-starting-army",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/guns-of-the-americas"
-    },
-    {
-      "slug": "guns-of-the-americas",
-      "version": "0.1.8",
-      "date": "2026-12-27",
-      "title": "Guns of the Americas 0.1.8: who holds which city",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/guns-of-the-americas/devlog/1917725/guns-of-the-americas-018-who-holds-which-city",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/guns-of-the-americas"
-    },
-    {
-      "slug": "greater-than-alexander",
-      "version": "0.1.15",
-      "date": "2026-12-27",
-      "title": "Greater Than Alexander 0.1.15: the winter payroll",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander/devlog/1918489/greater-than-alexander-0115-the-winter-payroll",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander"
-    },
-    {
-      "slug": "greater-than-alexander",
-      "version": "0.1.14",
-      "date": "2026-12-27",
-      "title": "Greater than Alexander 0.1.14: your claim on the map",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander/devlog/1917929/greater-than-alexander-0114-your-claim-on-the-map",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander"
-    },
-    {
-      "slug": "great-battles-of-ww2",
-      "version": "post-1918572",
-      "date": "2026-12-27",
-      "title": "Great Battles of WW2: more markers for the print and play set",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1918572/great-battles-of-ww2-more-markers-for-the-print-and-play-set",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2"
-    },
-    {
-      "slug": "great-battles-of-ww2",
-      "version": "1.0.11",
-      "date": "2026-12-27",
-      "title": "Great Battles of WW2 1.0.11: what each hex at Sedan is worth",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1919342/great-battles-of-ww2-1011-what-each-hex-at-sedan-is-worth",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2"
-    },
-    {
-      "slug": "great-battles-of-ww2",
-      "version": "1.0.10",
-      "date": "2026-12-27",
-      "title": "Great Battles of WW2 1.0.10: who holds the victory hexes",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1918386/great-battles-of-ww2-1010-who-holds-the-victory-hexes",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2"
     }
   ]
 }
