@@ -251,6 +251,27 @@ hr {
   border-left: 0;
 }
 
+@media (max-width: 1270px) {
+  .spi-nav a {
+    padding-inline: 6px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 1095px) {
+  .spi-navbar__inner {
+    flex-wrap: wrap;
+    row-gap: 8px;
+  }
+
+  .spi-nav {
+    flex-basis: 100%;
+    margin-left: 0;
+    padding-top: 6px;
+    border-top: 1px solid var(--spi-hairline-soft);
+  }
+}
+
 .spi-nav a:hover {
   background-color: var(--spi-screen);
   color: var(--spi-ink);

@@ -65,6 +65,7 @@ export const navGroups: NavGroup[] = [
     label: 'Projects',
     items: [
       { href: 'https://lerugray.github.io/the-elect/', label: 'The Elect' },
+      { href: '/bay-of-pigs/', label: 'Bay of Pigs (free wargame)' },
       { href: '/auftragstaktik', label: 'Auftragstaktik' },
       { href: '/conflict-simulations-llc/veridian-contraption', label: 'Veridian Contraption' },
     ],
