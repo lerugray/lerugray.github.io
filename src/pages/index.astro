@@ -13,6 +13,7 @@ import {
   projects,
   seedMeta,
   studioDispatch,
+  studioDispatchIsCurrent,
   tools,
   writingEntries,
 } from '@/data/site-data';
@@ -167,19 +168,21 @@ const topCovers = flagshipGamesWithCovers.slice(0, 6);
           </p>
 
           <div class="spi-case__body">
-            <aside class="spi-dispatch-box" aria-label="Weekly Studio Dispatch">
-              <div class="spi-dispatch-box__top">
-                <span class="spi-counter-stamp">WEEKLY DISPATCH</span>
-                <span class="spi-dispatch-box__meta">
-                  {studioDispatch.periodStart} to {studioDispatch.periodEnd} | Hammerstein-7B ($0/mo)
-                </span>
-              </div>
-              <p class="spi-dispatch-box__headline">{studioDispatch.headline}</p>
-              <p class="spi-dispatch-box__disclaimer">
-                Optional local Hammerstein-7B studio roundup. Deterministic version records appear
-                below.
-              </p>
-            </aside>
+            {studioDispatchIsCurrent && (
+              <aside class="spi-dispatch-box" aria-label="Weekly Studio Dispatch">
+                <div class="spi-dispatch-box__top">
+                  <span class="spi-counter-stamp">WEEKLY DISPATCH</span>
+                  <span class="spi-dispatch-box__meta">
+                    {studioDispatch.periodStart} to {studioDispatch.periodEnd} | Hammerstein-7B ($0/mo)
+                  </span>
+                </div>
+                <p class="spi-dispatch-box__headline">{studioDispatch.headline}</p>
+                <p class="spi-dispatch-box__disclaimer">
+                  Optional local Hammerstein-7B studio roundup. Deterministic version records appear
+                  below.
+                </p>
+              </aside>
+            )}
 
             <ol class="spi-update-list" aria-label="Newest game devlogs">
               {

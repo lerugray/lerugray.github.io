@@ -6,6 +6,7 @@ import {
   gameCategories,
   seedMeta,
   studioDispatch,
+  studioDispatchIsCurrent,
 } from '@/data/site-data';
 ---
 
@@ -44,56 +45,58 @@ import {
   <main id="main-content" class="spi-main">
     <div class="spi-wrap">
       <!-- [2.1] WEEKLY STUDIO DISPATCH (Hammerstein-7B Ready) -->
-      <section class="spi-case" aria-labelledby="spi-dispatch-head">
-        <div class="spi-case__bar spi-case__bar--teal">
-          <h2 class="spi-case__head" id="spi-dispatch-head">
-            <span class="spi-case__code">[2.1]</span> WEEKLY STUDIO DISPATCH ({
-              studioDispatch.periodStart
-            } TO {studioDispatch.periodEnd})
-          </h2>
-          <span class="spi-counter-stamp">HAMMERSTEIN-7B | $0 API COST</span>
-        </div>
-        <p class="spi-rule-dek">
-          <strong>General Rule:</strong> {studioDispatch.disclaimer}
-        </p>
+      {studioDispatchIsCurrent && (
+        <section class="spi-case" aria-labelledby="spi-dispatch-head">
+          <div class="spi-case__bar spi-case__bar--teal">
+            <h2 class="spi-case__head" id="spi-dispatch-head">
+              <span class="spi-case__code">[2.1]</span> WEEKLY STUDIO DISPATCH ({
+                studioDispatch.periodStart
+              } TO {studioDispatch.periodEnd})
+            </h2>
+            <span class="spi-counter-stamp">HAMMERSTEIN-7B | $0 API COST</span>
+          </div>
+          <p class="spi-rule-dek">
+            <strong>General Rule:</strong> {studioDispatch.disclaimer}
+          </p>
 
-        <div class="spi-case__body">
-          <div class="spi-dispatch-box">
-            <div class="spi-dispatch-box__top">
-              <span class="spi-counter-stamp spi-counter-stamp--deep">VERIFIED AGAINST SEED</span>
-              <span class="spi-dispatch-box__meta">
-                Model: {studioDispatch.model} | {studioDispatch.windowStats.gamesUpdatedInWindow} of{' '}
-                {studioDispatch.windowStats.totalCatalogGames} titles updated
-              </span>
+          <div class="spi-case__body">
+            <div class="spi-dispatch-box">
+              <div class="spi-dispatch-box__top">
+                <span class="spi-counter-stamp spi-counter-stamp--deep">VERIFIED AGAINST SEED</span>
+                <span class="spi-dispatch-box__meta">
+                  Model: {studioDispatch.model} | {studioDispatch.windowStats.gamesUpdatedInWindow} of{' '}
+                  {studioDispatch.windowStats.totalCatalogGames} titles updated
+                </span>
+              </div>
+              <h3 class="spi-subhead">{studioDispatch.headline}</h3>
+              <p class="spi-dispatch-box__summary">{studioDispatch.summary}</p>
             </div>
-            <h3 class="spi-subhead">{studioDispatch.headline}</h3>
-            <p class="spi-dispatch-box__summary">{studioDispatch.summary}</p>
-          </div>
 
-          <div class="spi-highlights-grid" aria-label="Verified weekly highlights">
-            {
-              studioDispatch.highlights.map((hl) => (
-                <article class="spi-highlight-card">
-                  <div class="spi-game-card__meta">
-                    <span class="spi-counter-chip spi-counter-chip--olive">{hl.version}</span>
-                    <span class="spi-mono">{hl.date}</span>
-                  </div>
-                  <h4 class="spi-service-box__title">
-                    <a href={hl.devlogUrl}>{hl.gameTitle}</a>
-                  </h4>
-                  <p class="spi-service-box__desc">{hl.note}</p>
-                </article>
-              ))
-            }
+            <div class="spi-highlights-grid" aria-label="Verified weekly highlights">
+              {
+                studioDispatch.highlights.map((hl) => (
+                  <article class="spi-highlight-card">
+                    <div class="spi-game-card__meta">
+                      <span class="spi-counter-chip spi-counter-chip--olive">{hl.version}</span>
+                      <span class="spi-mono">{hl.date}</span>
+                    </div>
+                    <h4 class="spi-service-box__title">
+                      <a href={hl.devlogUrl}>{hl.gameTitle}</a>
+                    </h4>
+                    <p class="spi-service-box__desc">{hl.note}</p>
+                  </article>
+                ))
+              }
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       <!-- [2.2] FILTERABLE PER-GAME CHANGELOG TABLE -->
       <section class="spi-case spi-section-gap" aria-labelledby="spi-changelog-head" data-filter-root>
         <div class="spi-case__bar">
           <h2 class="spi-case__head" id="spi-changelog-head">
-            <span class="spi-case__code">[2.2]</span> VERIFIED PER-GAME CHANGELOG ({
+            <span class="spi-case__code">[{studioDispatchIsCurrent ? '2.2' : '2.1'}]</span> VERIFIED PER-GAME CHANGELOG ({
               seedMeta.gameCount
             } TITLES / {seedMeta.updateCount} TOTAL DEVLOGS)
           </h2>
@@ -211,7 +214,7 @@ import {
       <section class="spi-case spi-section-gap" aria-labelledby="spi-pipeline-head">
         <div class="spi-case__bar">
           <h2 class="spi-case__head" id="spi-pipeline-head">
-            <span class="spi-case__code">[2.3]</span> ZERO-COST HYBRID SYNC ARCHITECTURE
+            <span class="spi-case__code">[{studioDispatchIsCurrent ? '2.3' : '2.2'}]</span> ZERO-COST HYBRID SYNC ARCHITECTURE
           </h2>
           <span class="spi-counter-stamp spi-counter-stamp--teal">$0 / MONTH</span>
         </div>

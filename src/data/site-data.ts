@@ -5,6 +5,7 @@ export type GameCategory = 'Wargame' | 'Roguelike / CRPG' | '4X / Strategy' | 'C
 
 export interface SeedGame {
   slug: string;
+  name?: string;
   gameUrl: string;
   latestVersion: string;
   latestDate: string;
@@ -239,6 +240,9 @@ export const seedMeta = {
 };
 
 export const studioDispatch = studioDispatchData;
+// A weekly roundup that is more than ten days old quotes old counts, so it steps aside until a new one is drawn.
+export const studioDispatchIsCurrent =
+  Date.parse(itchUpdatesSeed.generatedAt) - Date.parse(studioDispatchData.periodEnd) <= 10 * 86_400_000;
 
 export const catalogGames: CatalogGame[] = itchUpdatesSeed.games.map((g) => {
   const meta = GAME_META[g.slug];
@@ -250,7 +254,7 @@ export const catalogGames: CatalogGame[] = itchUpdatesSeed.games.map((g) => {
     latestDate: g.latestDate ?? '',
     latestTitle,
     latestDevlogUrl: g.latestDevlogUrl ?? '',
-    name: meta?.name ?? humanizeSlug(g.slug),
+    name: meta?.name ?? g.name ?? humanizeSlug(g.slug),
     category: meta?.category ?? 'Wargame',
     flagship: Boolean(meta?.flagship),
     flagshipRank: meta?.flagshipRank ?? 999,

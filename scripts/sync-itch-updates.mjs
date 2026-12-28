@@ -23,11 +23,10 @@ const REPO_ROOT = resolve(__dirname, '..');
 const DEFAULT_SEED_PATH = resolve(REPO_ROOT, 'src/data/itch-updates-seed.json');
 const MAX_RECENT_UPDATES = 120;
 const RETIRED_SLUGS = new Set(['csl-50']);
-// Pages on the publisher profile that are not tracked games (tools, soundtracks, old pages). Any other new slug found on
+// Pages on the publisher profile that are not tracked games (tools, soundtracks). Any other new slug found on
 // the profile is added to the seed automatically, so a newly released game appears without a hand edit.
 const NOT_TRACKED_SLUGS = new Set([
-  'death-of-an-empire', 'zero-page', 'veridian-contraption', 'veridian-contraption-soundtrack', 'veridian-contraption-original-soundtrack',
-  'prigozhins-march-of-justice', 'devforge', 'hammerstein', 'ethical-consumption',
+  'veridian-contraption-soundtrack', 'veridian-contraption-original-soundtrack', 'devforge', 'hammerstein',
 ]);
 
 async function discoverNewGames(seed, timeoutMs) {
@@ -40,6 +39,14 @@ async function discoverNewGames(seed, timeoutMs) {
     const html = await res.text();
     const esc = base.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     const re = new RegExp(`href="${esc}/([a-z0-9-]+)"`, 'g');
+    // The page prints every game's real name; keep it in the seed so no title is guessed from its address.
+    const titles = new Map();
+    const titleRe = new RegExp(`<a[^>]*href="${esc}/([a-z0-9-]+)"[^>]*>([^<]+)</a>`, 'g');
+    for (const m of html.matchAll(titleRe)) titles.set(m[1], decodeXmlEntities(m[2]));
+    for (const game of seed.games) {
+      const title = titles.get(game.slug);
+      if (title) game.name = title;
+    }
     const known = new Set(seed.games.map((g) => g.slug));
     const found = new Set();
     for (const m of html.matchAll(re)) {
@@ -47,7 +54,7 @@ async function discoverNewGames(seed, timeoutMs) {
       if (!known.has(slug) && !NOT_TRACKED_SLUGS.has(slug) && !RETIRED_SLUGS.has(slug)) found.add(slug);
     }
     return [...found].map((slug) => ({
-      slug, gameUrl: `${base}/${slug}`, updateCount: 0,
+      slug, name: titles.get(slug), gameUrl: `${base}/${slug}`, updateCount: 0,
     }));
   } catch {
     return [];
@@ -64,7 +71,7 @@ function parseArgs(argv) {
     slug: null,
     fixturePath: null,
     timeoutMs: 12000,
-    concurrency: 4,
+    concurrency: 1,
     limit: null,
     quiet: false,
   };
@@ -348,7 +355,8 @@ async function fetchGameFeed(game, timeoutMs) {
       },
     });
     if (!res.ok) {
-      return { ok: false, status: res.status, entries: [], feedUrl };
+      const retryAfterMs = Number(res.headers.get('retry-after')) * 1000 || 0;
+      return { ok: false, status: res.status, retryAfterMs, entries: [], feedUrl };
     }
     const xml = await res.text();
     const entries = parseFeedXml(xml, game);
@@ -364,6 +372,20 @@ async function fetchGameFeed(game, timeoutMs) {
   } finally {
     clearTimeout(timer);
   }
+}
+
+const pause = (ms) => new Promise((done) => setTimeout(done, ms));
+
+// itch.io answers 429 when the feeds are read too quickly. Wait as long as it asks (or longer each time) and go back for
+// the same title, so that a throttled game is not left out of the day's refresh.
+async function fetchGameFeedPatiently(game, timeoutMs) {
+  await pause(600);
+  let result = await fetchGameFeed(game, timeoutMs);
+  for (let attempt = 1; attempt <= 4 && !result.ok && (result.status === 429 || result.status === 0); attempt += 1) {
+    await pause(Math.min(Math.max(result.retryAfterMs ?? 0, attempt * 15_000), 90_000));
+    result = await fetchGameFeed(game, timeoutMs);
+  }
+  return result;
 }
 
 async function runPool(items, concurrency, worker) {
@@ -385,7 +407,8 @@ async function runPool(items, concurrency, worker) {
 
 async function main() {
   const opts = parseArgs(process.argv.slice(2));
-  const seed = JSON.parse(readFileSync(opts.seedPath, 'utf8'));
+  const serializedBefore = readFileSync(opts.seedPath, 'utf8');
+  const seed = JSON.parse(serializedBefore);
   if (!opts.slug && !opts.fixturePath) {
     const added = await discoverNewGames(seed, opts.timeoutMs);
     for (const g of added) {
@@ -421,7 +444,7 @@ async function main() {
     }
   } else {
     const outcomes = await runPool(targetGames, opts.concurrency, async (game) => {
-      const result = await fetchGameFeed(game, opts.timeoutMs);
+      const result = await fetchGameFeedPatiently(game, opts.timeoutMs);
       if (result.ok) {
         okCount += 1;
         fetchedBySlug.set(game.slug, result.entries);
@@ -446,7 +469,6 @@ async function main() {
   }
 
   const { newlyAddedCount, nextSeed } = mergeFeedEntries(seed, fetchedBySlug);
-  const serializedBefore = `${JSON.stringify(seed, null, 2)}\n`;
   const serializedAfter = `${JSON.stringify(nextSeed, null, 2)}\n`;
   const changed = serializedBefore !== serializedAfter;
 
