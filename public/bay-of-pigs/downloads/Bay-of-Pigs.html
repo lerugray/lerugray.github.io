@@ -466,7 +466,7 @@ function nextTurn(s){
  s.queue=pubShuffle(s,[0,1,0,1,0,1])
  s.summary=sides[active(s)]+" has the first order."
  s.played=[false,false]
- s.air=light(s)
+ s.air=light(s)&&!(s.turn===2&&s.news.some(([n,alt])=>n===0&&alt))
  s.bonus=['','']
  for(const u of s.units){u.used=false;u.hit=false}
  for(let side of [0,1])if(s.on&&s.hands[side].length<3&&s.decks[side].length)s.hands[side].push(s.decks[side].pop())
