@@ -344,9 +344,9 @@ export const cslSiteDossiers = [
   {
     title: 'Devforge',
     href: '/devforge',
-    price: '$9',
-    format: 'Windows desktop',
-    desc: 'A game dev terminal that knows your project cold.',
+    price: 'Archived',
+    format: 'Windows / macOS',
+    desc: 'Discontinued game development environment. Existing buyers retain access.',
   },
   {
     title: 'Veridian Contraption',
@@ -422,7 +422,7 @@ export const cslSiteDossiers = [
 
 export const founderProfile = {
   name: 'Ray Weiss',
-  role: 'Brooklyn wargame designer, running four businesses.',
+  role: 'Brooklyn wargame designer and publisher.',
   location: 'Brooklyn, NY',
   coordinates: '40°41′N',
   email: 'rweiss@consimsltd.com',
@@ -620,10 +620,10 @@ export const businesses = [
     desc: `Brooklyn wargame publishing. Around thirty board titles, ${itchUpdatesSeed.gameCount} active digital titles tracked on itch.io, three CSR nominations, and one SCS release through Multi-Man Publishing.`,
   },
   {
-    since: '2025—',
+    since: '2025–2027',
     title: 'Devforge',
     href: '/devforge',
-    desc: "Game-development companion for Claude Code. Built for people who don't touch git.",
+    desc: 'Archived game development environment. I now use GeneralStaff.',
   },
   {
     since: '2026—',
