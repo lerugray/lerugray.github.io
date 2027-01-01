@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-01",
   "publisherUrl": "https://conflict-simulations-llc.itch.io",
-  "gameCount": 76,
-  "updateCount": 1280,
+  "gameCount": 79,
+  "updateCount": 1313,
   "games": [
     {
       "slug": "antigonos-lord-of-asia",
@@ -41,7 +41,7 @@
       "latestDate": "2026-12-26",
       "latestTitle": "Earth as Their Memorial: the Peloponnesian War on your table",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/earth-as-their-memorial/devlog/1913754/earth-as-their-memorial-the-peloponnesian-war-on-your-table",
-      "updateCount": 32,
+      "updateCount": 33,
       "name": "Earth as Their Memorial"
     },
     {
@@ -51,7 +51,7 @@
       "latestDate": "2026-11-30",
       "latestTitle": "Field Division 0.2.4: The Division Mark at Taskbar Size",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/field-division/devlog/1820567/field-division-024-the-division-mark-at-taskbar-size",
-      "updateCount": 26,
+      "updateCount": 27,
       "name": "Field Division"
     },
     {
@@ -101,7 +101,7 @@
       "latestDate": "2026-12-27",
       "latestTitle": "Greater Than Alexander 0.1.15: the winter payroll",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/greater-than-alexander/devlog/1918489/greater-than-alexander-0115-the-winter-payroll",
-      "updateCount": 31,
+      "updateCount": 32,
       "name": "Greater than Alexander"
     },
     {
@@ -231,7 +231,7 @@
       "latestDate": "2026-12-06",
       "latestTitle": "The Markdown Man 0.2.11: Loose Ends",
       "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-markdown-man/devlog/1837629/the-markdown-man-0211-loose-ends",
-      "updateCount": 26,
+      "updateCount": 27,
       "name": "The Markdown Man"
     },
     {
@@ -257,11 +257,11 @@
     {
       "slug": "the-world-undone",
       "gameUrl": "https://conflict-simulations-llc.itch.io/the-world-undone",
-      "latestVersion": "0.2.3",
-      "latestDate": "2026-12-29",
-      "latestTitle": "East Front 0.2.3: Hard is hard now",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-world-undone/devlog/1931388/east-front-023-hard-is-hard-now",
-      "updateCount": 36,
+      "latestVersion": "0.2.4",
+      "latestDate": "2027-01-01",
+      "latestTitle": "East Front 0.2.4: the last page says why you won",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-world-undone/devlog/1952104/east-front-024-the-last-page-says-why-you-won",
+      "updateCount": 37,
       "name": "The World Undone: East Front Trilogy, Deluxe Digital"
     },
     {
@@ -307,11 +307,11 @@
     {
       "slug": "violent-schoolmaster-tactical-series",
       "gameUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series",
-      "latestVersion": "0.2.8",
-      "latestDate": "2026-12-29",
-      "latestTitle": "Violent Schoolmaster 0.2.8: archers with a clear lane",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series/devlog/1932581/violent-schoolmaster-028-archers-with-a-clear-lane",
-      "updateCount": 14,
+      "latestVersion": "0.2.9",
+      "latestDate": "2027-01-01",
+      "latestTitle": "Violent Schoolmaster 0.2.9: stop at every fight",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series/devlog/1947883/violent-schoolmaster-029-stop-at-every-fight",
+      "updateCount": 15,
       "name": "Violent Schoolmaster Tactical Series"
     },
     {
@@ -337,11 +337,11 @@
     {
       "slug": "auftragstaktik",
       "gameUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik",
-      "latestVersion": "post-1943802",
-      "latestDate": "2026-12-31",
-      "latestTitle": "Auftragstaktik: all 61 battles on paper",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik/devlog/1943802/auftragstaktik-all-61-battles-on-paper",
-      "updateCount": 63,
+      "latestVersion": "0.4.23",
+      "latestDate": "2027-01-01",
+      "latestTitle": "Auftragstaktik 0.4.23: a better 3D field",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik/devlog/1952485/auftragstaktik-0423-a-better-3d-field",
+      "updateCount": 70,
       "name": "Auftragstaktik"
     },
     {
@@ -597,17 +597,17 @@
     {
       "slug": "great-battles-of-the-age-of-reason",
       "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason",
-      "updateCount": 50,
-      "latestVersion": "0.4.7",
-      "latestDate": "2026-12-31",
-      "latestTitle": "Age of Reason 0.4.7: bigger text",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason/devlog/1944318/age-of-reason-047-bigger-text",
+      "updateCount": 53,
+      "latestVersion": "0.5.1",
+      "latestDate": "2027-01-01",
+      "latestTitle": "Age of Reason 0.5.1: better smoke, woods and grain",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason/devlog/1952282/age-of-reason-051-better-smoke-woods-and-grain",
       "name": "Great Battles of the Age of Reason"
     },
     {
       "slug": "the-16-days",
       "gameUrl": "https://conflict-simulations-llc.itch.io/the-16-days",
-      "updateCount": 10,
+      "updateCount": 12,
       "latestVersion": "post-1917767",
       "latestDate": "2026-12-27",
       "latestTitle": "The 16 Days: enough control markers for the table",
@@ -718,11 +718,11 @@
       "slug": "before-the-leaves-fall",
       "name": "Before the Leaves Fall",
       "gameUrl": "https://conflict-simulations-llc.itch.io/before-the-leaves-fall",
-      "updateCount": 5,
-      "latestVersion": "0.13.0",
-      "latestDate": "2026-12-31",
-      "latestTitle": "Before the Leaves Fall 0.13.0: Hard plays for the score",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/before-the-leaves-fall/devlog/1946325/before-the-leaves-fall-0130-hard-plays-for-the-score"
+      "updateCount": 10,
+      "latestVersion": "post-1950070",
+      "latestDate": "2027-01-01",
+      "latestTitle": "Print and play: the rest of the war on your table",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/before-the-leaves-fall/devlog/1950070/print-and-play-the-rest-of-the-war-on-your-table"
     },
     {
       "slug": "the-winter-war",
@@ -758,14 +758,236 @@
       "slug": "great-battles-of-pike-and-shot",
       "name": "Great Battles of Pike and Shot",
       "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-pike-and-shot",
+      "updateCount": 4,
+      "latestVersion": "0.12.0",
+      "latestDate": "2027-01-01",
+      "latestTitle": "Great Battles of Pike and Shot 0.12.0: three campaigns and replays you can share",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-pike-and-shot/devlog/1951854/great-battles-of-pike-and-shot-0120-three-campaigns-and-replays-you-can-share"
+    },
+    {
+      "slug": "the-lone-and-level-sands",
+      "name": "The Lone and Level Sands",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-lone-and-level-sands",
+      "updateCount": 4,
+      "latestVersion": "post-1949930",
+      "latestDate": "2027-01-01",
+      "latestTitle": "Print and play: the desert war on your table",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-lone-and-level-sands/devlog/1949930/print-and-play-the-desert-war-on-your-table"
+    },
+    {
+      "slug": "great-battles-from-the-age-of-napoleon",
+      "name": "Great Battles from the Age of Napoleon",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-from-the-age-of-napoleon",
       "updateCount": 3,
-      "latestVersion": "post-1944966",
-      "latestDate": "2026-12-31",
-      "latestTitle": "Pike and Shot: all 61 battles on paper",
-      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-pike-and-shot/devlog/1944966/pike-and-shot-all-61-battles-on-paper"
+      "latestVersion": "post-1949782",
+      "latestDate": "2027-01-01",
+      "latestTitle": "Great Battles from the Age of Napoleon enters Early Access",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-from-the-age-of-napoleon/devlog/1949782/great-battles-from-the-age-of-napoleon-enters-early-access"
+    },
+    {
+      "slug": "the-french-and-indian-war",
+      "name": "The French and Indian War",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-french-and-indian-war",
+      "updateCount": 2,
+      "latestVersion": "post-1949954",
+      "latestDate": "2027-01-01",
+      "latestTitle": "The French and Indian War enters Early Access",
+      "latestDevlogUrl": "https://conflict-simulations-llc.itch.io/the-french-and-indian-war/devlog/1949954/the-french-and-indian-war-enters-early-access"
     }
   ],
   "recentUpdates": [
+    {
+      "slug": "violent-schoolmaster-tactical-series",
+      "version": "0.2.9",
+      "date": "2027-01-01",
+      "title": "Violent Schoolmaster 0.2.9: stop at every fight",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series/devlog/1947883/violent-schoolmaster-029-stop-at-every-fight",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series"
+    },
+    {
+      "slug": "the-world-undone",
+      "version": "0.2.4",
+      "date": "2027-01-01",
+      "title": "East Front 0.2.4: the last page says why you won",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-world-undone/devlog/1952104/east-front-024-the-last-page-says-why-you-won",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-world-undone"
+    },
+    {
+      "slug": "the-lone-and-level-sands",
+      "version": "post-1949930",
+      "date": "2027-01-01",
+      "title": "Print and play: the desert war on your table",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-lone-and-level-sands/devlog/1949930/print-and-play-the-desert-war-on-your-table",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-lone-and-level-sands"
+    },
+    {
+      "slug": "the-lone-and-level-sands",
+      "version": "post-1949861",
+      "date": "2027-01-01",
+      "title": "The Lone and Level Sands enters Early Access",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-lone-and-level-sands/devlog/1949861/the-lone-and-level-sands-enters-early-access",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-lone-and-level-sands"
+    },
+    {
+      "slug": "the-lone-and-level-sands",
+      "version": "0.10.0",
+      "date": "2027-01-01",
+      "title": "The Lone and Level Sands 0.10.0: the whole war",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-lone-and-level-sands/devlog/1951749/the-lone-and-level-sands-0100-the-whole-war",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-lone-and-level-sands"
+    },
+    {
+      "slug": "the-lone-and-level-sands",
+      "version": "0.9.0",
+      "date": "2027-01-01",
+      "title": "The Lone and Level Sands 0.9.0: Tunisia",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-lone-and-level-sands/devlog/1950110/the-lone-and-level-sands-090-tunisia",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-lone-and-level-sands"
+    },
+    {
+      "slug": "the-french-and-indian-war",
+      "version": "post-1949954",
+      "date": "2027-01-01",
+      "title": "The French and Indian War enters Early Access",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-french-and-indian-war/devlog/1949954/the-french-and-indian-war-enters-early-access",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-french-and-indian-war"
+    },
+    {
+      "slug": "the-french-and-indian-war",
+      "version": "0.3.3",
+      "date": "2027-01-01",
+      "title": "The French and Indian War 0.3.3: the computer looks after its supply",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-french-and-indian-war/devlog/1952006/the-french-and-indian-war-033-the-computer-looks-after-its-supply",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/the-french-and-indian-war"
+    },
+    {
+      "slug": "great-battles-of-the-age-of-reason",
+      "version": "0.5.1",
+      "date": "2027-01-01",
+      "title": "Age of Reason 0.5.1: better smoke, woods and grain",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason/devlog/1952282/age-of-reason-051-better-smoke-woods-and-grain",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason"
+    },
+    {
+      "slug": "great-battles-of-the-age-of-reason",
+      "version": "0.5.0",
+      "date": "2027-01-01",
+      "title": "Age of Reason 0.5.0: eight more battles",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason/devlog/1951704/age-of-reason-050-eight-more-battles",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason"
+    },
+    {
+      "slug": "great-battles-of-the-age-of-reason",
+      "version": "0.4.8",
+      "date": "2027-01-01",
+      "title": "Age of Reason 0.4.8: hex numbers and a mark for orders",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason/devlog/1947896/age-of-reason-048-hex-numbers-and-a-mark-for-orders",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason"
+    },
+    {
+      "slug": "great-battles-of-pike-and-shot",
+      "version": "0.12.0",
+      "date": "2027-01-01",
+      "title": "Great Battles of Pike and Shot 0.12.0: three campaigns and replays you can share",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-pike-and-shot/devlog/1951854/great-battles-of-pike-and-shot-0120-three-campaigns-and-replays-you-can-share",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-pike-and-shot"
+    },
+    {
+      "slug": "great-battles-from-the-age-of-napoleon",
+      "version": "post-1949782",
+      "date": "2027-01-01",
+      "title": "Great Battles from the Age of Napoleon enters Early Access",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-from-the-age-of-napoleon/devlog/1949782/great-battles-from-the-age-of-napoleon-enters-early-access",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-from-the-age-of-napoleon"
+    },
+    {
+      "slug": "great-battles-from-the-age-of-napoleon",
+      "version": "0.11.1",
+      "date": "2027-01-01",
+      "title": "Age of Napoleon 0.11.1: a much smaller download",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-from-the-age-of-napoleon/devlog/1952171/age-of-napoleon-0111-a-much-smaller-download",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-from-the-age-of-napoleon"
+    },
+    {
+      "slug": "great-battles-from-the-age-of-napoleon",
+      "version": "0.11.0",
+      "date": "2027-01-01",
+      "title": "Age of Napoleon 0.11.0: fuller ranks, new woods, new smoke",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-from-the-age-of-napoleon/devlog/1951722/age-of-napoleon-0110-fuller-ranks-new-woods-new-smoke",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-from-the-age-of-napoleon"
+    },
+    {
+      "slug": "before-the-leaves-fall",
+      "version": "post-1950070",
+      "date": "2027-01-01",
+      "title": "Print and play: the rest of the war on your table",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/before-the-leaves-fall/devlog/1950070/print-and-play-the-rest-of-the-war-on-your-table",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/before-the-leaves-fall"
+    },
+    {
+      "slug": "before-the-leaves-fall",
+      "version": "post-1949748",
+      "date": "2027-01-01",
+      "title": "Print and play: 1914 on your table",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/before-the-leaves-fall/devlog/1949748/print-and-play-1914-on-your-table",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/before-the-leaves-fall"
+    },
+    {
+      "slug": "before-the-leaves-fall",
+      "version": "0.16.0",
+      "date": "2027-01-01",
+      "title": "Before the Leaves Fall 0.16.0: even matches and clearer march arrows",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/before-the-leaves-fall/devlog/1948215/before-the-leaves-fall-0160-even-matches-and-clearer-march-arrows",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/before-the-leaves-fall"
+    },
+    {
+      "slug": "before-the-leaves-fall",
+      "version": "0.15.0",
+      "date": "2027-01-01",
+      "title": "Before the Leaves Fall 0.15.0: eleven more scenarios",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/before-the-leaves-fall/devlog/1947927/before-the-leaves-fall-0150-eleven-more-scenarios",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/before-the-leaves-fall"
+    },
+    {
+      "slug": "auftragstaktik",
+      "version": "0.4.23",
+      "date": "2027-01-01",
+      "title": "Auftragstaktik 0.4.23: a better 3D field",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik/devlog/1952485/auftragstaktik-0423-a-better-3d-field",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik"
+    },
+    {
+      "slug": "auftragstaktik",
+      "version": "0.4.22",
+      "date": "2027-01-01",
+      "title": "Auftragstaktik 0.4.22: twelve more battles",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik/devlog/1951541/auftragstaktik-0422-twelve-more-battles",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik"
+    },
+    {
+      "slug": "auftragstaktik",
+      "version": "0.4.21",
+      "date": "2027-01-01",
+      "title": "Auftragstaktik 0.4.21: Lucknow, Isandlwana, Kandahar and Tel el-Kebir",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik/devlog/1949290/auftragstaktik-0421-lucknow-isandlwana-kandahar-and-tel-el-kebir",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik"
+    },
+    {
+      "slug": "auftragstaktik",
+      "version": "0.4.20",
+      "date": "2027-01-01",
+      "title": "Auftragstaktik 0.4.20: the war for the Sudan",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik/devlog/1948638/auftragstaktik-0420-the-war-for-the-sudan",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik"
+    },
+    {
+      "slug": "auftragstaktik",
+      "version": "0.4.19",
+      "date": "2027-01-01",
+      "title": "Auftragstaktik 0.4.19: redoubts on their hills",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik/devlog/1947921/auftragstaktik-0419-redoubts-on-their-hills",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/auftragstaktik"
+    },
     {
       "slug": "triremes",
       "version": "0.1.13",
@@ -893,6 +1115,14 @@
       "title": "Defenestration: print it and play it on paper",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/defenestration/devlog/1943896/defenestration-print-it-and-play-it-on-paper",
       "gameUrl": "https://conflict-simulations-llc.itch.io/defenestration"
+    },
+    {
+      "slug": "before-the-leaves-fall",
+      "version": "0.14.0",
+      "date": "2026-12-31",
+      "title": "Before the Leaves Fall 0.14.0: easier orders, and a first draft of the designer's notes",
+      "devlogUrl": "https://conflict-simulations-llc.itch.io/before-the-leaves-fall/devlog/1947484/before-the-leaves-fall-0140-easier-orders-and-a-first-draft-of-the-designers-notes",
+      "gameUrl": "https://conflict-simulations-llc.itch.io/before-the-leaves-fall"
     },
     {
       "slug": "before-the-leaves-fall",
@@ -1525,206 +1755,6 @@
       "title": "Antigonos 0.1.12: a new cover",
       "devlogUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia/devlog/1934817/antigonos-0112-a-new-cover",
       "gameUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia"
-    },
-    {
-      "slug": "antigonos-lord-of-asia",
-      "version": "0.1.11",
-      "date": "2026-12-29",
-      "title": "Antigonos 0.1.11: six commands, six chances",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia/devlog/1932524/antigonos-0111-six-commands-six-chances",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/antigonos-lord-of-asia"
-    },
-    {
-      "slug": "2022-ukraine",
-      "version": "0.1.7",
-      "date": "2026-12-29",
-      "title": "2022: Ukraine 0.1.7: The computer guards its cities, and Easy for a first war",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/2022-ukraine/devlog/1930619/2022-ukraine-017-the-computer-guards-its-cities-and-easy-for-a-first-war",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/2022-ukraine"
-    },
-    {
-      "slug": "violent-schoolmaster-tactical-series",
-      "version": "0.2.7",
-      "date": "2026-12-28",
-      "title": "Violent Schoolmaster 0.2.7: follow every clash",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series/devlog/1925716/violent-schoolmaster-027-follow-every-clash",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/violent-schoolmaster-tactical-series"
-    },
-    {
-      "slug": "twu-russo-japanese",
-      "version": "0.1.9",
-      "date": "2026-12-28",
-      "title": "Russo-Japanese War 0.1.9: find your unit, find the goals",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-russo-japanese/devlog/1923786/russo-japanese-war-019-find-your-unit-find-the-goals",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-russo-japanese"
-    },
-    {
-      "slug": "twu-operation-unthinkable",
-      "version": "0.1.2",
-      "date": "2026-12-28",
-      "title": "Operation Unthinkable 0.1.2: find your unit, see your goals",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-operation-unthinkable/devlog/1922976/operation-unthinkable-012-find-your-unit-see-your-goals",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-operation-unthinkable"
-    },
-    {
-      "slug": "twu-huaihai-1948",
-      "version": "0.1.2",
-      "date": "2026-12-28",
-      "title": "Huaihai 1948 0.1.2: find your unit, find the goals",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-huaihai-1948/devlog/1923599/huaihai-1948-012-find-your-unit-find-the-goals",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-huaihai-1948"
-    },
-    {
-      "slug": "twu-aragon-1938",
-      "version": "0.1.4",
-      "date": "2026-12-28",
-      "title": "Aragon 1938 0.1.4: find your unit, find the goals",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-aragon-1938/devlog/1923580/aragon-1938-014-find-your-unit-find-the-goals",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-aragon-1938"
-    },
-    {
-      "slug": "twu-1877",
-      "version": "0.1.7",
-      "date": "2026-12-28",
-      "title": "1877 0.1.7: a clearer map and goals",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1877/devlog/1923353/1877-017-a-clearer-map-and-goals",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1877"
-    },
-    {
-      "slug": "twu-1870",
-      "version": "0.2.6",
-      "date": "2026-12-28",
-      "title": "1870-71 0.2.6: find your unit, find the goals",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/twu-1870/devlog/1924322/1870-71-026-find-your-unit-find-the-goals",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/twu-1870"
-    },
-    {
-      "slug": "triremes",
-      "version": "0.1.11",
-      "date": "2026-12-28",
-      "title": "Trierarchs 0.1.11: find your squadron on the whole chart",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/triremes/devlog/1925570/trierarchs-0111-find-your-squadron-on-the-whole-chart",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/triremes"
-    },
-    {
-      "slug": "the-war-against-russia",
-      "version": "0.1.9",
-      "date": "2026-12-28",
-      "title": "The War Against Russia 0.1.9: find your unit, and a computer that marches",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/the-war-against-russia/devlog/1925705/the-war-against-russia-019-find-your-unit-and-a-computer-that-marches",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/the-war-against-russia"
-    },
-    {
-      "slug": "tet-1968",
-      "version": "post-1923426",
-      "date": "2026-12-28",
-      "title": "The first build of Tet 1968",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/tet-1968/devlog/1923426/the-first-build-of-tet-1968",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/tet-1968"
-    },
-    {
-      "slug": "kreuzfeuer",
-      "version": "0.41.0",
-      "date": "2026-12-28",
-      "title": "Kreuzfeuer 0.41.0: the small things, mended",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1926129/kreuzfeuer-0410-the-small-things-mended",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer"
-    },
-    {
-      "slug": "kreuzfeuer",
-      "version": "0.40.0",
-      "date": "2026-12-28",
-      "title": "Kreuzfeuer 0.40.0: the names on the paper",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1924890/kreuzfeuer-0400-the-names-on-the-paper",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer"
-    },
-    {
-      "slug": "kreuzfeuer",
-      "version": "0.39.0",
-      "date": "2026-12-28",
-      "title": "Kreuzfeuer 0.39.0: the price of straw",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1924460/kreuzfeuer-0390-the-price-of-straw",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer"
-    },
-    {
-      "slug": "kreuzfeuer",
-      "version": "0.38.0",
-      "date": "2026-12-28",
-      "title": "The widow's list | Kreuzfeuer 0.38.0",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer/devlog/1923310/the-widows-list-kreuzfeuer-0380",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/kreuzfeuer"
-    },
-    {
-      "slug": "infantry-attacks",
-      "version": "0.3.4",
-      "date": "2026-12-28",
-      "title": "Infantry Attacks 0.3.4: find your squad, find the summit",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks/devlog/1924999/infantry-attacks-034-find-your-squad-find-the-summit",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/infantry-attacks"
-    },
-    {
-      "slug": "heavens-mandate",
-      "version": "0.1.10",
-      "date": "2026-12-28",
-      "title": "Heaven's Mandate 0.1.10: find your army, find the goals",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate/devlog/1923881/heavens-mandate-0110-find-your-army-find-the-goals",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/heavens-mandate"
-    },
-    {
-      "slug": "guns-of-the-americas",
-      "version": "0.1.12",
-      "date": "2026-12-28",
-      "title": "Guns of the Americas 0.1.12: find your unit, find the cities",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/guns-of-the-americas/devlog/1924749/guns-of-the-americas-0112-find-your-unit-find-the-cities",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/guns-of-the-americas"
-    },
-    {
-      "slug": "great-battles-of-ww2",
-      "version": "1.0.12",
-      "date": "2026-12-28",
-      "title": "Great Battles of WW2 1.0.12: find your unit at any zoom",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2/devlog/1924450/great-battles-of-ww2-1012-find-your-unit-at-any-zoom",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-ww2"
-    },
-    {
-      "slug": "great-battles-of-the-age-of-reason",
-      "version": "post-1924839",
-      "date": "2026-12-28",
-      "title": "Age of Reason: all fifty-two battles on paper",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason/devlog/1924839/age-of-reason-all-fifty-two-battles-on-paper",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason"
-    },
-    {
-      "slug": "great-battles-of-the-age-of-reason",
-      "version": "0.3.4",
-      "date": "2026-12-28",
-      "title": "Age of Reason 0.3.4: the line in motion",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason/devlog/1926249/age-of-reason-034-the-line-in-motion",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason"
-    },
-    {
-      "slug": "great-battles-of-the-age-of-reason",
-      "version": "0.3.3",
-      "date": "2026-12-28",
-      "title": "Age of Reason 0.3.3: strengths in plain sight",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason/devlog/1924880/age-of-reason-033-strengths-in-plain-sight",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason"
-    },
-    {
-      "slug": "great-battles-of-the-age-of-reason",
-      "version": "0.3.2",
-      "date": "2026-12-28",
-      "title": "Age of Reason 0.3.2: every regiment by its name",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason/devlog/1924305/age-of-reason-032-every-regiment-by-its-name",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/great-battles-of-the-age-of-reason"
-    },
-    {
-      "slug": "garibaldis-way",
-      "version": "0.1.14",
-      "date": "2026-12-28",
-      "title": "Garibaldi's Way 0.1.14: find your army on the whole map",
-      "devlogUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way/devlog/1925795/garibaldis-way-0114-find-your-army-on-the-whole-map",
-      "gameUrl": "https://conflict-simulations-llc.itch.io/garibaldis-way"
     }
   ]
 }
